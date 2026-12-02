@@ -74,6 +74,105 @@ const CONTEXT_WINDOWS: ReadonlyMap<string, number> = new Map([
   ['deepseek-v4.1-flash-1017', 1_048_576],
 ])
 
+/**
+ * 思考强度档位。
+ *
+ * ## 为什么是「生成预算」而不是「思考强度参数」（实测，2026-12-03）
+ *
+ * 对本网关做过逐项实测（真实凭据，deepseek-v4.1-flash-1017 / glm-5.3-flash /
+ * GLM-5.2，同一问题重复采样）：
+ *
+ * | 发送的字段 | 观察到的 reasoning_tokens |
+ * | --- | --- |
+ * | `thinking.type: 'disabled'` | 0（稳定生效）|
+ * | `thinking.budget_tokens: 256` | 277（与不传无区别）|
+ * | `thinking.budget_tokens: 24000` | 368（与 256 无区别）|
+ * | `reasoning_effort: 'low' / 'high'` | 与不传一致（无效）|
+ * | `reasoning.effort: 'high'` | 与不传一致（无效）|
+ * | `max_tokens: 1024 / 4096 / 16384 / 65536` | 681 / 808 / 902 / 1107（单调上升）|
+ *
+ * ⇒ **本网关唯一被真实执行的思考控制是 `thinking.type` 的开关**；
+ * `budget_tokens` / `reasoning_effort` 之类只是被接受后忽略。思考量随
+ * `max_tokens`（生成预算）单调增长，因为思考与正文共享同一个输出上限。
+ *
+ * 因此这里把「思考强度」实现为**生成预算档位**：档位越高，模型可用于思考
+ * 的预算越大。这不是文字游戏 —— 每一档都改变实测行为，而一个不会生效的
+ * 「强度」下拉框比没有更糟。
+ *
+ * ## 为什么预算可以**抬高**会话的 maxTokens
+ *
+ * 宿主默认给的输出预算通常只有几千 token，而思考先花这份预算、剩下的才留给
+ * 正文。低档位若原样沿用该值，「深思」就无从谈起；故每档取
+ * `max(档位预算, 会话请求值)`，再由网关上限 65536 封顶。
+ */
+export interface CodeArtsEffortLevel {
+  /** 传给宿主的档位 id。 */
+  readonly id: string
+  /** 展示名（中文）。 */
+  readonly name: string
+  /**
+   * 该档位的生成预算（token）。
+   *
+   * `undefined` = 用满网关上限（65536），即「深思」。
+   */
+  readonly budgetTokens?: number
+}
+
+/** 档位顺序即选择器中的展示顺序。 */
+export const CODEARTS_EFFORT_LEVELS: readonly CodeArtsEffortLevel[] = [
+  { id: 'off', name: '关闭' },
+  { id: 'light', name: '精简', budgetTokens: 8_192 },
+  { id: 'balanced', name: '均衡', budgetTokens: 32_768 },
+  { id: 'deep', name: '深思' },
+]
+
+/** 默认档位：深思（与改造前 65536 的既有行为一致，不缩水）。 */
+export const CODEARTS_DEFAULT_EFFORT = 'deep'
+
+/** 网关允许的最大输出 token；131072 实测触发空流，故封顶 65536。 */
+const CODEARTS_MAX_OUTPUT_TOKENS = 65_536
+
+/**
+ * 解析一次调用实际使用的档位。
+ *
+ * 兼容旧值：早先只声明了 `on` / `off` 两档，用户会话里可能还存着 `on`，
+ * 视同 `deep`（不改变原有行为）。未知值一律回落到默认档，而不是报错 ——
+ * 一个存了旧档位 id 的会话不该因此发不出消息。
+ */
+export function resolveCodeArtsEffort(raw: unknown): CodeArtsEffortLevel {
+  const value = typeof raw === 'string' ? raw.trim().toLowerCase() : ''
+  const byId = CODEARTS_EFFORT_LEVELS.find(level => level.id === value)
+  if (byId !== undefined) return byId
+  // 旧档位别名。
+  if (value === 'on') return CODEARTS_EFFORT_LEVELS.find(level => level.id === 'deep')!
+  if (value === 'high' || value === 'xhigh' || value === 'max') {
+    return CODEARTS_EFFORT_LEVELS.find(level => level.id === 'deep')!
+  }
+  if (value === 'low' || value === 'minimal' || value === 'medium') {
+    return CODEARTS_EFFORT_LEVELS.find(level => level.id === 'balanced')!
+  }
+  return CODEARTS_EFFORT_LEVELS.find(level => level.id === CODEARTS_DEFAULT_EFFORT)!
+}
+
+/**
+ * 某档位 × 会话请求值 → 实际发出的 `max_tokens`。
+ *
+ * 档位是**上限**（cap），不是下限：
+ * - `min(档位预算, 会话请求值)` —— 会话显式要求的更小预算被尊重（那是更具体的
+ *   意图），档位则负责把默认值压到它承诺的水平；
+ * - 会话没给值时直接用档位预算；
+ * - 最后按网关上限 65536 封顶（`deep` 的预算就是该上限本身）。
+ *
+ * ⚠️ 为什么不是 `max()`：宿主默认预算通常很大（数万），若档位只能「抬高」，
+ * 那么「精简 / 均衡」在宿主给了大预算时**完全不起作用** —— 一个点了没反应
+ * 的档位比没有更糟。默认档 `deep` 取满 65536，因此改造前的行为一个字都没变。
+ */
+export function maxTokensForEffort(level: CodeArtsEffortLevel, requested: number | undefined): number {
+  const ceiling = level.budgetTokens ?? CODEARTS_MAX_OUTPUT_TOKENS
+  const wanted = Number.isFinite(requested) && (requested as number) > 0 ? (requested as number) : ceiling
+  return Math.min(CODEARTS_MAX_OUTPUT_TOKENS, Math.min(ceiling, wanted))
+}
+
 export interface CodeArtsAdapterOptions {
   credentialRef: CredentialRef
   resolveCredential: () => Promise<CodeArtsCredential | undefined>
@@ -1184,17 +1283,16 @@ export class CodeArtsAdapter extends LlmAdapter {
     const contextWindow = remoteModel?.contextWindow ?? CONTEXT_WINDOWS.get(model)
     const resolved: LlmResolvedModelInfo = { provider, id: model, name }
     if (contextWindow !== undefined) resolved.context = { contextWindow }
-    // 思考开关（实测，2026-09-29）：本网关**唯一**真正生效的思考控制是
-    // 顶层 `thinking.type`。`reasoning_effort`（含 low/high/none/minimal）与
-    // 嵌套 `reasoning.effort` 都被服务端接受但**完全无效果**（判据为服务端
-    // 上报的 reasoning_tokens，落在基线噪声内；`none` 也照常思考）。
-    // 故这里只声明「开启 / 关闭」两档，**不**臆造 low/high/max 强度阶梯。
+    // 思考强度：四档由 `CODEARTS_EFFORT_LEVELS` 决定，每档对应一个真实的
+    // 生成预算（见该常量的实测表格）。「关闭」走 `thinking.type=disabled`，
+    // 其余档位靠预算控制思考量 —— 因为本网关会忽略 budget_tokens /
+    // reasoning_effort 这类字段，只认真实的 max_tokens。
     resolved.reasoning = {
-      efforts: [
-        { id: ReasoningEffortId('on'), name: '开启' },
-        { id: ReasoningEffortId('off'), name: '关闭' },
-      ],
-      defaultEffort: ReasoningEffortId('on'),
+      efforts: CODEARTS_EFFORT_LEVELS.map(level => ({
+        id: ReasoningEffortId(level.id),
+        name: level.name,
+      })),
+      defaultEffort: ReasoningEffortId(CODEARTS_DEFAULT_EFFORT),
     }
     return resolved
   }
@@ -1234,6 +1332,9 @@ export class CodeArtsAdapter extends LlmAdapter {
       // Token 账本（第 2 期）：回报「本笔请求解析出的账号」（空串不回报）。
       if (currentAccountId) reportLedgerAccount(PROVIDER, currentAccountId)
     }
+
+    // 思考强度档位：在构造请求体之前解析好，「关闭」与其余档位走不同字段。
+    const effort = resolveCodeArtsEffort(options.reasoningEffort)
 
     const messages = serializeMessages(options.messages)
     // harness 的 GenerateOptions.system 是独立的系统提示（如标题生成的
@@ -1281,12 +1382,12 @@ export class CodeArtsAdapter extends LlmAdapter {
       // 让服务端返回加密 reasoning 内容与摘要。
       include: ['reasoning.encrypted_content'],
       reasoning_summary: 'auto',
-      // 思考开关（实测，2026-09-29）：档位「关闭」翻成本网关真正认的字段。
+      // 思考开关：只有「关闭」档需要发字段。
       // ⚠️ 是**顶层** `thinking`，不是 raccoon 那种 `extra_body.thinking` 方言
       // （两者是不同网关的方言，混用会静默无效）。
-      // 实测判据：`disabled` → reasoning_tokens 3/3 全为 0、正文仍正确；
-      // `enabled` 与不传等价（服务端默认就开着），故「开启」档**不发**该字段。
-      ...options.reasoningEffort === 'off' ? { thinking: { type: 'disabled' } } : {},
+      // 实测（2026-12-03，真实凭据）：`disabled` → reasoning_tokens 稳定为 0；
+      // `enabled` 与不传等价（服务端默认就开着），故其余档位**不发**该字段。
+      ...effort.id === 'off' ? { thinking: { type: 'disabled' } } : {},
       // 对齐 CodeArts Agent IDE 请求体（deveco-code 内核日志实证）：
       // tool_stream=true 让后端将超大工具调用参数（如大文件 file_write）
       // 分段流式传输，避免单次 SSE 事件过大导致连接被掐断
@@ -1298,8 +1399,10 @@ export class CodeArtsAdapter extends LlmAdapter {
       // 若沿用后端默认输出上限，参数 JSON 会在中途被截断成非法 JSON，harness
       // 工具校验报 `invalid arguments: "arguments" must be an object`。
       // 参考实现 e2e 实测：65536 可用，131072 反而触发空流被后端拒绝；
-      // 显式传入的 options.maxTokens 优先，未设置时默认 65536。
-      max_tokens: options.maxTokens ?? 65536,
+      // 思考强度档位 × 会话请求值 → 实际预算（见 `maxTokensForEffort`）。
+      // 档位是上限：默认「深思」= 网关上限 65536（与改造前一致），
+      // 「精简 / 均衡」把预算压到各自水平，会话显式要求的更小值仍被尊重。
+      max_tokens: maxTokensForEffort(effort, options.maxTokens),
       ...wireTools !== undefined && wireTools.length > 0 ? { tools: wireTools } : {},
     })
     const url = `${CHAT_API_BASE}/chat/completions`

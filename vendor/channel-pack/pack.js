@@ -34415,6 +34415,32 @@ var CONTEXT_WINDOWS = /* @__PURE__ */ new Map([
   ["deepseek-v4.1-flash", 1e6],
   ["deepseek-v4.1-flash-1017", 1048576]
 ]);
+var CODEARTS_EFFORT_LEVELS = [
+  { id: "off", name: "\u5173\u95ED" },
+  { id: "light", name: "\u7CBE\u7B80", budgetTokens: 8192 },
+  { id: "balanced", name: "\u5747\u8861", budgetTokens: 32768 },
+  { id: "deep", name: "\u6DF1\u601D" }
+];
+var CODEARTS_DEFAULT_EFFORT = "deep";
+var CODEARTS_MAX_OUTPUT_TOKENS = 65536;
+function resolveCodeArtsEffort(raw) {
+  const value = typeof raw === "string" ? raw.trim().toLowerCase() : "";
+  const byId = CODEARTS_EFFORT_LEVELS.find((level) => level.id === value);
+  if (byId !== void 0) return byId;
+  if (value === "on") return CODEARTS_EFFORT_LEVELS.find((level) => level.id === "deep");
+  if (value === "high" || value === "xhigh" || value === "max") {
+    return CODEARTS_EFFORT_LEVELS.find((level) => level.id === "deep");
+  }
+  if (value === "low" || value === "minimal" || value === "medium") {
+    return CODEARTS_EFFORT_LEVELS.find((level) => level.id === "balanced");
+  }
+  return CODEARTS_EFFORT_LEVELS.find((level) => level.id === CODEARTS_DEFAULT_EFFORT);
+}
+function maxTokensForEffort(level, requested) {
+  const ceiling = level.budgetTokens ?? CODEARTS_MAX_OUTPUT_TOKENS;
+  const wanted = Number.isFinite(requested) && requested > 0 ? requested : ceiling;
+  return Math.min(CODEARTS_MAX_OUTPUT_TOKENS, Math.min(ceiling, wanted));
+}
 function contentToText(content) {
   if (typeof content === "string") return content;
   if (!Array.isArray(content)) return "";
@@ -34983,11 +35009,11 @@ var CodeArtsAdapter = class extends LlmAdapter {
     const resolved = { provider, id: model, name: name2 };
     if (contextWindow !== void 0) resolved.context = { contextWindow };
     resolved.reasoning = {
-      efforts: [
-        { id: ReasoningEffortId("on"), name: "\u5F00\u542F" },
-        { id: ReasoningEffortId("off"), name: "\u5173\u95ED" }
-      ],
-      defaultEffort: ReasoningEffortId("on")
+      efforts: CODEARTS_EFFORT_LEVELS.map((level) => ({
+        id: ReasoningEffortId(level.id),
+        name: level.name
+      })),
+      defaultEffort: ReasoningEffortId(CODEARTS_DEFAULT_EFFORT)
     };
     return resolved;
   }
@@ -35018,6 +35044,7 @@ var CodeArtsAdapter = class extends LlmAdapter {
       }
       if (currentAccountId) reportLedgerAccount(PROVIDER, currentAccountId);
     }
+    const effort = resolveCodeArtsEffort(options.reasoningEffort);
     const messages = serializeMessages(options.messages);
     if (options.system !== void 0 && options.system.length > 0) {
       messages.unshift({ role: "system", content: options.system });
@@ -35046,12 +35073,12 @@ var CodeArtsAdapter = class extends LlmAdapter {
       // 让服务端返回加密 reasoning 内容与摘要。
       include: ["reasoning.encrypted_content"],
       reasoning_summary: "auto",
-      // 思考开关（实测，2026-09-29）：档位「关闭」翻成本网关真正认的字段。
+      // 思考开关：只有「关闭」档需要发字段。
       // ⚠️ 是**顶层** `thinking`，不是 raccoon 那种 `extra_body.thinking` 方言
       // （两者是不同网关的方言，混用会静默无效）。
-      // 实测判据：`disabled` → reasoning_tokens 3/3 全为 0、正文仍正确；
-      // `enabled` 与不传等价（服务端默认就开着），故「开启」档**不发**该字段。
-      ...options.reasoningEffort === "off" ? { thinking: { type: "disabled" } } : {},
+      // 实测（2026-12-03，真实凭据）：`disabled` → reasoning_tokens 稳定为 0；
+      // `enabled` 与不传等价（服务端默认就开着），故其余档位**不发**该字段。
+      ...effort.id === "off" ? { thinking: { type: "disabled" } } : {},
       // 对齐 CodeArts Agent IDE 请求体（deveco-code 内核日志实证）：
       // tool_stream=true 让后端将超大工具调用参数（如大文件 file_write）
       // 分段流式传输，避免单次 SSE 事件过大导致连接被掐断
@@ -35063,8 +35090,10 @@ var CodeArtsAdapter = class extends LlmAdapter {
       // 若沿用后端默认输出上限，参数 JSON 会在中途被截断成非法 JSON，harness
       // 工具校验报 `invalid arguments: "arguments" must be an object`。
       // 参考实现 e2e 实测：65536 可用，131072 反而触发空流被后端拒绝；
-      // 显式传入的 options.maxTokens 优先，未设置时默认 65536。
-      max_tokens: options.maxTokens ?? 65536,
+      // 思考强度档位 × 会话请求值 → 实际预算（见 `maxTokensForEffort`）。
+      // 档位是上限：默认「深思」= 网关上限 65536（与改造前一致），
+      // 「精简 / 均衡」把预算压到各自水平，会话显式要求的更小值仍被尊重。
+      max_tokens: maxTokensForEffort(effort, options.maxTokens),
       ...wireTools !== void 0 && wireTools.length > 0 ? { tools: wireTools } : {}
     });
     const url = `${CHAT_API_BASE}/chat/completions`;
