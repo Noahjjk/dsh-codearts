@@ -1,1 +1,336 @@
-LyoqIOWQhOa4oOmBk+WFseeUqOeahOenr+WIhuexu+Wei+OAgeWNleS9jeS4juagvOW8j+WMluW3peWFt+OAguWFt+S9k+e9kee7nOWNj+iurueUseWQhOa4oOmBk+azqOWFpeOAgiAqLwoKLyoqIOetvuWIsOa0u+WKqOeKtuaAge+8iOWtl+auteWQjeW3sui9rOS4uiBjYW1lbENhc2XvvInjgIIgKi8KZXhwb3J0IGludGVyZmFjZSBDaGVja2luU3RhdHVzIHsKICAvKiog5rS75Yqo5piv5ZCm6L+b6KGM5Lit44CCZmFsc2Ug5pe25LiN5bqU5bCd6K+V6aKG5Y+WICovCiAgYWN0aXZlOiBib29sZWFuCiAgLyoqIOS7iuaXpeaYr+WQpuW3suetvuWIsCDigJTigJQg6aKG5Y+W5Yik5a6a55qE5p2D5aiB5L6d5o2uICovCiAgdG9kYXlDaGVja2VkSW46IGJvb2xlYW4KICAvKiog6L+e57ut562+5Yiw5aSp5pWwICovCiAgc3RyZWFrRGF5czogbnVtYmVyCiAgLyoqIOavj+aXpeWPr+mihuenr+WIhiAqLwogIGRhaWx5Q3JlZGl0OiBudW1iZXIKICAvKiog5LuK5pel5bey6aKG56ev5YiGICovCiAgdG9kYXlDcmVkaXQ6IG51bWJlcgogIC8qKiDku4rml6XmmK/lkKbkuLrov57nu63lpZblirHml6UgKi8KICBpc1N0cmVha0RheTogYm9vbGVhbgogIC8qKiDntK/orqHlt7Lpoobnp6/liIYgKi8KICB0b3RhbENyZWRpdHM6IG51bWJlcgogIC8qKiDlt7Lnrb7liLDml6XmnJ/liJfooajvvIjlpoIgWyIyMDI2LTA5LTE0Il3vvIkgKi8KICBjaGVja2luRGF0ZXM6IHN0cmluZ1tdCiAgLyoqIOa0u+WKqOWQje+8iOWmguOAjOW8gOWtpuWto+OAje+8iSAqLwogIGFjdGl2aXR5TmFtZTogc3RyaW5nCgogIHRoZW1lTmFtZTogc3RyaW5nCiAgLyoqIOa0u+WKqOe7k+adn+aXtumXtCAqLwogIGVuZFRpbWU6IHN0cmluZwogIC8qKgogICAqIOivpei0puWPtyoq6ZyA6KaB55So5oi35YWI5Y675Yir5aSE5pON5L2cKirmiY3og73lj4LkuI7nrb7liLDvvIjlpoLmnKrlvIDpgJrmtLvliqjvvInjgIIKICAgKgogICAqIOS4jiB7QGxpbmsgQ2xhaW1PdXRjb21lfSDnmoTlkIzlkI3lrZfmrrXlkIzkuYkg4oCU4oCUIOingemCo+mHjOeahOivpue7huivtOaYjuOAggogICAqLwogIGFjdGlvblJlcXVpcmVkPzogYm9vbGVhbgp9CgovKioKICog5LiA5qyh6aKG5Y+W55qE57uT5p6c44CCCiAqCiAqICMjIGBhY3Rpb25SZXF1aXJlZGDvvJrmiorjgIzpnIDopoHnlKjmiLfmk43kvZzjgI3lj5jmiJAqKuaYvuW8j+ivreS5iSoq77yM6ICM5LiN5piv6JeP5Zyo5paH5qGI6YeMCiAqCiAqICoq55yf5a6e57y66Zm377yI55So5oi35oql6Zqc77yMMjAyNi0wOS0yNu+8iSoq77ya55So5pys5o+S5Lu257uPIEdpdEh1YiDmjojmnYMqKuaWsOazqOWGjCoq55qECiAqIFFvZGVyIOi0puWPt+WwmuacquWcqCBRb2RlciDkvqflvIDpgJrmr4/ml6Xpooblj5bvvIzkuIDplK7nrb7liLDlj6ror7TjgIzlvZPliY3msqHmnInlj6/pooblj5bnmoTmtLvliqjjgI3vvIwKICog55So5oi35LiN55+l6YGT6K+l5oCO5LmI5Yqe44CC5ZCO56uv5YW25a6e5bey57uZ5Ye65Y+v5pON5L2c5paH5qGI77yM5L2G5rGH5oC76KGM5Y+q5pi+56S66K6h5pWwCiAqIOOAjE4g5Liq5rS75Yqo5pyq5byA5ZCv44CN77yMKirnlKjmiLfnnIvkuI3liLDpgqPmnaHmj5DnpLoqKuOAggogKgogKiDkv67ms5XkuI3ku4XmmK/lnKggVUkg6YeM5aSa5pi+56S65LiA5Y+lIG1lc3NhZ2Ug4oCU4oCUIOmCo+S8muiuqeOAjOi/meadoSBpbmFjdGl2ZSDpnIDopoHnlKjmiLfmk43kvZzjgI0KICog6L+Z5LiA6K+t5LmJKirlj6rlrZjlnKjkuo7kuK3mlofmlofmoYjph4wqKu+8jOWJjeerr++8iOe6ryBKU++8jOaXoOexu+Wei+ajgOafpe+8ieWPquiDvemdoAogKiDjgIzmnInmsqHmnIkgbWVzc2FnZeOAjeWOu+eMnOOAguaVheihpeS4gOS4qioq5pi+5byP5Y+v6YCJ5a2X5q61KirvvJoKICoKICogLSDnva4gYHRydWVgIOaXtu+8jOiwg+eUqOaWueW6lOWcqOe7k+aenOmHjCoq5Y2V54us44CB6YaS55uu5ZywKirlsZXnpLror6UgbWVzc2FnZQogKiAgIO+8iOWug+aYr+e7meeUqOaIt+eahOihjOWKqOaMh+W8le+8jOa3t+WcqOiuoeaVsOihjOmHjOS8muiiq+ivu+a8j++8ie+8mwogKiAtIOS4jee9ruaIliBgZmFsc2VgIOaXtuaMieaZrumAmiBgaW5hY3RpdmVgIOWkhOeQhu+8iOWmguOAjOS7iuWkqea0u+WKqOaaguacquW8gOWni+OAje+8ie+8mwogKiAtICoq5Y+v6YCJKirlrZfmrrXvvIzmlYXlj6blpJbkupTkuKogcHJvdmlkZXLvvIjkuI7miYDmnInml6LmnInosIPnlKjmlrnvvInml6DpnIDmlLnliqjvvIwKICogICDkuI4gYHNyYy90cmFlLWNyZWRpdHMudHNgIOeUqCBgQ2xhaW1PdXRjb21lICYgeyDigKYgfWAg6L+95Yqg5a2X5q6155qE5YWI5L6L5ZCM5Z6L44CCCiAqCiAqIOKaoO+4jyDkuI4gYGNoZWNraW4tYWxsLmpzYC9gY2hhbm5lbC1wYWNrLmpzYCDnmoTnuqblrprvvJrliY3nq6/liKQgYGFjdGlvblJlcXVpcmVkID09PSB0cnVlYAogKiAqKuiAjOS4jeaYryoq5YikIG1lc3NhZ2Ug5piv5ZCm6Z2e56m644CB5pu05LiN5piv5Yik5paH5qGI5YaF5a65IOKAlOKAlCDlkI7ogIXkvJrpmo/mjqrovp7lj5jljJbogIzlpLHmlYjjgIIKICoKICogIyMg4pqg77iPIGBjb3ZlcnNUb2RheWDvvJrmiorjgIzov5nmrKHnmoTnu5PmnpznrpfkuI3nrpcqKuS7iuWkqei/meS4gOi9rioq44CN5Y+Y5oiQ5pi+5byP6K+t5LmJCiAqCiAqICoq55yf5a6e57y66Zm377yIMjAyNi0xMC0wMiDlrqHmn6UgUFIgITMzIOWumuS9je+8iSoq77yaYGFscmVhZHktY2xhaW1lZGAg6L+Z5LiqIGtpbmQKICogKirlpKnnhLbmnInmrafkuYkqKiDigJTigJQg5a6D5Y+q6K+05piO44CM5pyN5Yqh56uv6K6k5Li65rKh5pyJ5Y+v6aKG55qE5LqG44CN77yM6ICM44CM5rKh5pyJ5Y+v6aKG55qE44CN5Zyo5p+Q5LqbCiAqIOa4oOmBk+mHjCoq5LiN562J5LqOKirjgIzku4rlpKnov5nmnaHlt7LpoobjgI3jgILlhbjlnovmmK8gUW9kZXLvvJrmtLvliqgqKuavj+aXpSAxMDowMO+8iFVUQys477yJCiAqIOaJjeWIt+aWsCoq77yI5pyN5Yqh56uv5Y6f5paH77ya44CM5q+P5pelIDEwOjAw77yIVVRDKzjvvInliLfmlrDvvIzpooblj5blkI4gMzAg5aSp5pyJ5pWI44CN77yJ44CCCiAqIOS6juaYr+S4iuWNiCA5IOeCuemCo+asoeafpeivoueci+WIsOeahOaYryoq5pio5aSpKirpgqPmnaEgYENMQUlNRURg77yM6L+U5ZueCiAqIGBhbHJlYWR5LWNsYWltZWRg77yb5LiK5bGC6Iul5ou/5a6D5b2T44CM5LuK5aSp5bey5aSE55CG44CN55qE5Yet6K+B6K6w5qGj77yM5b2T5aSpIDEwIOeCueWIt+aWsOWQjgogKiDlsLHlho3kuZ/kuI3kvJrljrvpooYg4oCU4oCUICoq5q+P5aSp6Z2Z6buY5ryP5o6JIDEwMCDnp6/liIYqKuOAggogKgogKiDkv67ms5XkuI3pnaDnu5nmr4/kuKrmuKDpgZPphY3kuIDlvKDjgIzliLfmlrDml7bliLvooajjgI3vvIjpgqPlv4XnhLbmvILnp7vvvInvvIzogIzmmK/orqkqKuS6p+WHuuaWueiHquW3sQogKiDlm57nrZQqKuOAjOaIkei/meadoee7k+aenOimhueblueahOaYr+S4jeaYr+S7iuWkqei/meS4gOi9ruOAje+8mgogKiAtIGBjb3ZlcnNUb2RheWAg57y655yB6KeG5Li6IGB0cnVlYCDih5Ig57ud5aSn5aSa5pWw5rig6YGT77yI5q+P5pel562+5Yiw6K+t5LmJ77yJ5LiA6KGM5LiN55So5pS577ybCiAqIC0g6KeC5a+f5Yiw55qE5piv44CM5Yi35paw5YmN55qE6YKj5LiA6L2u44CN5pe2572uIGBmYWxzZWDjgIIKICog5LqO5piv6K6w6LSm5pa577yIYGF1dG8tY2hlY2tpbi50c2Ag55qEIGBzaG91bGRNYXJrVG9kYXlg77yJ5qC55pys5LiN6ZyA6KaB55+l6YGT5Lu75L2V5rig6YGT55qECiAqIOaXpeeVjOe7huiKgu+8jOWPquimgeaVsOOAjOacieWHoOadoeiDveivgeaYjuS7iuWkqeW3suiiq+WkhOeQhuOAjeOAggogKgogKiDimqDvuI8g5Yik5o2u5Y+q6IO955SxKirnnIvlvpfop4Hor6XmuKDpgZPliLfmlrDor63kuYnnmoTpgqPkuIDlsYIqKue7meWHuu+8iOW9k+WJjeaYryBgcW9kZXItY3JlZGl0cy50c2DvvInvvIwKICog5LiN6KaB5Zyo5rGH5oC75bGC55So54yc5rWL6KGlIOKAlOKAlCDpgqPmraPmmK/mnKznvLrpmbfnmoTmiJDlm6DjgIIKICovCmV4cG9ydCBpbnRlcmZhY2UgQ2xhaW1PdXRjb21lQ29tbW9uIHsKICAvKioKICAgKiDmnKzmrKHnu5PmnpzmmK/lkKYqKuimhuebluOAjOS7iuWkqeOAjei/meS4gOi9rioq77yI57y655yBIGB0cnVlYO+8ieOAggogICAqCiAgICog572uIGBmYWxzZWAg6KGo56S644CM55yL5Yiw55qE5piv5Yi35paw5YmNL+S4iuS4gOi9rueahOeXlei/ueOAje+8jOaNruatpCoq5LiN5b6XKirorqTlrprku4rlpKkKICAgKiDlt7LlpITnkIbvvIjop4HkuIrmlrnnvLrpmbfor7TmmI7vvInjgIIKICAgKi8KICBjb3ZlcnNUb2RheT86IGJvb2xlYW4KfQoKZXhwb3J0IHR5cGUgQ2xhaW1PdXRjb21lID0KICB8IChDbGFpbU91dGNvbWVDb21tb24gJiB7CiAgICAgIGtpbmQ6ICdjbGFpbWVkJwogICAgICBjcmVkaXQ6IG51bWJlcgogICAgICBzdHJlYWtEYXlzOiBudW1iZXIKICAgICAgaXNTdHJlYWtEYXk6IGJvb2xlYW4KICAgICAgZGVsYXllZE1lc3NhZ2U/OiBzdHJpbmcKICAgICAgLyoqCiAgICAgICAqIOKYhSBgY3JlZGl0YCDnmoTljZXkvY3vvIgyMDI2LTEwLTAzIOaWsOWinu+8ieOAggogICAgICAgKgogICAgICAgKiDimqAgKirnvLrnnIHmjInjgIznp6/liIbjgI3lpITnkIYqKiDih5Ig5YW25L2ZIHByb3ZpZGVyIOihjOS4uumAkOWtl+S4jeWPmOOAggogICAgICAgKiAgIFpDb2RlIOS4i+WPkSBgdW5pdF90eXBlOiAidG9rZW4iYO+8iOWunua1i++8ie+8jDEg5Lq/IHRva2VuIOiLpeaMieenr+WIhuaYvuekugogICAgICAgKiAgIOWwseaYr+mUmeeahCDih5Ig5a6D5pi+5byP5LygIGB1bml0OiB0b2tlbmDjgIIKICAgICAgICogICDlsZXnpLrkvqfnlKggYGZvcm1hdFVuaXRzKGNyZWRpdCwgdW5pdClgIC8gYHVuaXRMYWJlbCh1bml0KWDjgIIKICAgICAgICovCiAgICAgIHVuaXQ/OiAndG9rZW4nIHwgJ2NyZWRpdCcKICAgIH0pCiAgfCAoQ2xhaW1PdXRjb21lQ29tbW9uICYgeyBraW5kOiAnYWxyZWFkeS1jbGFpbWVkJzsgbWVzc2FnZTogc3RyaW5nIH0pCiAgfCAoQ2xhaW1PdXRjb21lQ29tbW9uICYgeyBraW5kOiAnaW5hY3RpdmUnOyBtZXNzYWdlOiBzdHJpbmc7IGFjdGlvblJlcXVpcmVkPzogYm9vbGVhbiB9KQogIHwgKENsYWltT3V0Y29tZUNvbW1vbiAmIHsga2luZDogJ2ZhaWxlZCc7IGNvZGU6IG51bWJlcjsgbWVzc2FnZTogc3RyaW5nIH0pCgovKioKICog56ev5YiG6LWE5rqQ5YyF77yIYGdldC11c2VyLXJlc291cmNlYCDlk43lupTph4wgYEFjY291bnRzW11gIOeahOS4gOmhue+8ieOAggogKgogKiAjIyDkuIDkuKrotKblj7fkuLrku4DkuYjmnInlpJrkuKrljIUKICoKICogIyMg5Lik5LiqICJSZW1haW4iIOWtl+auteeahOWPo+W+hOW3ruW8gu+8iOWFs+mUru+8iQogKgogKiDlk43lupTph4zlkIzml7bmnInkuKTkuKrliankvZnlgLzvvIwqKuWQq+S5ieWujOWFqOS4jeWQjCoq77yaCiAqCiAqIHwg5a2X5q61ICAgICAgICAgICAgICAgICAgICAgfCDlkKvkuYkgICAgICAgICAgICAgICAgICAgICB8IOWunua1i++8iOS9k+mqjOeJiOWMhe+8iSB8CiAqIHwtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLXwtLS0tLS0tLS0tLS0tLS0tLS18CiAqIHwgYENhcGFjaXR5UmVtYWluYCAgICAgICAgIHwg6K+l5YyF55qEKirnu4jouqsqKuWJqeS9mSAgICAgICB8IDUwMCAgICAgICAgICAgICAgfAogKiB8IGBDeWNsZUNhcGFjaXR5UmVtYWluYCAgICB8IOivpeWMhSoq5pys6K6h6LS55ZGo5pyfKirliankvZkgICB8IDAgICAgICAgICAgICAgICAgfAogKgogKiBJREUg6aG26YOo55qEICJDcmVkaXRzIEJhbGFuY2UiIOeUqOeahOaYryoq5ZGo5pyf5Y+j5b6EKirvvIhgQ3ljbGVDYXBhY2l0eVJlbWFpbmDvvInvvJoKICog5a6e5rWL6K+l6LSm5Y+357uI6Lqr5Y+j5b6E5rGC5ZKM5Li6IDY1NS42N++8jOiAjCBJREUg5pi+56S6IDE1NS42NyDigJTigJQg5beu6aKdIDUwMCDmraPmmK/pgqPkuKoKICog44CM57uI6Lqr6L+Y5YmpIDUwMOOAgeS9huacrOWRqOacn+W3suS4gOWIhuS4jeWJqeOAjeeahOS9k+mqjOeJiOWMheOAgueUqOmUmeWtl+auteS8muiuqeaVsOWtl+WHreepuuWkmuWHugogKiDkuIDlpKfmiKrvvIzkuJTnlKjmiLfml6Dku47moLjlr7njgIIKICovCmV4cG9ydCBpbnRlcmZhY2UgQ3JlZGl0UGFja2FnZSB7CgogIG5hbWU6IHN0cmluZwogIC8qKiDpop3luqbljZXkvY3vvIgnY3JlZGl0JyAvICdjcmVkaXRzJ++8iSAqLwogIHVuaXQ6IHN0cmluZwogIC8qKiDmnKzorqHotLnlkajmnJ/liankvZnpop3luqbvvIhJREUg5bGV56S65Y+j5b6E77yM57K+56Gu5YC85ZCr5bCP5pWw77yJICovCiAgcmVtYWluaW5nOiBudW1iZXIKICAvKiog5pys6K6h6LS55ZGo5pyf5oC76aKd5bqm77yI57K+56Gu5YC877yJICovCiAgdG90YWw6IG51bWJlcgogIC8qKiDmnKzorqHotLnlkajmnJ/lt7LnlKjpop3luqbvvIjnsr7noa7lgLzvvIkgKi8KICB1c2VkOiBudW1iZXIKICAvKioKICAgKiDor6XljIXmmK/lkKbku43nhLbmnInmlYjjgIIKICAgKgogICAqIOWIpOWumu+8muacjeWKoeerryBgU3RhdHVzICE9PSAzYO+8iOWunua1iyAzID0g5bey6L+H5pyf77yJ5LiU5pyq6L+HIGBFeHBpcmVkVGltZWDjgIIKICAgKiDlpLHmlYjljIXku43kvJrlh7rnjrDlnKggYEFjY291bnRzW11gIOmHjO+8iOmineW6puWPr+iDvemdniAw77yJ77yMVUkg6ZyA6KaB6IO95Yy65YiG5Ye65p2l77yMCiAgICog5ZCm5YiZ55So5oi35Lya5Lul5Li66YKj5Lqb6aKd5bqm6L+Y6IO955So44CCCiAgICovCiAgYWN0aXZlOiBib29sZWFuCiAgLyoqIOiuoemHj+WRqOacn+W8gOWni+aXtumXtO+8iOacjeWKoeerr+acrOWcsOaXtumXtOWtl+espuS4su+8jOWPr+iDveS4uuepuu+8iSAqLwogIGN5Y2xlU3RhcnRUaW1lOiBzdHJpbmcKICAvKiog6K6h6YeP5ZGo5pyf57uT5p2f5pe26Ze077yI5pyN5Yqh56uv5pys5Zyw5pe26Ze05a2X56ym5Liy77yM5Y+v6IO95Li656m677yJICovCiAgY3ljbGVFbmRUaW1lOiBzdHJpbmcKICAvKiog6K+l5YyF6Ieq6Lqr55qE5aSx5pWI5pe26Ze077yI5Y+v6IO95Li656m6ID0g5peg5Zu65a6a5aSx5pWI5pe26Ze077yJICovCiAgZXhwaXJlZFRpbWU6IHN0cmluZwogIC8qKgogICAqIOivpeWMheeahCoq5omj6LS55oiq5q2i5pe26Ze0KirvvIjmr6vnp5Lml7bpl7TmiLPvvJvlrp7mtYvnvLrlpLHmiJYgMCA9IOacjeWKoeerr+acquS4i+WPke+8ieOAggogICAqCiAgICog4pqg77iPICoq6L+Z5omN5piv44CM6L+Z5om556ev5YiG5LuA5LmI5pe25YCZ5L2c5bqf44CN55qE5a2X5q61KirvvIzkuI4gYGV4cGlyZWRUaW1lYCDkuI3mmK/kuIDlm57kuovvvJoKICAgKiDlrp7mtYvvvIgyMDI2LTA5LTI577yM5Lik56uZ5ZCE5Y+W55yf5a6e6LSm5Y+377yJ5pyJ5pWI5YyF55qEIGBFeHBpcmVkVGltZWAgKirkuIDlvovkuLrnqbrkuLIqKu+8jAogICAqIOWug+WPquWcqOWMhSoq55yf5q2j5aSx5pWI5LmL5ZCOKirnlLHmnI3liqHnq6/lm57loavvvIjmraTml7YgYFN0YXR1c2Ag5bey5Y+YIDPjgIHkvZnpop3lt7LlvZLpm7bvvInvvJsKICAgKiDogIwgYERlZHVjdGlvbkVuZFRpbWVgIOWcqOWMhei/mOacieaViOaXtuWwseacieWAvO+8jOS4lOS4pOermeeahOWunua1i+WIhuW4g+W3rui3neaegeWkp++8mgogICAqCiAgICog4oeSIOWIpOOAjOS8muS4jeS8mui/keacn+S9nOW6n+OAjSoq5Y+q6IO955So5pys5a2X5q61KirvvJrlpZfppJDvvIjorqLpmIXvvInljIXnmoTlkajmnJ/omb3nn63vvIwKICAgKiDmiaPotLnmiKrmraLljbTlnKggOCDlubTlkI7vvIzlj5YgYEN5Y2xlRW5kVGltZWAg5Lya5oqK5q+P5pyI5Yi35paw55qE5aWX6aSQ6K+v5Yik5oiQ5b+r5L2c5bqf44CCCiAgICoKICAgKiDimqDvuI8g5Y+v6YCJ5a2X5q6177ya5YW25L2ZIHByb3ZpZGVyIOeahOS9memineino+aekOWZqO+8iGxvb215IC8gcW9kZXIgLyB0cmFlIC8g4oCm77yJ5LiN5Lqn5Ye65a6D77yMCiAgICog5L6d6LWW5pa55b+F6aG75oqKIGB1bmRlZmluZWRgIOW9k+S9nOOAjOWIsOacn+aXtumXtOacquefpeOAjeiAjOS4jeaYr+OAjOW3sui/h+acn+OAjeOAggogICAqLwogIGRlZHVjdGlvbkVuZFRpbWU/OiBudW1iZXIKfQoKLyoqIOi0puWPt+eahOenr+WIhuS9memineaxh+aAu+OAgiAqLwpleHBvcnQgaW50ZXJmYWNlIENyZWRpdEJhbGFuY2UgewogIC8qKgogICAqIOW9k+WJjeWPr+eUqOaAu+S9memine+8iOWQhCoq5pyJ5pWIKirljIXnmoTmnKzlkajmnJ/liankvZnkuYvlkozvvInjgIIKICAgKgogICAqIOi/meS4quWPo+W+hOS4jiBJREUg6aG26YOo55qEICJDcmVkaXRzIEJhbGFuY2UiIOS4gOiHtO+8jOeUqOaIt+WPr+ebtOaOpeaguOWvueOAggogICAqCiAgICog5Yi75oSP5LiN55So5pyN5Yqh56uv55qEIGBUb3RhbERvc2FnZWDvvJrlroPmmK8qKue7iOi6q+WPo+W+hCoq5LiU5Y+W5pW077yI5a6e5rWL5ZCM5LiA5ZON5bqU6YeMCiAgICogVG90YWxEb3NhZ2U9NjU1IOiAjCBJREUg5pi+56S6IDE1NS42N++8ie+8jOaXouWPo+W+hOS4jeWvueWPiOacieaIquaWreivr+W3ruOAggogICAqLwogIHRvdGFsOiBudW1iZXIKICAvKiog5ZCE6LWE5rqQ5YyF5piO57uG77yI5ZCr5bey5aSx5pWI55qE77yM55SxIGBhY3RpdmVgIOWMuuWIhu+8iSAqLwogIHBhY2thZ2VzOiBDcmVkaXRQYWNrYWdlW10KICAvKioKICAgKiDlt7LlpLHmlYjljIXph4znmoTliankvZnpop3luqblkIjorqHjgIIKICAgKgogICAqIOWNleeLrOe7meWHuuiAjOS4jeaYr+W5tui/myBgdG90YWxg77ya6L+Z5Lqb6aKd5bqm5pyN5Yqh56uv5LuN5Lya6L+U5Zue77yM5L2G5a6e6ZmF5LiN5Y+v55So5LqO5omj6LS544CCCiAgICogVUkg5Y+v5Lul5o2u5q2k5o+Q56S644CM5Y+m5pyJIE4g5bey5aSx5pWI44CN77yM5pei5LiN6K+v5a+85Lmf5LiN5Lii5L+h5oGv44CCCiAgICovCiAgZXhwaXJlZFRvdGFsOiBudW1iZXIKfQoKLyoqCiAqIOaKiumineW6puinhOaVtOS4uuS4pOS9jeWwj+aVsOOAggogKgogKiDnlKggYE1hdGgucm91bmQodiAqIDEwMCkgLyAxMDBgIOiAjOS4jeaYryBgdG9GaXhlZGAg5ZCOIHBhcnNl77ya5ZCO6ICF5a+5CiAqIOi0n+aVsOS4juaegeWkp+WAvOeahOihjOS4uuS4jeS4gOiHtO+8jOS4lOi/lOWbnuWtl+espuS4suS8muaxoeafk+aVsOWAvOexu+Wei+OAgui/memHjOWPquWkhOeQhgogKiDmnI3liqHnq6/kuIvlj5HnmoTmraPmlbDpop3luqbvvIzkuZjms5Xlj5bmlbTotrPlpJ/kuJTnu5Pmnpzku43mmK8gbnVtYmVy44CCCiAqCiAqIOWvvOWHuuS+m+WFtuWugyBwcm92aWRlciDlpI3nlKjvvIhgcW9kZXItY3JlZGl0cy50c2DvvInvvJrlpJrljIXnm7jliqDnmoTmta7ngrnlsL7mlbDlmarlo7AKICog5piv5omA5pyJIHByb3ZpZGVyIOeahOWFseWQjOmXrumimO+8jOWQhOWGmeS4gOS7veW/heeEtuWIhuWPieOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIHJvdW5kQ3JlZGl0cyh2YWx1ZTogbnVtYmVyKTogbnVtYmVyIHsKICByZXR1cm4gTWF0aC5yb3VuZCh2YWx1ZSAqIDEwMCkgLyAxMDAKfQoKLyoqCiAqIOaKiuWNleS9jeS4suW9kuS4gOWIsCoq5bGV56S65Y+j5b6EKirvvIzov5Tlm54gYCd0b2tlbidgIOaIliBgJ2NyZWRpdCdg44CCCiAqCiAqICMjIOS4uuS7gOS5iOmcgOimgeWug++8iOecn+Wunue8uumZt++8jDIwMjYtMTAtMDPvvIkKICoKICog5qC55Zug5LiN5Zyo44CM5aSa6LSm5Y+35rKh5rOV5ZCI6K6h44CN77yM6ICM5ZyoKirmnI3liqHnq6/miorlkIzkuIDkuKrljZXkvY3mi7zmiJDkuKTnp43lhpnms5UqKu+8iOWunua1i+mAkOWMhQogKiDljp/lgLzvvInvvJrotKblj7cgYOKApjAxQ0M3MzlBYCDnmoTljIXmmK8gYENhcGFjaXR5VW5pdDogJ2NyZWRpdCdg77yIQm9udXMgUGFjayAyNDEuNzjvvIkKICog5LiOIGAnY3JlZGl0cydg77yIRnJlZSBQbGFuIFN1YnNjcmlwdGlvbiAxMDDvvInvvIzotKblj7cgYOKApjI5Nzk1N0UxYCDnmoTmmK8gYCdjcmVkaXRzJ2DjgIIKICog5a6i5oi356uv55qE5oqY5Y+g5oCB5oyJKirljp/lp4vlrZfnrKbkuLIqKuWIhue7hCDih5IgYGNyZWRpdGAg5LiOIGBjcmVkaXRzYCDlkITmiJDkuIDnu4Qg4oeSIOS4pOS4qgogKiDotKblj7fokL3ov5vkuKTkuKrliIbnu4TvvIzlkIToh6rmuLLmn5PkuIDmrKHjgIznp6/liIbjgI3moIfnrb7jgIIKICoKICog4pqg77iPIOWPo+W+hO+8mioq5YiG57uE6ZSu5b+F6aG75LiO5bGV56S65ZCN5ZCM5rqQKirjgILlh6HmmK/lsZXnpLrlsYLkvJrmmL7npLrmiJDjgIznp6/liIbjgI3nmoTljZXkvY3kuLLvvIzlsLHlv4XpobsKICog6JC96L+b5ZCM5LiA5Liq5YiG57uE44CC5pWF5YiG57uE5YmN5LiA5b6L6LWw5pys5Ye95pWw77yMYHRva2VuYCDkuI7np6/liIYqKuS4jeS6kuebuOaKmOeulyoq77yI5YiG5Lik57uE77yJ44CCCiAqCiAqIOKaoO+4jyDkuI7lrqLmiLfnq68gYHBsdWdpbi1zcmMvY2xpZW50L2NyZWRpdHMtZm9ybWF0LmpzYCDnmoQgYG5vcm1hbGl6ZVVuaXRgCiAqICoq5b+F6aG76YCQ5a2X562J5Lu3KirvvJrlrr/kuLvnrpflpZfppJDor7vmlbDjgIHlrqLmiLfnq6/nrpfkvZnpop3liIbnu4TvvIzkuKTovrnkuI3kuIDoh7TlsLHkvJrlh7rnjrAKICog44CM5aWX6aSQ5oyJ5LiA5Liq5Y2V5L2N44CB5L2Z6aKd5oyJ5Y+m5LiA5Liq5Y2V5L2N44CN55qE6Ieq55u455+b55u+44CC5LiA6Ie05oCn55SxCiAqIGB0ZXN0cy91bml0L3VzYWdlLWJhZGdlLWNsaWVudC5zcGVjLnRzYCDpgJDpobnmr5Tlr7nplIHmrbvjgIIKICoKICog4pqg77iPICoq5LiN6KaB55So5a6D5pS55YaZIGBDcmVkaXRQYWNrYWdlLnVuaXRgKirvvJrpgqPph4zopoHkv53nlZnmnI3liqHnq6/ljp/lgLzvvIjorr7nva7pobXnmoTpgJDljIUKICog5piO57uG44CBYGJhZGdlUGxhbkZvcmAg55qE5YyF5ZCN5Yy56YWN6YO95L6d6LWW5a6D77yJ44CC5b2S5LiA5YyW5Y+q5Y+R55Sf5Zyo44CM5b2T5YiG57uE6ZSuL+WxleekuuWQjeeUqOOAjQogKiDnmoTpgqPkuIDmraXjgIIKICovCmV4cG9ydCBmdW5jdGlvbiBub3JtYWxpemVDcmVkaXRVbml0KHVuaXQ6IHN0cmluZyk6ICd0b2tlbicgfCAnY3JlZGl0JyB7CiAgcmV0dXJuIHVuaXQgPT09ICd0b2tlbicgPyAndG9rZW4nIDogJ2NyZWRpdCcKfQoKLyoqIOmihuWPlumineW6pueahOWNleS9je+8iOS4jiB7QGxpbmsgbm9ybWFsaXplQ3JlZGl0VW5pdH0g5ZCM5Z+f77yJ44CCICovCmV4cG9ydCB0eXBlIENsYWltVW5pdCA9ICd0b2tlbicgfCAnY3JlZGl0JwoKLyoqCiAqIOaKiuS7u+aEj+WAvOW9kuS4gOWIsCB7QGxpbmsgQ2xhaW1Vbml0fe+8iOe8uuecgSBgY3JlZGl0YO+8ieOAggogKgogKiDimqDvuI8g5a2Y5Zyo55qE55CG55Sx77yaYENsYWltT3V0Y29tZS51bml0YCDmmK8qKuWPr+mAiSoq5a2X5q6177yM5LiU6KaB6Z2i5a+5IFJQQyDkvKDmnaXnmoQKICog5pyq55+l5YC844CC55u05o6l55SoIGBub3JtYWxpemVDcmVkaXRVbml0YCDopoHmsYLosIPnlKjmlrnlhYjlgZogYHR5cGVvZmAg5Yik5pat77yMCiAqIOavj+S4qua2iOi0ueeCueWQhOWGmeS4gOmBjeW/heeEtua8guenu+OAggogKi8KZXhwb3J0IGZ1bmN0aW9uIGNsYWltVW5pdE9mKHVuaXQ6IHVua25vd24pOiBDbGFpbVVuaXQgewogIHJldHVybiBub3JtYWxpemVDcmVkaXRVbml0KHR5cGVvZiB1bml0ID09PSAnc3RyaW5nJyA/IHVuaXQgOiAnJykKfQoKLyoqCiAqIOKYhSDpop3luqbmlbDlgLznmoQqKuWNleS9jeaEn+efpea4suafkyoq77yI5a6/5Li75L6n77yMMjAyNi0xMC0wNO+8ieOAggogKgogKiAjIyDkuLrku4DkuYjlrr/kuLvkuZ/pnIDopoHmoLzlvI/ljJbvvIjnnJ/lrp7nvLrpmbfvvIznlKjmiLfmiqXpmpzvvIkKICoKICog55So5oi35oql6Zqc5Y6f5paH77yaCiAqID4g5o+S5Lu255qE6L+Z5Liq5LiA6ZSu562+5Yiw77yMWmNvZGUg6I635b6X55qE5pivIHRva2VuIOaVsOmHj++8jOS9huaYr+i/memHjOaYvuekuuaIkOiOt+W+l+enr+WIhuOAggogKiA+IOato+aWh+OAjOKAplpDb2Rl77yI5pm66LCx77yJKzEwMDAwMDAwMO+8iOWFsSArMTAwMDAwMTAw77yJ44CNCiAqID4g5bqU5b2T5pi+56S65Li644CM4oCmWkNvZGXvvIjmmbrosLHvvIkrMTAwTXRva2Vu77yI5YWxICsxMDBNdG9rZW4sICsxMDDnp6/liIbvvInjgI0KICoKICog5qC55Zug5LiN5Zyo5p+Q5LiA5aSE5paH5qGI77yM6ICM5ZyoKirmsYfmgLvmiorkuI3lkIzph4/nurLliqDmiJDkuobkuIDkuKrmoIfph48qKu+8mgogKiBgY29tcHV0ZUNsYWltU3VtbWFyeWAg5oqKIDEg5Lq/IHRva2VuIOS4jiAxMDAg56ev5YiG55u45Yqg5b6XIGB0b3RhbENyZWRpdGDvvIwKICog5Y2V5L2N5L+h5oGv5Zyo6L+Z5LiA5bGC5bCx5Lii5LqG77yb5LiL5ri45peg6K665oCO5LmI5YaZ6YO95Y+q6IO95qCH5LiA5Liq44CM56ev5YiG44CN44CCCiAqIOaVheS/ruazleaYryoq6K6p5Y2V5L2N5LiA6Lev5Lyg5Yiw5riy5p+T5bGCKirvvIhgdG90YWxCeVVuaXRg77yJ77yM6ICM5LiN5piv5Zyo5paH5qGI6YeM54yc44CCCiAqCiAqIOKaoO+4jyDoh6rliqjnrb7liLDnmoTpgJDmuKDpgZPmloflrZfvvIhgYXV0by1jaGVja2luLnRzYCDnmoQgYGRlc2NyaWJlQ2hhbm5lbGAgLwogKiBgZGVzY3JpYmVSdW5g77yJ5pivKirlrr/kuLvkvqfkuqflh7rjgIHokL3nm5jlkI7ljp/moLflsZXnpLoqKueahOWtl+espuS4su+8jOayoeacieacuuS8muS6pOe7mQogKiDlrqLmiLfnq6/moLzlvI/ljJYg4oCU4oCUIOaVheWuv+S4u+W/hemhu+iHquW4puS4gOS7veOAgui/meS4jiBgbm9ybWFsaXplQ3JlZGl0VW5pdGAg55qE5aSE5aKDCiAqIOWQjOWboO+8iOWuouaIt+erryBidW5kbGUg5LiN6IO9IGltcG9ydCDlrr/kuLvku6PnoIHvvInvvIzkuIDoh7TmgKfnlLEKICogYHRlc3RzL3VuaXQvY2xhaW0tdW5pdC1wYXJpdHkuc3BlYy50c2Ag6YCQ6aG56ZSB5q2744CCCiAqCiAqIOKaoO+4jyAqKuenr+WIhuS4jeWOi+e8qeOAgXRva2VuIOaJjeWOi+e8qSoq77ya56ev5YiG5L2Z6aKd55qE546w5a6e6YeP57qn5pivIGAxMjM0NTYuNzhgCiAqIO+8iElERSDpobbpg6jlsLHmmK/ov5nkuKrnsr7luqbvvInvvIzljovmiJAgYDEyMy40NktgIOS8muiuqeeUqOaIt+aXoOazleS4juWumOaWueeVjOmdouaguOWvue+8mwogKiDogIwgdG9rZW4g5Yqo6L6E5LiK5Lq/77yM5LiN5Y6L57yp5qC55pys6K+75LiN5Ye66YeP57qn44CC6L+Z5LiO5a6i5oi356uvCiAqIGBjcmVkaXRzLWZvcm1hdC5qc2Ag55qEIGBmb3JtYXRDcmVkaXRzYCAvIGBmb3JtYXRUb2tlbnNgIOWPo+W+hOmAkOWtl+S4gOiHtOOAggogKi8KCi8qKiDnp6/liIbvvJrmlbTmlbDkuI3luKblsI/mlbDkvY3vvIzmnInlsI/mlbDmiY3kv53nlZnkuKTkvY3vvIjkuI7lrqLmiLfnq68gYGZvcm1hdENyZWRpdHNgIOS4gOiHtO+8ieOAgiAqLwpleHBvcnQgZnVuY3Rpb24gZm9ybWF0Q3JlZGl0QW1vdW50KHZhbHVlOiBudW1iZXIpOiBzdHJpbmcgewogIGlmICghTnVtYmVyLmlzRmluaXRlKHZhbHVlKSkgcmV0dXJuICc/JwogIHJldHVybiBOdW1iZXIuaXNJbnRlZ2VyKHZhbHVlKSA/IFN0cmluZyh2YWx1ZSkgOiB2YWx1ZS50b0ZpeGVkKDIpCn0KCi8qKiB0b2tlbu+8mmA+PSAxZTZgIOKGkiBgOTQuNTRNYO+8m2A+PSAxZTNgIOKGkiBgOTQ1LjM5S2DvvJvlhbbkvZnlj5bmlbTvvIjkuI7lrqLmiLfnq68gYGZvcm1hdFRva2Vuc2Ag5LiA6Ie077yJ44CCICovCmV4cG9ydCBmdW5jdGlvbiBmb3JtYXRUb2tlbkFtb3VudCh2YWx1ZTogbnVtYmVyKTogc3RyaW5nIHsKICBpZiAoIU51bWJlci5pc0Zpbml0ZSh2YWx1ZSkpIHJldHVybiAnPycKICBjb25zdCBhYnMgPSBNYXRoLmFicyh2YWx1ZSkKICBpZiAoYWJzID49IDFlNikgcmV0dXJuIGAkeyh2YWx1ZSAvIDFlNikudG9GaXhlZCgyKX1NYAogIGlmIChhYnMgPj0gMWUzKSByZXR1cm4gYCR7KHZhbHVlIC8gMWUzKS50b0ZpeGVkKDIpfUtgCiAgcmV0dXJuIFN0cmluZyhNYXRoLnJvdW5kKHZhbHVlKSkKfQoKLyoqIOWNleS9jeeahOWxleekuuWQje+8iOS4juWuouaIt+erryBgdW5pdExhYmVsYCDkuIDoh7TvvInjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGNsYWltVW5pdExhYmVsKHVuaXQ6IENsYWltVW5pdCk6IHN0cmluZyB7CiAgcmV0dXJuIHVuaXQgPT09ICd0b2tlbicgPyAnVG9rZW4nIDogJ+enr+WIhicKfQoKLyoqCiAqIOS4gOS4quOAjOaVsOWAvCArIOWNleS9jeOAjeeahOWujOaVtOivu+aVsO+8jOWmgiBgMTAwLjAwTVRva2VuYCAvIGA4MDDnp6/liIZg44CCCiAqCiAqIOKaoO+4jyAqKuaVsOWAvOS4juWNleS9jeS5i+mXtOS4jeeVmeepuuagvCoq77ya6L+Z5piv5pys5LuT5bqT5pei5pyJ55qE5bGV56S65oOv5L6L77yI55So6YeP5b695qCH6YeMCiAqIFpDb2RlIOeahOS9memineWwsea4suafk+aIkCBgOTQuNTRNVG9rZW5g77yM6KeBIGBiYWRnZS1tb2RlbC5qc2Ag55qEIGByZWFkaW5nT2Zg77yJ77yMCiAqIOS5n+S4jueUqOaIt+WcqOacrOasoeaKpemanOmHjOe7meWHuueahOacn+acm+aWh+ahiCBgKzEwME10b2tlbmAg5ZCM5b2i44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gZm9ybWF0VW5pdEFtb3VudCh2YWx1ZTogbnVtYmVyLCB1bml0OiBDbGFpbVVuaXQpOiBzdHJpbmcgewogIGNvbnN0IHRleHQgPSB1bml0ID09PSAndG9rZW4nID8gZm9ybWF0VG9rZW5BbW91bnQodmFsdWUpIDogZm9ybWF0Q3JlZGl0QW1vdW50KHZhbHVlKQogIHJldHVybiBgJHt0ZXh0fSR7Y2xhaW1Vbml0TGFiZWwodW5pdCl9YAp9CgovKiog5oyJ5Y2V5L2N5YiG57uE55qE5ZCI6K6h44CCKirkuKTkuKrplK7mgZLlrZjlnKgqKu+8iOaXoOivpeWNleS9jeeahOmihuWPluaXtuS4uiAw77yJ44CCICovCmV4cG9ydCB0eXBlIENsYWltVG90YWxzQnlVbml0ID0gUmVjb3JkPENsYWltVW5pdCwgbnVtYmVyPgoKLyoqCiAqIOaKiuaMieWNleS9jeWIhue7hOeahCoq6aKG5Y+W5omA5b6XKirmi7zmiJDkuIDmrrXmlofmoYjvvJpgKzEwMC4wME1Ub2tlbiwgKzEwMOenr+WIhmDjgIIKICoKICog4pqg77iPICoq5q+P5Liq5Y2V5L2N5ZCE5bim5LiA5LiqIGArYCoq77yI5LiN5piv5pW05q615YWx55So5LiA5Liq77yJ77ya6L+Z5piv55So5oi35oql6Zqc5pe257uZ5Ye655qECiAqIOacn+acm+aWh+ahiOeahOW9ouaAgSDigJTigJQg5Y6f5paH44CM5bqU5b2T5pi+56S65Li6IGDigKZaQ29kZe+8iOaZuuiwse+8iSsxMDBNdG9rZW4KICog77yI5YWxICsxMDBNdG9rZW4sICsxMDDnp6/liIbvvIlg44CN44CC5pW05q615YWx55So5Lya5riy5p+T5oiQIGArMTAwTXRva2VuLCAxMDDnp6/liIZg77yMCiAqIOesrOS6jOS4quWNleS9jeeci+i1t+adpeWDj+OAjOS4jeaYr+acrOasoemihuWIsOeahOOAjeOAggogKgogKiDimqDvuI8g5Ye95pWw5ZCN5bimICoqR2FpbnMqKu+8mmArYCDmmK/jgIzmnKzmrKHojrflvpfjgI3nmoTor63kuYnvvIwqKuS4jeimgSoq5ou/5a6D5riy5p+T5L2Z6aKdCiAqIO+8iOS9memineayoeaciSBgK2DvvInjgILov5nmmK/mioogYCtgIOaUvui/m+acrOWHveaVsOiAjOS4jeaYr+eVmee7meiwg+eUqOaWueaLvOeahOeQhueUsSDigJTigJQKICog5LiA5pem6LCD55So5pa55ZCE5ou85ZCE55qE77yM5Lik5aSE55WM6Z2i5bCx5Lya5ryC56e777yI5pys5LuT5bqT5bey5pyJ5aSa5qyh5YWI5L6L77yJ44CCCiAqCiAqIOKaoO+4jyAqKumhuuW6j+WbuuWumiB0b2tlbiDihpIgY3JlZGl0KirvvIjkuI3mmK/lrZfmr43luo/vvInvvJrnlKjmiLfnu5nnmoTmnJ/mnJvmlofmoYjlsLHmmK8KICogdG9rZW4g5Zyo5YmN44CC6aG65bqP5Zu65a6a5Lmf6K6p5riy5p+T56iz5a6a77yM5LiN5Zug5a+56LGh6ZSu5bqP5Y+Y5YyW6ICM5oqW5Yqo44CCCiAqCiAqIOKaoO+4jyDlj6rliJcqKumdnumbtioq5Y2V5L2N77ya57uZ44CM5pys5qyh5rKh5pyJIHRva2VuIOmihuWPluOAjeeahOa4oOmBk+a4suafkyBgKzBUb2tlbmAg5piv5Zmq6Z+z44CCCiAqIOWFqOS4uumbtuaXtui/lOWbniBgbnVsbGDvvIzosIPnlKjmlrnmja7mraQqKuaVtOauteS4jea4suafkyoq77yI6ICM5LiN5piv5riy5p+T5LiA5Liq56m65ous5Y+377yJ44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gZm9ybWF0Q2xhaW1HYWlucyh0b3RhbHM6IFBhcnRpYWw8Q2xhaW1Ub3RhbHNCeVVuaXQ+IHwgdW5kZWZpbmVkKTogc3RyaW5nIHwgbnVsbCB7CiAgaWYgKHRvdGFscyA9PT0gdW5kZWZpbmVkIHx8IHRvdGFscyA9PT0gbnVsbCB8fCB0eXBlb2YgdG90YWxzICE9PSAnb2JqZWN0JykgcmV0dXJuIG51bGwKICBjb25zdCBwYXJ0czogc3RyaW5nW10gPSBbXQogIGZvciAoY29uc3QgdW5pdCBvZiBbJ3Rva2VuJywgJ2NyZWRpdCddIGFzIGNvbnN0KSB7CiAgICBjb25zdCB2YWx1ZSA9IE51bWJlcih0b3RhbHNbdW5pdF0pCiAgICBpZiAoIU51bWJlci5pc0Zpbml0ZSh2YWx1ZSkgfHwgdmFsdWUgPD0gMCkgY29udGludWUKICAgIHBhcnRzLnB1c2goYCske2Zvcm1hdFVuaXRBbW91bnQodmFsdWUsIHVuaXQpfWApCiAgfQogIHJldHVybiBwYXJ0cy5sZW5ndGggPT09IDAgPyBudWxsIDogcGFydHMuam9pbignLCAnKQp9Cg==
+/** 各渠道共用的积分类型、单位与格式化工具。具体网络协议由各渠道注入。 */
+
+/** 签到活动状态（字段名已转为 camelCase）。 */
+export interface CheckinStatus {
+  /** 活动是否进行中。false 时不应尝试领取 */
+  active: boolean
+  /** 今日是否已签到 —— 领取判定的权威依据 */
+  todayCheckedIn: boolean
+  /** 连续签到天数 */
+  streakDays: number
+  /** 每日可领积分 */
+  dailyCredit: number
+  /** 今日已领积分 */
+  todayCredit: number
+  /** 今日是否为连续奖励日 */
+  isStreakDay: boolean
+  /** 累计已领积分 */
+  totalCredits: number
+  /** 已签到日期列表（如 ["2026-09-14"]） */
+  checkinDates: string[]
+  /** 活动名（如「开学季」） */
+  activityName: string
+
+  themeName: string
+  /** 活动结束时间 */
+  endTime: string
+  /**
+   * 该账号**需要用户先去别处操作**才能参与签到（如未开通活动）。
+   *
+   * 与 {@link ClaimOutcome} 的同名字段同义 —— 见那里的详细说明。
+   */
+  actionRequired?: boolean
+}
+
+/**
+ * 一次领取的结果。
+ *
+ * ## `actionRequired`：把「需要用户操作」变成**显式语义**，而不是藏在文案里
+ *
+ * **真实缺陷（用户报障，2026-09-26）**：用本插件经 GitHub 授权**新注册**的
+ * Qoder 账号尚未在 Qoder 侧开通每日领取，一键签到只说「当前没有可领取的活动」，
+ * 用户不知道该怎么办。后端其实已给出可操作文案，但汇总行只显示计数
+ * 「N 个活动未开启」，**用户看不到那条提示**。
+ *
+ * 修法不仅是在 UI 里多显示一句 message —— 那会让「这条 inactive 需要用户操作」
+ * 这一语义**只存在于中文文案里**，前端（纯 JS，无类型检查）只能靠
+ * 「有没有 message」去猜。故补一个**显式可选字段**：
+ *
+ * - 置 `true` 时，调用方应在结果里**单独、醒目地**展示该 message
+ *   （它是给用户的行动指引，混在计数行里会被读漏）；
+ * - 不置或 `false` 时按普通 `inactive` 处理（如「今天活动暂未开始」）；
+ * - **可选**字段，故另外五个 provider（与所有既有调用方）无需改动，
+ *   与 `src/trae-credits.ts` 用 `ClaimOutcome & { … }` 追加字段的先例同型。
+ *
+ * ⚠️ 与 `checkin-all.js`/`channel-pack.js` 的约定：前端判 `actionRequired === true`
+ * **而不是**判 message 是否非空、更不是判文案内容 —— 后者会随措辞变化而失效。
+ *
+ * ## ⚠️ `coversToday`：把「这次的结果算不算**今天这一轮**」变成显式语义
+ *
+ * **真实缺陷（2026-10-02 审查 PR !33 定位）**：`already-claimed` 这个 kind
+ * **天然有歧义** —— 它只说明「服务端认为没有可领的了」，而「没有可领的」在某些
+ * 渠道里**不等于**「今天这条已领」。典型是 Qoder：活动**每日 10:00（UTC+8）
+ * 才刷新**（服务端原文：「每日 10:00（UTC+8）刷新，领取后 30 天有效」）。
+ * 于是上午 9 点那次查询看到的是**昨天**那条 `CLAIMED`，返回
+ * `already-claimed`；上层若拿它当「今天已处理」的凭证记档，当天 10 点刷新后
+ * 就再也不会去领 —— **每天静默漏掉 100 积分**。
+ *
+ * 修法不靠给每个渠道配一张「刷新时刻表」（那必然漂移），而是让**产出方自己
+ * 回答**「我这条结果覆盖的是不是今天这一轮」：
+ * - `coversToday` 缺省视为 `true` ⇒ 绝大多数渠道（每日签到语义）一行不用改；
+ * - 观察到的是「刷新前的那一轮」时置 `false`。
+ * 于是记账方（`auto-checkin.ts` 的 `shouldMarkToday`）根本不需要知道任何渠道的
+ * 日界细节，只要数「有几条能证明今天已被处理」。
+ *
+ * ⚠️ 判据只能由**看得见该渠道刷新语义的那一层**给出（当前是 `qoder-credits.ts`），
+ * 不要在汇总层用猜测补 —— 那正是本缺陷的成因。
+ */
+export interface ClaimOutcomeCommon {
+  /**
+   * 本次结果是否**覆盖「今天」这一轮**（缺省 `true`）。
+   *
+   * 置 `false` 表示「看到的是刷新前/上一轮的痕迹」，据此**不得**认定今天
+   * 已处理（见上方缺陷说明）。
+   */
+  coversToday?: boolean
+}
+
+export type ClaimOutcome =
+  | (ClaimOutcomeCommon & {
+      kind: 'claimed'
+      credit: number
+      streakDays: number
+      isStreakDay: boolean
+      delayedMessage?: string
+      /**
+       * ★ `credit` 的单位（2026-10-03 新增）。
+       *
+       * ⚠ **缺省按「积分」处理** ⇒ 其余 provider 行为逐字不变。
+       *   ZCode 下发 `unit_type: "token"`（实测），1 亿 token 若按积分显示
+       *   就是错的 ⇒ 它显式传 `unit: token`。
+       *   展示侧用 `formatUnits(credit, unit)` / `unitLabel(unit)`。
+       */
+      unit?: 'token' | 'credit'
+    })
+  | (ClaimOutcomeCommon & { kind: 'already-claimed'; message: string })
+  | (ClaimOutcomeCommon & { kind: 'inactive'; message: string; actionRequired?: boolean })
+  | (ClaimOutcomeCommon & { kind: 'failed'; code: number; message: string })
+
+/**
+ * 积分资源包（`get-user-resource` 响应里 `Accounts[]` 的一项）。
+ *
+ * ## 一个账号为什么有多个包
+ *
+ * ## 两个 "Remain" 字段的口径差异（关键）
+ *
+ * 响应里同时有两个剩余值，**含义完全不同**：
+ *
+ * | 字段                     | 含义                     | 实测（体验版包） |
+ * |--------------------------|--------------------------|------------------|
+ * | `CapacityRemain`         | 该包的**终身**剩余       | 500              |
+ * | `CycleCapacityRemain`    | 该包**本计费周期**剩余   | 0                |
+ *
+ * IDE 顶部的 "Credits Balance" 用的是**周期口径**（`CycleCapacityRemain`）：
+ * 实测该账号终身口径求和为 655.67，而 IDE 显示 155.67 —— 差额 500 正是那个
+ * 「终身还剩 500、但本周期已一分不剩」的体验版包。用错字段会让数字凭空多出
+ * 一大截，且用户无从核对。
+ */
+export interface CreditPackage {
+
+  name: string
+  /** 额度单位（'credit' / 'credits'） */
+  unit: string
+  /** 本计费周期剩余额度（IDE 展示口径，精确值含小数） */
+  remaining: number
+  /** 本计费周期总额度（精确值） */
+  total: number
+  /** 本计费周期已用额度（精确值） */
+  used: number
+  /**
+   * 该包是否仍然有效。
+   *
+   * 判定：服务端 `Status !== 3`（实测 3 = 已过期）且未过 `ExpiredTime`。
+   * 失效包仍会出现在 `Accounts[]` 里（额度可能非 0），UI 需要能区分出来，
+   * 否则用户会以为那些额度还能用。
+   */
+  active: boolean
+  /** 计量周期开始时间（服务端本地时间字符串，可能为空） */
+  cycleStartTime: string
+  /** 计量周期结束时间（服务端本地时间字符串，可能为空） */
+  cycleEndTime: string
+  /** 该包自身的失效时间（可能为空 = 无固定失效时间） */
+  expiredTime: string
+  /**
+   * 该包的**扣费截止时间**（毫秒时间戳；实测缺失或 0 = 服务端未下发）。
+   *
+   * ⚠️ **这才是「这批积分什么时候作废」的字段**，与 `expiredTime` 不是一回事：
+   * 实测（2026-09-29，两站各取真实账号）有效包的 `ExpiredTime` **一律为空串**，
+   * 它只在包**真正失效之后**由服务端回填（此时 `Status` 已变 3、余额已归零）；
+   * 而 `DeductionEndTime` 在包还有效时就有值，且两站的实测分布差距极大：
+   *
+   * ⇒ 判「会不会近期作废」**只能用本字段**：套餐（订阅）包的周期虽短，
+   * 扣费截止却在 8 年后，取 `CycleEndTime` 会把每月刷新的套餐误判成快作废。
+   *
+   * ⚠️ 可选字段：其余 provider 的余额解析器（loomy / qoder / trae / …）不产出它，
+   * 依赖方必须把 `undefined` 当作「到期时间未知」而不是「已过期」。
+   */
+  deductionEndTime?: number
+}
+
+/** 账号的积分余额汇总。 */
+export interface CreditBalance {
+  /**
+   * 当前可用总余额（各**有效**包的本周期剩余之和）。
+   *
+   * 这个口径与 IDE 顶部的 "Credits Balance" 一致，用户可直接核对。
+   *
+   * 刻意不用服务端的 `TotalDosage`：它是**终身口径**且取整（实测同一响应里
+   * TotalDosage=655 而 IDE 显示 155.67），既口径不对又有截断误差。
+   */
+  total: number
+  /** 各资源包明细（含已失效的，由 `active` 区分） */
+  packages: CreditPackage[]
+  /**
+   * 已失效包里的剩余额度合计。
+   *
+   * 单独给出而不是并进 `total`：这些额度服务端仍会返回，但实际不可用于扣费。
+   * UI 可以据此提示「另有 N 已失效」，既不误导也不丢信息。
+   */
+  expiredTotal: number
+}
+
+/**
+ * 把额度规整为两位小数。
+ *
+ * 用 `Math.round(v * 100) / 100` 而不是 `toFixed` 后 parse：后者对
+ * 负数与极大值的行为不一致，且返回字符串会污染数值类型。这里只处理
+ * 服务端下发的正数额度，乘法取整足够且结果仍是 number。
+ *
+ * 导出供其它 provider 复用（`qoder-credits.ts`）：多包相加的浮点尾数噪声
+ * 是所有 provider 的共同问题，各写一份必然分叉。
+ */
+export function roundCredits(value: number): number {
+  return Math.round(value * 100) / 100
+}
+
+/**
+ * 把单位串归一到**展示口径**，返回 `'token'` 或 `'credit'`。
+ *
+ * ## 为什么需要它（真实缺陷，2026-10-03）
+ *
+ * 根因不在「多账号没法合计」，而在**服务端把同一个单位拼成两种写法**（实测逐包
+ * 原值）：账号 `…01CC739A` 的包是 `CapacityUnit: 'credit'`（Bonus Pack 241.78）
+ * 与 `'credits'`（Free Plan Subscription 100），账号 `…297957E1` 的是 `'credits'`。
+ * 客户端的折叠态按**原始字符串**分组 ⇒ `credit` 与 `credits` 各成一组 ⇒ 两个
+ * 账号落进两个分组，各自渲染一次「积分」标签。
+ *
+ * ⚠️ 口径：**分组键必须与展示名同源**。凡是展示层会显示成「积分」的单位串，就必须
+ * 落进同一个分组。故分组前一律走本函数，`token` 与积分**不互相折算**（分两组）。
+ *
+ * ⚠️ 与客户端 `plugin-src/client/credits-format.js` 的 `normalizeUnit`
+ * **必须逐字等价**：宿主算套餐读数、客户端算余额分组，两边不一致就会出现
+ * 「套餐按一个单位、余额按另一个单位」的自相矛盾。一致性由
+ * `tests/unit/usage-badge-client.spec.ts` 逐项比对锁死。
+ *
+ * ⚠️ **不要用它改写 `CreditPackage.unit`**：那里要保留服务端原值（设置页的逐包
+ * 明细、`badgePlanFor` 的包名匹配都依赖它）。归一化只发生在「当分组键/展示名用」
+ * 的那一步。
+ */
+export function normalizeCreditUnit(unit: string): 'token' | 'credit' {
+  return unit === 'token' ? 'token' : 'credit'
+}
+
+/** 领取额度的单位（与 {@link normalizeCreditUnit} 同域）。 */
+export type ClaimUnit = 'token' | 'credit'
+
+/**
+ * 把任意值归一到 {@link ClaimUnit}（缺省 `credit`）。
+ *
+ * ⚠️ 存在的理由：`ClaimOutcome.unit` 是**可选**字段，且要面对 RPC 传来的
+ * 未知值。直接用 `normalizeCreditUnit` 要求调用方先做 `typeof` 判断，
+ * 每个消费点各写一遍必然漂移。
+ */
+export function claimUnitOf(unit: unknown): ClaimUnit {
+  return normalizeCreditUnit(typeof unit === 'string' ? unit : '')
+}
+
+/**
+ * ★ 额度数值的**单位感知渲染**（宿主侧，2026-10-04）。
+ *
+ * ## 为什么宿主也需要格式化（真实缺陷，用户报障）
+ *
+ * 用户报障原文：
+ * > 插件的这个一键签到，Zcode 获得的是 token 数量，但是这里显示成获得积分。
+ * > 正文「…ZCode（智谱）+100000000（共 +100000100）」
+ * > 应当显示为「…ZCode（智谱）+100Mtoken（共 +100Mtoken, +100积分）」
+ *
+ * 根因不在某一处文案，而在**汇总把不同量纲加成了一个标量**：
+ * `computeClaimSummary` 把 1 亿 token 与 100 积分相加得 `totalCredit`，
+ * 单位信息在这一层就丢了；下游无论怎么写都只能标一个「积分」。
+ * 故修法是**让单位一路传到渲染层**（`totalByUnit`），而不是在文案里猜。
+ *
+ * ⚠️ 自动签到的逐渠道文字（`auto-checkin.ts` 的 `describeChannel` /
+ * `describeRun`）是**宿主侧产出、落盘后原样展示**的字符串，没有机会交给
+ * 客户端格式化 —— 故宿主必须自带一份。这与 `normalizeCreditUnit` 的处境
+ * 同因（客户端 bundle 不能 import 宿主代码），一致性由
+ * `tests/unit/claim-unit-parity.spec.ts` 逐项锁死。
+ *
+ * ⚠️ **积分不压缩、token 才压缩**：积分余额的现实量级是 `123456.78`
+ * （IDE 顶部就是这个精度），压成 `123.46K` 会让用户无法与官方界面核对；
+ * 而 token 动辄上亿，不压缩根本读不出量级。这与客户端
+ * `credits-format.js` 的 `formatCredits` / `formatTokens` 口径逐字一致。
+ */
+
+/** 积分：整数不带小数位，有小数才保留两位（与客户端 `formatCredits` 一致）。 */
+export function formatCreditAmount(value: number): string {
+  if (!Number.isFinite(value)) return '?'
+  return Number.isInteger(value) ? String(value) : value.toFixed(2)
+}
+
+/** token：`>= 1e6` → `94.54M`；`>= 1e3` → `945.39K`；其余取整（与客户端 `formatTokens` 一致）。 */
+export function formatTokenAmount(value: number): string {
+  if (!Number.isFinite(value)) return '?'
+  const abs = Math.abs(value)
+  if (abs >= 1e6) return `${(value / 1e6).toFixed(2)}M`
+  if (abs >= 1e3) return `${(value / 1e3).toFixed(2)}K`
+  return String(Math.round(value))
+}
+
+/** 单位的展示名（与客户端 `unitLabel` 一致）。 */
+export function claimUnitLabel(unit: ClaimUnit): string {
+  return unit === 'token' ? 'Token' : '积分'
+}
+
+/**
+ * 一个「数值 + 单位」的完整读数，如 `100.00MToken` / `800积分`。
+ *
+ * ⚠️ **数值与单位之间不留空格**：这是本仓库既有的展示惯例（用量徽标里
+ * ZCode 的余额就渲染成 `94.54MToken`，见 `badge-model.js` 的 `readingOf`），
+ * 也与用户在本次报障里给出的期望文案 `+100Mtoken` 同形。
+ */
+export function formatUnitAmount(value: number, unit: ClaimUnit): string {
+  const text = unit === 'token' ? formatTokenAmount(value) : formatCreditAmount(value)
+  return `${text}${claimUnitLabel(unit)}`
+}
+
+/** 按单位分组的合计。**两个键恒存在**（无该单位的领取时为 0）。 */
+export type ClaimTotalsByUnit = Record<ClaimUnit, number>
+
+/**
+ * 把按单位分组的**领取所得**拼成一段文案：`+100.00MToken, +100积分`。
+ *
+ * ⚠️ **每个单位各带一个 `+`**（不是整段共用一个）：这是用户报障时给出的
+ * 期望文案的形态 —— 原文「应当显示为 `…ZCode（智谱）+100Mtoken
+ * （共 +100Mtoken, +100积分）`」。整段共用会渲染成 `+100Mtoken, 100积分`，
+ * 第二个单位看起来像「不是本次领到的」。
+ *
+ * ⚠️ 函数名带 **Gains**：`+` 是「本次获得」的语义，**不要**拿它渲染余额
+ * （余额没有 `+`）。这是把 `+` 放进本函数而不是留给调用方拼的理由 ——
+ * 一旦调用方各拼各的，两处界面就会漂移（本仓库已有多次先例）。
+ *
+ * ⚠️ **顺序固定 token → credit**（不是字母序）：用户给的期望文案就是
+ * token 在前。顺序固定也让渲染稳定，不因对象键序变化而抖动。
+ *
+ * ⚠️ 只列**非零**单位：给「本次没有 token 领取」的渠道渲染 `+0Token` 是噪音。
+ * 全为零时返回 `null`，调用方据此**整段不渲染**（而不是渲染一个空括号）。
+ */
+export function formatClaimGains(totals: Partial<ClaimTotalsByUnit> | undefined): string | null {
+  if (totals === undefined || totals === null || typeof totals !== 'object') return null
+  const parts: string[] = []
+  for (const unit of ['token', 'credit'] as const) {
+    const value = Number(totals[unit])
+    if (!Number.isFinite(value) || value <= 0) continue
+    parts.push(`+${formatUnitAmount(value, unit)}`)
+  }
+  return parts.length === 0 ? null : parts.join(', ')
+}

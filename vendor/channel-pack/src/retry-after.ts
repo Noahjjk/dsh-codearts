@@ -1,1 +1,77 @@
-LyoqCiAqIGByZXRyeS1hZnRlcmAg5ZON5bqU5aS06Kej5p6Q77yI56eS5pWw5oiWIEhUVFAg5pel5pyf77yJ4oaSIOavq+enkuOAggogKgogKiAjIyDkuLrku4DkuYjlv4Xpobvlj6rmnInkuIDku73lrp7njrAKICoKICog5ZCM5LiA5Lu95Yik5o2u5q2k5YmN5Zyo5pys5LuT5bqT5pyJKirkuKTlpITnp4HmnInlrp7njrAqKu+8iGBvcGVuY29kZS1hZGFwdGVyLnRzYCDnmoQKICogYHBhcnNlUmV0cnlBZnRlckhlYWRlcmDjgIFgb3BlbmNvZGUtcHJvZHVjdC50c2Ag55qEIGBwYXJzZVJldHJ5QWZ0ZXJNc2DvvInvvIwKICog5YaF5a655Yeg5LmO6YCQ5a2X55u45ZCM44CC546w5ZyoIENsaW5lIOS5n+imgeeUqOWug++8iOacjeWKoeerr+WcqCA0Mjkg5LiK5Lya57uZ5Ye655yf5a6e562J5b6F5pe26ZW/77yJ77yMCiAqIOiLpeWGjeaKhOS4gOS7veWwseaYr+esrOS4ieS7vSDigJTigJQg6ICM5a6D5pyJ5Lik5LiqKirlv4XpobvkuIDoh7QqKueahOe7huiKgu+8jOaKhOa8j+S7u+S4gOS4qumDveS8mumdmem7mOWHuumUme+8mgogKgogKiAjIyDnu4boioIgMe+8mmAwYCDmmK/lkIjms5XlgLzvvIjjgIznq4vljbPop6PpmaTjgI3vvIkKICoKICog6LCD55So5pa55b+F6aG755SoIGA9PT0gdW5kZWZpbmVkYCDliKTnqbrjgILku7vkvZUgZmFsc3kg5Yik5o2u77yIYGlmICghbXMpYOOAgWBtcyA/PyDpu5jorqTlgLxgCiAqIOS5i+WklueahOiKseagt++8iemDveS8muaKiiBgMGAg5Y+Y5oiQ44CM5pyq55+l44CN77yM5YaN6YCA6YG/5LiA5bCP5pe2IOKAlOKAlCDpgqPkvJrorqnliJrooqvpmZDmtYHnmoTotKblj7cKICog55m955m96ZSB5LiA5bCP5pe244CCCiAqCiAqICMjIOe7huiKgiAy77ya57qv5pWw5a2X5b+F6aG76LWw44CM56eS44CN5YiG5pSv77yM5LiN6IO96JC95YiwIGBEYXRlLnBhcnNlYAogKgogKiBgRGF0ZS5wYXJzZSgnOTAwJylgIOS8muino+aekOaIkCAqKjE5NzAg5bm0KirnmoTmn5DkuKrml7bliLvvvIzkuo7mmK8gYGF0IC0gbm93YCDmmK/kuKrlt6jlpKfotJ/mlbDvvIwKICog6KKrIGBNYXRoLm1heCgwLCDigKYpYCDmirnmiJAgYDBg77yIPeOAjOeri+WNs+ino+mZpOOAje+8ieKAlOKAlCDpop3luqbliJrnlKjlsL3nmoTotKblj7fkvJrooqvpqazkuIrph43pgInvvIwKICog5b2i5oiQKirml6DpmZDnqbrovawqKu+8iGBvcGVuY29kZS1wcm9kdWN0LnRzYCDnmoTms6jph4rph4zorrDnnYDov5nkuKrlnZHvvInjgIIKICovCgovKioKICog6Kej5p6QIGByZXRyeS1hZnRlcmAg5aS05YC844CCCiAqCiAqIEBwYXJhbSByYXcg5aS06YOo5Y6f5paH77yIYG51bGxgIC8g56m65LiyIC8gYHVuZGVmaW5lZGAg6YO96KGo56S644CM5pyN5Yqh56uv5rKh57uZ44CN77yJ44CCCiAqIEBwYXJhbSBub3dNcyDlvZPliY3ml7bliLvvvIjms6jlhaXku6Xkvr/ljZXmtYvvvInjgIIKICogQHJldHVybnMg562J5b6F5q+r56eS5pWw77ybYDBgIOihqOekuuOAjOeri+WNs+ino+mZpOOAje+8m2B1bmRlZmluZWRgIOihqOekuioq5pyN5Yqh56uv5rKh5pyJ5aOw5piOKioKICogICDvvIjosIPnlKjmlrnlv4XpobvkuI4gYDBgIOWMuuWIq+WvueW+he+8ieOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIHBhcnNlUmV0cnlBZnRlck1zKAogIHJhdzogc3RyaW5nIHwgbnVsbCB8IHVuZGVmaW5lZCwKICBub3dNczogbnVtYmVyID0gRGF0ZS5ub3coKSwKKTogbnVtYmVyIHwgdW5kZWZpbmVkIHsKICBpZiAocmF3ID09PSB1bmRlZmluZWQgfHwgcmF3ID09PSBudWxsKSByZXR1cm4gdW5kZWZpbmVkCiAgY29uc3QgdGV4dCA9IHJhdy50cmltKCkKICBpZiAodGV4dCA9PT0gJycpIHJldHVybiB1bmRlZmluZWQKICAvLyBSZXRyeS1BZnRlciDnmoTnp5LmlbDlvaLlvI/lj6rmjqXlj5fpnZ7otJ/mlbTmlbDjgIJgTnVtYmVyKClgIOS8muaKiiBgMHgyYOOAgWAxZTJg44CBCiAgLy8gYDEuNWAg55Sa6IezIGAtNWAg6YO95ZCD5oiQ5pWw5a2X77yb5YmN5Lik6ICF5Lya5Y+Y5oiQ5oSP5aSW55qE562J5b6F5pe26ZW/77yM5ZCO5Lik6ICF5YaN6JC95YiwCiAgLy8gYERhdGUucGFyc2VgIOaXtui/mOWPr+iDveiiq+W9k+aIkOW5tOS7veOAguWHoeaYr+OAjOeci+i1t+adpeWDj+aVsOWtl+OAjeeahOmdnuazleW9ouaAge+8jOmDveWcqAogIC8vIOi/memHjOebtOaOpeWIpOS4uuacquWjsOaYju+8jOS6pOe7meiwg+eUqOaWueS9v+eUqOS/neWuiOWFnOW6leOAggogIGlmICgvXlsrLV0/XGQvLnRlc3QodGV4dCkpIHsKICAgIGlmICghL15cZCskLy50ZXN0KHRleHQpKSByZXR1cm4gdW5kZWZpbmVkCiAgICByZXR1cm4gTWF0aC5jZWlsKE51bWJlcih0ZXh0KSAqIDEwMDApCiAgfQogIGNvbnN0IGF0ID0gRGF0ZS5wYXJzZSh0ZXh0KQogIHJldHVybiBOdW1iZXIuaXNGaW5pdGUoYXQpID8gTWF0aC5tYXgoMCwgYXQgLSBub3dNcykgOiB1bmRlZmluZWQKfQoKLyoqCiAqIOS7jiBgZmV0Y2hgIOmjjuagvOeahOWTjeW6lOWktOWPlu+8iGBoZWFkZXJzLmdldCgncmV0cnktYWZ0ZXInKWDvvInjgIIKICoKICog4pqg77iPIOWPguaVsOexu+Wei+WIu+aEjyoq5LiN5YaZIGBIZWFkZXJzYCoq77ya5pys5LuT5bqT5ZCM5pe26KKrIERPTSDkuI4gdW5kaWNpIOS4pOWllyBgSGVhZGVyc2AKICog57G75Z6L6KaG55uW77yM5YaZ5a2X6Z2i6YeP57G75Z6L5Lya6K6p5YW25Lit5LiA5aWX57yW6K+R5LiN6L+H44CC57uT5p6E5YyW55qEIGB7IGdldCgpIH1gIOS4pOi+uemDvea7oei2s+OAggogKi8KZXhwb3J0IGZ1bmN0aW9uIHJldHJ5QWZ0ZXJNc0Zyb21SZXNwb25zZSgKICBoZWFkZXJzOiB7IGdldChuYW1lOiBzdHJpbmcpOiBzdHJpbmcgfCBudWxsIH0gfCBudWxsIHwgdW5kZWZpbmVkLAogIG5vd01zOiBudW1iZXIgPSBEYXRlLm5vdygpLAopOiBudW1iZXIgfCB1bmRlZmluZWQgewogIGlmIChoZWFkZXJzID09PSBudWxsIHx8IGhlYWRlcnMgPT09IHVuZGVmaW5lZCkgcmV0dXJuIHVuZGVmaW5lZAogIHJldHVybiBwYXJzZVJldHJ5QWZ0ZXJNcyhoZWFkZXJzLmdldCgncmV0cnktYWZ0ZXInKSwgbm93TXMpCn0KCi8qKgogKiDku47mma7pgJrorrDlvZXlvaLmgIHlj5bvvIjlpKflsI/lhpnkuKTnp43plK7pg73orqTvvInjgIIKICoKICogYHVuZGljaWAg55qEIGBIZWFkZXJzYCDkuYvlpJbvvIzmnInkupvosIPnlKjmlrnvvIjljZXmtYvmm7/ouqvjgIHku6PnkIblsYLvvInmi7/liLDnmoTmmK8KICogYFJlY29yZDxzdHJpbmcsIHN0cmluZz5g77yM5LiU6ZSu5ZCN5aSn5bCP5YaZ5LiN5L+d6K+B44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gcmV0cnlBZnRlck1zRnJvbVJlY29yZCgKICBoZWFkZXJzOiBSZWFkb25seTxSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+PiB8IHVuZGVmaW5lZCwKICBub3dNczogbnVtYmVyID0gRGF0ZS5ub3coKSwKKTogbnVtYmVyIHwgdW5kZWZpbmVkIHsKICBpZiAoaGVhZGVycyA9PT0gdW5kZWZpbmVkKSByZXR1cm4gdW5kZWZpbmVkCiAgcmV0dXJuIHBhcnNlUmV0cnlBZnRlck1zKGhlYWRlcnNbJ3JldHJ5LWFmdGVyJ10gPz8gaGVhZGVyc1snUmV0cnktQWZ0ZXInXSwgbm93TXMpCn0K
+/**
+ * `retry-after` 响应头解析（秒数或 HTTP 日期）→ 毫秒。
+ *
+ * ## 为什么必须只有一份实现
+ *
+ * 同一份判据此前在本仓库有**两处私有实现**（`opencode-adapter.ts` 的
+ * `parseRetryAfterHeader`、`opencode-product.ts` 的 `parseRetryAfterMs`），
+ * 内容几乎逐字相同。现在 Cline 也要用它（服务端在 429 上会给出真实等待时长），
+ * 若再抄一份就是第三份 —— 而它有两个**必须一致**的细节，抄漏任一个都会静默出错：
+ *
+ * ## 细节 1：`0` 是合法值（「立即解除」）
+ *
+ * 调用方必须用 `=== undefined` 判空。任何 falsy 判据（`if (!ms)`、`ms ?? 默认值`
+ * 之外的花样）都会把 `0` 变成「未知」，再退避一小时 —— 那会让刚被限流的账号
+ * 白白锁一小时。
+ *
+ * ## 细节 2：纯数字必须走「秒」分支，不能落到 `Date.parse`
+ *
+ * `Date.parse('900')` 会解析成 **1970 年**的某个时刻，于是 `at - now` 是个巨大负数，
+ * 被 `Math.max(0, …)` 抹成 `0`（=「立即解除」）—— 额度刚用尽的账号会被马上重选，
+ * 形成**无限空转**（`opencode-product.ts` 的注释里记着这个坑）。
+ */
+
+/**
+ * 解析 `retry-after` 头值。
+ *
+ * @param raw 头部原文（`null` / 空串 / `undefined` 都表示「服务端没给」）。
+ * @param nowMs 当前时刻（注入以便单测）。
+ * @returns 等待毫秒数；`0` 表示「立即解除」；`undefined` 表示**服务端没有声明**
+ *   （调用方必须与 `0` 区别对待）。
+ */
+export function parseRetryAfterMs(
+  raw: string | null | undefined,
+  nowMs: number = Date.now(),
+): number | undefined {
+  if (raw === undefined || raw === null) return undefined
+  const text = raw.trim()
+  if (text === '') return undefined
+  // Retry-After 的秒数形式只接受非负整数。`Number()` 会把 `0x2`、`1e2`、
+  // `1.5` 甚至 `-5` 都吃成数字；前两者会变成意外的等待时长，后两者再落到
+  // `Date.parse` 时还可能被当成年份。凡是「看起来像数字」的非法形态，都在
+  // 这里直接判为未声明，交给调用方使用保守兜底。
+  if (/^[+-]?\d/.test(text)) {
+    if (!/^\d+$/.test(text)) return undefined
+    return Math.ceil(Number(text) * 1000)
+  }
+  const at = Date.parse(text)
+  return Number.isFinite(at) ? Math.max(0, at - nowMs) : undefined
+}
+
+/**
+ * 从 `fetch` 风格的响应头取（`headers.get('retry-after')`）。
+ *
+ * ⚠️ 参数类型刻意**不写 `Headers`**：本仓库同时被 DOM 与 undici 两套 `Headers`
+ * 类型覆盖，写字面量类型会让其中一套编译不过。结构化的 `{ get() }` 两边都满足。
+ */
+export function retryAfterMsFromResponse(
+  headers: { get(name: string): string | null } | null | undefined,
+  nowMs: number = Date.now(),
+): number | undefined {
+  if (headers === null || headers === undefined) return undefined
+  return parseRetryAfterMs(headers.get('retry-after'), nowMs)
+}
+
+/**
+ * 从普通记录形态取（大小写两种键都认）。
+ *
+ * `undici` 的 `Headers` 之外，有些调用方（单测替身、代理层）拿到的是
+ * `Record<string, string>`，且键名大小写不保证。
+ */
+export function retryAfterMsFromRecord(
+  headers: Readonly<Record<string, string>> | undefined,
+  nowMs: number = Date.now(),
+): number | undefined {
+  if (headers === undefined) return undefined
+  return parseRetryAfterMs(headers['retry-after'] ?? headers['Retry-After'], nowMs)
+}

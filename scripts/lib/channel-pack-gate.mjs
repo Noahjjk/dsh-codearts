@@ -1,1 +1,66 @@
-LyoqCiAqIFRoZSByZWdyZXNzaW9uIGdhdGUgZm9yIGB2ZW5kb3IvY2hhbm5lbC1wYWNrL3BhY2suanNgIChpc3N1ZSAjNTcyKS4KICoKICogYHNyYy9gIGFuZCBgcGFjay5qc2AgYXJlIHN1cHBvc2VkIHRvIGNvbWUgZnJvbSB0aGUgc2FtZSB1cHN0cmVhbSBjb21taXQsIGJ1dAogKiB0aGV5IGhhdmUgZHJpZnRlZCBiZWZvcmU6IHJlYnVpbGRpbmcgZnJvbSBhIHN0YWxlIGBzcmMvYCBwcm9kdWNlZCBhIGJ1bmRsZQogKiB+MSwxMDAgbGluZXMgc21hbGxlciB0aGF0IHN0aWxsIG1vdW50ZWQgY2xlYW5seSwgc28gbm90aGluZyBkb3duc3RyZWFtCiAqIG5vdGljZWQgdW50aWwgYSB1c2VyIGhpdCB0aGUgcmUtb3BlbmVkIGRlZmVjdCAoIzMwOCdzIGVtcHR5LWFzc2lzdGFudC1tZXNzYWdlCiAqIGd1YXJkIHdhcyBvbmUgb2YgdGhlbSkuCiAqCiAqIENvdW50aW5nIGEgZmV3IGR1cmFibGUgbWFya2VycyBpbiB0aGUgc2hpcHBlZCBidW5kbGUgYW5kIGluIHRoZSBmcmVzaGx5IGJ1aWx0CiAqIG9uZSB0dXJucyB0aGF0IHNpbGVudCByZWdyZXNzaW9uIGludG8gYSByZWZ1c2VkIGJ1aWxkLiBLZXB0IGluIGl0cyBvd24gbW9kdWxlCiAqIHNvIHRoZSBjb21wYXJpc29uIGNhbiBiZSB0ZXN0ZWQgd2l0aG91dCBydW5uaW5nIGVzYnVpbGQuCiAqLwoKLyoqCiAqIExvZ2ljIHRoZSBzaGlwcGVkIGJ1bmRsZSBtdXN0IG5vdCBsb3NlLgogKgogKiBPbmx5IG1hcmtlcnMgd2hvc2UgY291bnQgbXVzdCBuZXZlciAqZHJvcCogYmVsb25nIGhlcmUuIEV2ZXJ5IGVudHJ5IGhhcyB0byBiZQogKiBwcmVzZW50IGluIHRoZSBzaGlwcGVkIGJ1bmRsZSB0b2RheTsgYHN0YWxlTWFya2VycygpYCByZXBvcnRzIHRoZSBvbmVzIHRoYXQKICogYXJlIG5vdCwgc28gdGhlIGxpc3QgY2Fubm90IHJvdCBzaWxlbnRseS4gYHRvb2xSZXN1bHRzLmxlbmd0aCA9PT0gMGAgaXMKICogZGVsaWJlcmF0ZWx5IGFic2VudDogaXRzIGRpcmVjdGlvbiBpcyBpbnZlcnRlZCBiZXR3ZWVuIHRoZSB0d28gYnVpbGRzLCBzbyBhCiAqIHNtYWxsZXIgY291bnQgdGhlcmUgaXMgbm90IGEgbG9zdCBmZWF0dXJlLgogKi8KZXhwb3J0IGNvbnN0IFBBQ0tfTUFSS0VSUyA9IFsKICAvLyDlj6rkv53nlZnkuI4gQ29kZUFydHMg55u45YWz55qE5oyB5LmF5Yik5o2uIOKAlOKAlCDlhbbkvZnmuKDpgZPvvIhaQ29kZSDnmoQgY2FwdGNoYSDpk77jgIEKICAvLyBXb3JrQnVkZHkg55qE5oyH57q56YeN5YaZ562J77yJ5bey6ZqP5rig6YGT5LiA5bm256e76Zmk77yM55WZ552A5a6D5Lus5Y+q5Lya6K6pIGdhdGUg5oGS5oqlIHN0YWxl44CCCiAgJ3Byb3NlU3VwcHJlc3NvcicsCiAgJ2NyZWF0ZUJsYW5rUmVhc29uaW5nU3VwcHJlc3NvcicsCiAgJ3Rvb2xDYWxscy5sZW5ndGggPT09IDApIGNvbnRpbnVlJywKICAnY3JlYXRlQ2hhbm5lbEZldGNoJywKICAnQ2hhbm5lbE5ldHdvcmtFcnJvcicsCiAgJ3JlZ2lzdGVyQ29kZUFydHNMbG0nLAogICdzbmFwLWFjY2Vzcy5jbi1ub3J0aC00Lm15aHVhd2VpY2xvdWQuY29tJywKXQoKLyoqIE9jY3VycmVuY2VzIG9mIGV2ZXJ5IG1hcmtlciBpbiBgdGV4dGAuICovCmV4cG9ydCBmdW5jdGlvbiBjb3VudE1hcmtlcnModGV4dCkgewogIGNvbnN0IGNvdW50cyA9IG5ldyBNYXAoKQogIGZvciAoY29uc3QgbWFya2VyIG9mIFBBQ0tfTUFSS0VSUykgY291bnRzLnNldChtYXJrZXIsIHRleHQuc3BsaXQobWFya2VyKS5sZW5ndGggLSAxKQogIHJldHVybiBjb3VudHMKfQoKLyoqCiAqIE1hcmtlcnMgdGhlIHJlYnVpbGQgY2FycmllcyBmZXdlciBvZiB0aGFuIHRoZSBzaGlwcGVkIGJ1bmRsZS4KICoKICogQHJldHVybnMge3sgbWFya2VyOiBzdHJpbmcsIGJlZm9yZTogbnVtYmVyLCBhZnRlcjogbnVtYmVyIH1bXX0gZW1wdHkgd2hlbiB0aGUKICogICByZWJ1aWxkIGtlZXBzIGV2ZXJ5IG1hcmtlciDigJQgdGhlIG9ubHkgY2FzZSB3aGVyZSB3cml0aW5nIGlzIGFsbG93ZWQuCiAqLwpleHBvcnQgZnVuY3Rpb24gbWFya2VyUmVncmVzc2lvbnMoc2hpcHBlZCwgYnVpbHQpIHsKICBjb25zdCBiZWZvcmUgPSBjb3VudE1hcmtlcnMoc2hpcHBlZCkKICBjb25zdCBhZnRlciA9IGNvdW50TWFya2VycyhidWlsdCkKICByZXR1cm4gUEFDS19NQVJLRVJTCiAgICAuZmlsdGVyKG1hcmtlciA9PiBhZnRlci5nZXQobWFya2VyKSA8IGJlZm9yZS5nZXQobWFya2VyKSkKICAgIC5tYXAobWFya2VyID0+ICh7IG1hcmtlciwgYmVmb3JlOiBiZWZvcmUuZ2V0KG1hcmtlciksIGFmdGVyOiBhZnRlci5nZXQobWFya2VyKSB9KSkKfQoKLyoqCiAqIE1hcmtlcnMgdGhhdCBhcmUgYWJzZW50IGZyb20gdGhlIHNoaXBwZWQgYnVuZGxlLCBpLmUuIGVudHJpZXMgdGhlIGxpc3QgaGFzCiAqIG91dGdyb3duLiBBIHN0YWxlIGVudHJ5IGNhbiBuZXZlciBmaXJlIOKAlCBgYWZ0ZXIgPCAwYCBpcyBpbXBvc3NpYmxlIOKAlCBzbyBpdAogKiBzaWxlbnRseSBzdG9wcyBwcm90ZWN0aW5nIGFueXRoaW5nLiBTdXJmYWNlZCBhcyBhIHdhcm5pbmcgcmF0aGVyIHRoYW4gYW4KICogZXJyb3I6IGEgYnVpbGQgaXMgbm90IHdyb25nIGp1c3QgYmVjYXVzZSB0aGUgbGlzdCBuZWVkcyBhIHJlZnJlc2guCiAqLwpleHBvcnQgZnVuY3Rpb24gc3RhbGVNYXJrZXJzKHNoaXBwZWQpIHsKICBjb25zdCBjb3VudHMgPSBjb3VudE1hcmtlcnMoc2hpcHBlZCkKICByZXR1cm4gUEFDS19NQVJLRVJTLmZpbHRlcihtYXJrZXIgPT4gY291bnRzLmdldChtYXJrZXIpID09PSAwKQp9Cg==
+/**
+ * The regression gate for `vendor/channel-pack/pack.js` (issue #572).
+ *
+ * `src/` and `pack.js` are supposed to come from the same upstream commit, but
+ * they have drifted before: rebuilding from a stale `src/` produced a bundle
+ * ~1,100 lines smaller that still mounted cleanly, so nothing downstream
+ * noticed until a user hit the re-opened defect (#308's empty-assistant-message
+ * guard was one of them).
+ *
+ * Counting a few durable markers in the shipped bundle and in the freshly built
+ * one turns that silent regression into a refused build. Kept in its own module
+ * so the comparison can be tested without running esbuild.
+ */
+
+/**
+ * Logic the shipped bundle must not lose.
+ *
+ * Only markers whose count must never *drop* belong here. Every entry has to be
+ * present in the shipped bundle today; `staleMarkers()` reports the ones that
+ * are not, so the list cannot rot silently. `toolResults.length === 0` is
+ * deliberately absent: its direction is inverted between the two builds, so a
+ * smaller count there is not a lost feature.
+ */
+export const PACK_MARKERS = [
+  // 只保留与 CodeArts 相关的持久判据 —— 其余渠道（ZCode 的 captcha 链、
+  // WorkBuddy 的指纹重写等）已随渠道一并移除，留着它们只会让 gate 恒报 stale。
+  'proseSuppressor',
+  'createBlankReasoningSuppressor',
+  'toolCalls.length === 0) continue',
+  'createChannelFetch',
+  'ChannelNetworkError',
+  'registerCodeArtsLlm',
+  'snap-access.cn-north-4.myhuaweicloud.com',
+]
+
+/** Occurrences of every marker in `text`. */
+export function countMarkers(text) {
+  const counts = new Map()
+  for (const marker of PACK_MARKERS) counts.set(marker, text.split(marker).length - 1)
+  return counts
+}
+
+/**
+ * Markers the rebuild carries fewer of than the shipped bundle.
+ *
+ * @returns {{ marker: string, before: number, after: number }[]} empty when the
+ *   rebuild keeps every marker — the only case where writing is allowed.
+ */
+export function markerRegressions(shipped, built) {
+  const before = countMarkers(shipped)
+  const after = countMarkers(built)
+  return PACK_MARKERS
+    .filter(marker => after.get(marker) < before.get(marker))
+    .map(marker => ({ marker, before: before.get(marker), after: after.get(marker) }))
+}
+
+/**
+ * Markers that are absent from the shipped bundle, i.e. entries the list has
+ * outgrown. A stale entry can never fire — `after < 0` is impossible — so it
+ * silently stops protecting anything. Surfaced as a warning rather than an
+ * error: a build is not wrong just because the list needs a refresh.
+ */
+export function staleMarkers(shipped) {
+  const counts = countMarkers(shipped)
+  return PACK_MARKERS.filter(marker => counts.get(marker) === 0)
+}

@@ -1,1 +1,265 @@
-LyoqCiAqIOavj+i0puWPt+S7o+eQhiDihpIgdW5kaWNpIERpc3BhdGNoZXLjgIIKICoKICogIyMg5Lik5p2h5a6e546w6Lev57q/77yI6K6+6K6h5paH5qGjIMKnM++8iQogKgogKiAtICoqSFRUUChTKSoq77yadW5kaWNpIOeahCBgUHJveHlBZ2VudGDjgILimqDvuI8g5b+F6aG75LygCiAqICAgYGNsaWVudEZhY3RvcnlgICsgYHBpcGVsaW5pbmc6IDBgIOKAlOKAlCDpu5jorqTnmoQga2VlcC1hbGl2ZSDov57mjqXmsaDkvJrooqsKICogICBDbGFzaCDnsbvku6PnkIbpnZnpu5jlhbPpl63nqbrpl7IgQ09OTkVDVCDpmqfpgZPvvIzlr7zoh7Tor7fmsYLmjILmrbsKICogICDvvIhvcGVuY29kZTJkc2ggLyBkc2gtbGxtLXByb3h5IOmDveWunua1i+i4qei/h++8jOaVsOaNriAyLzEwIOKGkiAxMC8xMO+8ieOAggogKiAtICoqU09DS1M1KirvvJpOb2RlIOeUn+aAgSoq5rKh5pyJKirlj6/nlKjnmoTnuq8gSlMg5qCI77yIbnBtIOeahCBgc29ja3MtcHJveHktYWdlbnRgCiAqICAg5piv57uZIG5vZGU6aHR0cCDnmoQgQWdlbnTvvIzkuI3mmK8gdW5kaWNpIERpc3BhdGNoZXLvvInvvIzmlYXoh6rlrp7njrDmnIDlsI8KICogICBDT05ORUNUIOmap+mBk++8mlJGQyAxOTI4IOaPoeaJiyArIFJGQyAxOTI5IOiupOivgSArIENPTk5FQ1TvvIwKICogICAqKuS4jSoq6Ieq5YaZ5Yqg5a+G5Y2P6K6u5qCI77yI6K6+6K6h5paH5qGjIMKnOCDmmI7noa7mjpLpmaTvvInjgIIKICoKICogIyMg5L2c55So5Z+f77ya5LuF5pysIHByb3ZpZGVyCiAqCiAqIOWPquWcqCBgZmV0Y2godXJsLCB7IGRpc3BhdGNoZXIgfSlgIOmHjOmAkOivt+axguS8oOWFpe+8jCoq5LiN5Yqo5YWo5bGAIGRpc3BhdGNoZXIqKgogKiDvvIhvcGVuY29kZTJkc2gg55qEIFIxIOaVmeiure+8muS4pOS4quaPkuS7tuaKouWFqOWxgOanveS9jeS8muS6kuebuOefrei3r+aVtOS4qui3r+eUseWxgu+8ieOAggogKgogKiAjIyDimqDvuI8g5L6d6LWW6K+05piOCiAqCiAqIOacrOaooeWdl+aYryoq5YWo5LuT5bqT5ZSv5LiAKirmlrDlop7nmoQgbnBtIOS+nei1lu+8iHVuZGljae+8ieOAguWOn+acrOeahOiuvuiuoeimgeaxguOAjOmbtuaWsOS+nei1luOAje+8jAogKiDkvYYgcGVyLXJlcXVlc3Qg5Luj55CG55qEIGBQcm94eUFnZW50YCAvIOWPr+aPkiBjb25uZWN0b3Ig55qEIGBBZ2VudGAg6YO95L2P5ZyoIHVuZGljaQogKiDph4zvvIzogIzlroPml6LkuI3lnKjmnKzku5PlupPkvp3otZbkuK3jgIHkuZ/ml6Dms5Xku44gTm9kZSDlhoXpg6jot6/lvoQgcmVxdWlyZSDliLAKICog77yIYG5vZGU6dW5kaWNpYCDkuI3lrZjlnKjjgIFgZ2xvYmFsVGhpcy5Qcm94eUFnZW50YCDmnKrlrprkuYnjgIEKICogYC0tdXNlLWVudi1wcm94eWAg5pivKirov5vnqIvlhajlsYAqKueahO+8jOe7meS4jeS6huOAjOavj+i0puWPt+S4jeWQjOWHuuWPo+OAje+8ieOAggogKiDnlKjmiLflt7Lnoa7orqTmjqXlj5fov5nkuIDlpITnoLTkvovjgIIKICovCgppbXBvcnQgeyBBZ2VudCwgUG9vbCwgUHJveHlBZ2VudCB9IGZyb20gJ3VuZGljaScKaW1wb3J0IHR5cGUgeyBEaXNwYXRjaGVyIH0gZnJvbSAndW5kaWNpJwppbXBvcnQgeyBjb25uZWN0IGFzIG5ldENvbm5lY3QsIHR5cGUgU29ja2V0IH0gZnJvbSAnbm9kZTpuZXQnCmltcG9ydCB7IFVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgdHlwZSB7IE5vcm1hbGl6ZWRQcm94eSB9IGZyb20gJy4vb3BlbmNvZGUuanMnCgovKiogTFJVIOS4iumZkO+8mui/nuaOpeaYr+aDsOaAp+W7uueri+eahO+8jOe8k+WtmOi/h+WkmuWunuS+i+WPquaYr+WNoOWGheWtmOOAgiAqLwpjb25zdCBQUk9YWV9DQUNIRV9MSU1JVCA9IDE2Cgpjb25zdCBjYWNoZSA9IG5ldyBNYXA8c3RyaW5nLCBEaXNwYXRjaGVyPigpCgovKiog5Y+W77yI5oiW5bu677yJ6K+l5Luj55CG5Zyw5Z2A55qEIERpc3BhdGNoZXLjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGJ1aWxkUHJveHlEaXNwYXRjaGVyKHByb3h5OiBOb3JtYWxpemVkUHJveHkpOiBEaXNwYXRjaGVyIHsKICBjb25zdCBleGlzdGluZyA9IGNhY2hlLmdldChwcm94eS51cmwpCiAgaWYgKGV4aXN0aW5nICE9PSB1bmRlZmluZWQpIHJldHVybiBleGlzdGluZwogIGNvbnN0IGNyZWF0ZWQgPSBjcmVhdGVQcm94eURpc3BhdGNoZXIocHJveHkpCiAgLy8g6Kem56Kw5Y2z56e75Yiw5pyr5bC+77yM5a6e546wIExSVSDnmoTmt5jmsbDpobrluo8KICBjYWNoZS5kZWxldGUocHJveHkudXJsKQogIGNhY2hlLnNldChwcm94eS51cmwsIGNyZWF0ZWQpCiAgd2hpbGUgKGNhY2hlLnNpemUgPiBQUk9YWV9DQUNIRV9MSU1JVCkgewogICAgY29uc3Qgb2xkZXN0ID0gY2FjaGUua2V5cygpLm5leHQoKQogICAgaWYgKG9sZGVzdC5kb25lID09PSB0cnVlKSBicmVhawogICAgY29uc3QgdmljdGltID0gY2FjaGUuZ2V0KG9sZGVzdC52YWx1ZSkKICAgIGNhY2hlLmRlbGV0ZShvbGRlc3QudmFsdWUpCiAgICBpZiAodmljdGltICE9PSB1bmRlZmluZWQpIHsKICAgICAgLy8g5reY5rGw6Lev5b6E5LiNIGF3YWl077yI5aSx6LSl5Y+q6JC95Zyo5a6e5L6L5YaF6YOo77yM5LiN6K+l5ouW5oWi6K+35rGC6Lev5b6E77yJ77ybCiAgICAgIC8vIOaPkuS7tiBkaXNwb3NlIOaXtiBjbG9zZUFsbFByb3h5RGlzcGF0Y2hlcnMg5Lya5YWc5bqV562J5b6F44CCCiAgICAgIHZvaWQgUHJvbWlzZS5yZXNvbHZlKHZpY3RpbS5jbG9zZT8uKCkpLmNhdGNoKCgpID0+IHt9KQogICAgfQogIH0KICByZXR1cm4gY3JlYXRlZAp9CgovKiog5Yib5bu654us56uL55Sf5ZG95ZGo5pyf55qE5Luj55CG77yM5L6b5rig6YGT5YWx5Lqr5Ye6572R5bGC566h55CG77yM5LiN5Y2g5q+P6LSm5Y+35Luj55CG57yT5a2Y44CCICovCmV4cG9ydCBmdW5jdGlvbiBjcmVhdGVQcm94eURpc3BhdGNoZXIocHJveHk6IE5vcm1hbGl6ZWRQcm94eSk6IERpc3BhdGNoZXIgewogIHJldHVybiBwcm94eS5raW5kID09PSAnaHR0cCcgPyBidWlsZEh0dHBEaXNwYXRjaGVyKHByb3h5LnVybCkgOiBidWlsZFNvY2tzRGlzcGF0Y2hlcihwcm94eSkKfQoKLyoqIOW9k+WJjee8k+WtmOeahOS7o+eQhuWunuS+i+aVsO+8iOiviuaWreeUqO+8ieOAgiAqLwpleHBvcnQgZnVuY3Rpb24gcHJveHlDYWNoZVNpemUoKTogbnVtYmVyIHsKICByZXR1cm4gY2FjaGUuc2l6ZQp9CgovKiog5YWz6Zet5bm25riF56m65YWo6YOo57yT5a2Y5a6e5L6L77yI5o+S5Lu2IGRpc3Bvc2Ug6Lev5b6E77yJ44CCICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBjbG9zZUFsbFByb3h5RGlzcGF0Y2hlcnMoKTogUHJvbWlzZTx2b2lkPiB7CiAgY29uc3QgYWxsID0gWy4uLmNhY2hlLnZhbHVlcygpXQogIGNhY2hlLmNsZWFyKCkKICBhd2FpdCBQcm9taXNlLmFsbFNldHRsZWQoYWxsLm1hcChhc3luYyAoZCkgPT4gewogICAgdHJ5IHsKICAgICAgYXdhaXQgZC5jbG9zZSgpCiAgICB9IGNhdGNoIHsKICAgICAgLy8g5bey6KKr5a+556uv5pat5byA55qE5a6e5L6LIGNsb3NlKCkg5Lya5oqb77yb6L+Z5ZyoIGRpc3Bvc2Ug6Lev5b6E5peg5YWz57Sn6KaBCiAgICB9CiAgfSkpCn0KCi8qKiBIVFRQKFMpIOS7o+eQhu+8mlByb3h5QWdlbnQgKyDnpoHnlKjku6PnkIbkvqcga2VlcC1hbGl2ZSDlpI3nlKjjgIIgKi8KZnVuY3Rpb24gYnVpbGRIdHRwRGlzcGF0Y2hlcih1cmw6IHN0cmluZyk6IERpc3BhdGNoZXIgewogIHJldHVybiBuZXcgUHJveHlBZ2VudCh7CiAgICB1cmk6IHVybCwKICAgIC8vIOKaoO+4jyBgcGlwZWxpbmluZzogMGAg5piv5b+F6ZyA55qE77yI6KeB5qih5Z2X5aS077yJ77ybYGNsaWVudEZhY3RvcnlgIOeUsSB1bmRpY2kg5ZyoCiAgICAvLyDmr4/mrKHlu7rov57ml7bosIPnlKjvvIznlKjlroPmiorpu5jorqQgUG9vbCDmjaLmiJDnpoHnlKjlpI3nlKjnmoQgUG9vbOOAggogICAgY2xpZW50RmFjdG9yeTogKG9yaWdpbjogc3RyaW5nLCBvcHRzOiBvYmplY3QpID0+IG5ldyBQb29sKG9yaWdpbiwgeyAuLi4ob3B0cyBhcyBvYmplY3QpLCBwaXBlbGluaW5nOiAwIH0gYXMgbmV2ZXIpLAogIH0gYXMgbmV2ZXIpCn0KCi8qKgogKiBTT0NLUzUg5o+h5omL55qEKirpppbluKcqKu+8iOWPr+WNlea1i+eahOe6r+WHveaVsO+8ieOAggogKgogKiAtIOaXoOiupOivgSDihpIgYFsweDA1LCAweDAxLCAweDAwXWDvvIhWRVI9Ne+8jE5NRVRIT0RTPTHvvIxNRVRIT0Q9Tk8gQVVUSO+8iQogKiAtIOacieiupOivgSDihpIgYFsweDA1LCAweDAyLCAweDAwLCAweDAyXWDvvIhOTUVUSE9EUz0y77yMTk8gQVVUSCArIFVTRVIvUEFTU++8iQogKgogKiDimqDvuI8g5Yet5o2u55SoIGBkZWNvZGVVUklDb21wb25lbnRgIOino+egge+8mueUqOaIt+WcqCBVUkwg6YeM5YaZIGAlNDBgIOihqOekuiBgQGDjgIIKICovCmV4cG9ydCBmdW5jdGlvbiBidWlsZFNvY2tzNUhhbmRzaGFrZShwcm94eTogUGljazxOb3JtYWxpemVkUHJveHksICd1cmwnPik6IFVpbnQ4QXJyYXkgewogIGNvbnN0IHBhcnNlZCA9IG5ldyBVUkwocHJveHkudXJsKQogIGNvbnN0IHdhbnRzQXV0aCA9IHBhcnNlZC51c2VybmFtZS5sZW5ndGggPiAwCiAgcmV0dXJuIHdhbnRzQXV0aAogICAgPyBuZXcgVWludDhBcnJheShbMHgwNSwgMHgwMiwgMHgwMCwgMHgwMl0pCiAgICA6IG5ldyBVaW50OEFycmF5KFsweDA1LCAweDAxLCAweDAwXSkKfQoKLyoqIOi1sCBTT0NLUzUg5Luj55CG5bu656uL5LiA5p2h5YiwIGBob3N0OnBvcnRgIOeahCBUQ1Ag6Zqn6YGT44CCICovCmFzeW5jIGZ1bmN0aW9uIG9wZW5Tb2NrczVUdW5uZWwocHJveHk6IE5vcm1hbGl6ZWRQcm94eSwgaG9zdDogc3RyaW5nLCBwb3J0OiBudW1iZXIpOiBQcm9taXNlPFNvY2tldD4gewogIGNvbnN0IHBhcnNlZCA9IG5ldyBVUkwocHJveHkudXJsKQogIGNvbnN0IHNvY2tldDogU29ja2V0ID0gYXdhaXQgbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgY29uc3QgcyA9IG5ldENvbm5lY3QoeyBob3N0OiBwYXJzZWQuaG9zdG5hbWUsIHBvcnQ6IE51bWJlcihwYXJzZWQucG9ydCkgfSkKICAgIHMub25jZSgnY29ubmVjdCcsICgpID0+IHJlc29sdmUocykpCiAgICBzLm9uY2UoJ2Vycm9yJywgcmVqZWN0KQogIH0pCiAgLy8g4pqg77iPIOi/memHjCoq5LiN6IO9KirlhpkgYGNvbnN0IGZhaWwgPSAoZSkgPT4gcmVqZWN0KGUpYO+8mmByZWplY3RgIOWPquaYr+S4iumdoumCo+S4qgogIC8vIGBuZXcgUHJvbWlzZWAg5omn6KGM5Zmo55qE5L2c55So5Z+f5Y+C5pWw77yM5Zyo5aSW5bGC5Ye95pWw6YeM5bey5LiN5a2Y5Zyo77yI5YaZ5Ye65p2l5Lya5Y+Y5oiQCiAgLy8gUmVmZXJlbmNlRXJyb3LvvIzmiorjgIzorqTor4HlpLHotKXjgI3lj5jmiJDjgIzku6PnoIHltKnmuoPjgI3igJTigJR0eXBlY2hlY2sg5oqT5Yiw55qE55yf5a6eIGJ1Z++8ieOAggogIC8vIOato+ehruWBmuazleaYr+ebtOaOpSB0aHJvd++8muacrOWHveaVsOaVtOS9k+iiqyB0cnkvY2F0Y2gg5YyF5L2P77yMY2F0Y2gg6LSf6LSjIGRlc3Ryb3kgc29ja2V044CCCiAgY29uc3QgZmFpbCA9IChlcnJvcjogRXJyb3IpOiBuZXZlciA9PiB7CiAgICB0aHJvdyBlcnJvcgogIH0KICBjb25zdCB3cml0ZSA9IChieXRlczogVWludDhBcnJheSk6IFByb21pc2U8dm9pZD4gPT4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgc29ja2V0LndyaXRlKEJ1ZmZlci5mcm9tKGJ5dGVzKSwgKGVycikgPT4gKGVyciA/IHJlamVjdChlcnIpIDogcmVzb2x2ZSgpKSkKICB9KQoKICAvKioKICAgKiDluKbnvJPlhrLnmoTlrprplb/or7vlj5blmajjgIIKICAgKgogICAqICMjIOKaoO+4jyDkuLrku4DkuYjlv4Xpobvot6josIPnlKjkv53lrZjkvZnph4/vvIjnnJ/lrp4gYnVn77yM55SxIGBvcGVuY29kZS1wcm94eS1saXZlLnNwZWMudHNgIOaKk+WIsO+8iQogICAqCiAgICogVENQICoq5LiN5L+d6K+BKirmjInmiJHku6znmoTor7vor7fmsYLliIfljIXvvJpTT0NLUzUg5pyN5Yqh56uv5bi45oqK5pW05LiqIDEwIOWtl+iKgiBSRVBMWQogICAqIOS4gOasoeWGmeWujO+8jOiAjOaPoeaJi+imgeWIhuS4ieasoeivu++8iDIg5a2X6IqC5pa55rOV5bqU562U44CBNCDlrZfoioLliY3nvIDjgIE2IOWtl+iKguWcsOWdgOerr+WPo++8ieOAggogICAqIOiLpeavj+asoSBgcmVhZChuKWAg5Y+q5Y+W6LWwIG4g5a2X6IqC44CBKirkuKLlvIPlkIwgY2h1bmsg6YeM55qE5YW25L2Z5a2X6IqCKirvvIwKICAgKiDnrKzkuozmrKEgYHJlYWQoNilgIOWwseS8muawuOi/nOetieS4jeWIsOaVsOaNriDigJTigJQg6KGo546w5Li65o+h5omL5Y2h5q2755u05YiwIHVuZGljaSDotoXml7bjgIIKICAgKgogICAqIOKHkiDkvZnph4/lv4XpobvnlZnliLDkuIvkuIDmrKEgYHJlYWRgIOmHjOeUqOOAgui/meS5n+aYr+acrOWHveaVsOS4jeeUqAogICAqIGBzb2NrZXQub25jZSgnZGF0YScpYCDpgJDmrKHor7vlj5bnmoTmoLnmnKzljp/lm6DjgIIKICAgKi8KICBsZXQgbGVmdG92ZXI6IEJ1ZmZlcjxBcnJheUJ1ZmZlckxpa2U+ID0gQnVmZmVyLmFsbG9jKDApCiAgbGV0IHBlbmRpbmc6IHsgbjogbnVtYmVyOyByZXNvbHZlOiAodmFsdWU6IFVpbnQ4QXJyYXkpID0+IHZvaWQ7IHJlamVjdDogKGVycjogRXJyb3IpID0+IHZvaWQgfSB8IHVuZGVmaW5lZAoKICBjb25zdCBkZXRhY2ggPSAoKTogdm9pZCA9PiB7CiAgICBzb2NrZXQub2ZmKCdkYXRhJywgb25EYXRhKQogICAgc29ja2V0Lm9mZignZXJyb3InLCBvbkVycm9yKQogICAgc29ja2V0Lm9mZignY2xvc2UnLCBvbkNsb3NlKQogIH0KICBjb25zdCBmdWxmaWxsID0gKCk6IHZvaWQgPT4gewogICAgaWYgKHBlbmRpbmcgPT09IHVuZGVmaW5lZCB8fCBsZWZ0b3Zlci5sZW5ndGggPCBwZW5kaW5nLm4pIHJldHVybgogICAgY29uc3QgbiA9IHBlbmRpbmcubgogICAgY29uc3QgdGFyZ2V0ID0gcGVuZGluZwogICAgcGVuZGluZyA9IHVuZGVmaW5lZAogICAgY29uc3QgdmFsdWUgPSBuZXcgVWludDhBcnJheShsZWZ0b3Zlci5zdWJhcnJheSgwLCBuKSkKICAgIGxlZnRvdmVyID0gbGVmdG92ZXIuc3ViYXJyYXkobikKICAgIGRldGFjaCgpCiAgICB0YXJnZXQucmVzb2x2ZSh2YWx1ZSkKICB9CiAgY29uc3Qgb25EYXRhID0gKGNodW5rOiBCdWZmZXIpOiB2b2lkID0+IHsKICAgIGxlZnRvdmVyID0gbGVmdG92ZXIubGVuZ3RoID09PSAwID8gY2h1bmsgOiBCdWZmZXIuY29uY2F0KFtsZWZ0b3ZlciwgY2h1bmtdKQogICAgZnVsZmlsbCgpCiAgfQogIGNvbnN0IG9uRXJyb3IgPSAoZXJyb3I6IEVycm9yKTogdm9pZCA9PiB7CiAgICBjb25zdCB0YXJnZXQgPSBwZW5kaW5nCiAgICBwZW5kaW5nID0gdW5kZWZpbmVkCiAgICBkZXRhY2goKQogICAgdGFyZ2V0Py5yZWplY3QoZXJyb3IpCiAgfQogIC8vIOKaoO+4jyDlr7nnq6/lnKjlupTnrZTkuK3pgJTlhbPpl63ml7blv4XpobsgcmVqZWN077ya5ZCm5YiZ6L+Z5LiqIFByb21pc2Ug5rC45LiNIHNldHRsZe+8jAogIC8vIOivt+axguS8muaMguWIsCB1bmRpY2kg6Ieq5bex55qE6LaF5pe25omN57uT5p2f77yM55So5oi355yL5Yiw55qE5piv44CM6L2s5ZyI5b6I5LmF5omN5aSx6LSl44CN44CCCiAgY29uc3Qgb25DbG9zZSA9ICgpOiB2b2lkID0+IHsKICAgIGNvbnN0IHRhcmdldCA9IHBlbmRpbmcKICAgIHBlbmRpbmcgPSB1bmRlZmluZWQKICAgIGRldGFjaCgpCiAgICB0YXJnZXQ/LnJlamVjdChuZXcgRXJyb3IoJ1NPQ0tTNSDku6PnkIblnKjmj6HmiYvlrozmiJDliY3lhbPpl63kuobov57mjqUnKSkKICB9CgogIGNvbnN0IHJlYWQgPSAobjogbnVtYmVyKTogUHJvbWlzZTxVaW50OEFycmF5PiA9PiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7CiAgICBpZiAobiA8PSAwKSB7CiAgICAgIHJlc29sdmUobmV3IFVpbnQ4QXJyYXkoMCkpCiAgICAgIHJldHVybgogICAgfQogICAgLy8g5LiA5qyh5Y+q5YWB6K645LiA5Liq5Zyo6YCU6K+35rGC77ya5pys5qih5Z2X55qE5o+h5omL5q2l6aqk5piv5Lil5qC85Liy6KGMIGF3YWl0IOeahAogICAgcGVuZGluZyA9IHsgbiwgcmVzb2x2ZSwgcmVqZWN0IH0KICAgIHNvY2tldC5vbignZGF0YScsIG9uRGF0YSkKICAgIHNvY2tldC5vbmNlKCdlcnJvcicsIG9uRXJyb3IpCiAgICBzb2NrZXQub25jZSgnY2xvc2UnLCBvbkNsb3NlKQogICAgZnVsZmlsbCgpCiAgfSkKCiAgdHJ5IHsKICAgIGF3YWl0IHdyaXRlKGJ1aWxkU29ja3M1SGFuZHNoYWtlKHByb3h5KSkKICAgIGNvbnN0IG1ldGhvZFJlcGx5ID0gYXdhaXQgcmVhZCgyKQogICAgY29uc3QgbWV0aG9kID0gbWV0aG9kUmVwbHlbMV0KICAgIGlmIChtZXRob2QgPT09IDB4MDIpIHsKICAgICAgY29uc3QgdXNlciA9IEJ1ZmZlci5mcm9tKGRlY29kZVVSSUNvbXBvbmVudChwYXJzZWQudXNlcm5hbWUpLCAndXRmOCcpCiAgICAgIGNvbnN0IHBhc3MgPSBCdWZmZXIuZnJvbShkZWNvZGVVUklDb21wb25lbnQocGFyc2VkLnBhc3N3b3JkKSwgJ3V0ZjgnKQogICAgICAvLyBSRkMgMTkyOe+8mlZFUj0xIFVMRU4gdW5hbWUgUExFTiBwYXNzd2QKICAgICAgYXdhaXQgd3JpdGUobmV3IFVpbnQ4QXJyYXkoWzB4MDEsIHVzZXIubGVuZ3RoLCAuLi51c2VyLCBwYXNzLmxlbmd0aCwgLi4ucGFzc10pKQogICAgICBjb25zdCBhdXRoUmVwbHkgPSBhd2FpdCByZWFkKDIpCiAgICAgIGlmIChhdXRoUmVwbHlbMV0gIT09IDB4MDApIGZhaWwobmV3IEVycm9yKCdTT0NLUzUg55So5oi35ZCNL+WvhueggeiupOivgeWksei0pScpKQogICAgfSBlbHNlIGlmIChtZXRob2QgIT09IDB4MDApIHsKICAgICAgZmFpbChuZXcgRXJyb3IoYFNPQ0tTNSDmnI3liqHnq6/opoHmsYLmnKrnn6XorqTor4HmlrnlvI8gMHgkeyhtZXRob2QgPz8gMCkudG9TdHJpbmcoMTYpfWApKQogICAgfQoKICAgIC8vIENPTk5FQ1TvvJpWRVIgQ01EPTB4MDEgUlNWIEFUWVA9MHgwMyjln5/lkI0pIExFTiBob3N0IFBPUlQKICAgIC8vIOKaoO+4jyDnq6/lj6Plv4XpobvovazmiJAqKuaXoOespuWPtyAxNiDkvY0qKu+8mmBwb3J0ID4+IDhgIOWcqCA+MzI3Njcg5pe25piv6LSf5pWw77yMCiAgICAvLyDlhpnov5vluKfph4zkvJrlj5jmiJDplJnor6/nmoTlrZfoioLvvIg0NDMvMTA4MCDkuYvnsbvluLjnlKjlgLzmsqHkuovvvIzkvYYgNDAwMDArIOS8muWdj++8ieOAggogICAgY29uc3QgdGFyZ2V0ID0gQnVmZmVyLmZyb20oaG9zdCwgJ3V0ZjgnKQogICAgYXdhaXQgd3JpdGUobmV3IFVpbnQ4QXJyYXkoWwogICAgICAweDA1LCAweDAxLCAweDAwLCAweDAzLCB0YXJnZXQubGVuZ3RoLCAuLi50YXJnZXQsCiAgICAgIChwb3J0ID4+PiA4KSAmIDB4ZmYsIHBvcnQgJiAweGZmLAogICAgXSkpCiAgICAvLyDimqDvuI/imqDvuI8gKirlv4Xpobvor7vlrozmlbTkuKrlupTnrZTvvIzkuI3og73lj6ror7sgNCDlrZfoioLliY3nvIAqKu+8iOecn+WuniBidWfvvIznlLEKICAgIC8vIGBvcGVuY29kZS1wcm94eS1saXZlLnNwZWMudHNgIOeahOecn+WunuiBlOmAmua1i+ivleaKk+WIsO+8ie+8mgogICAgLy8gUkZDIDE5Mjgg55qEIFJFUExZIOmHjCBCTkQuQUREUi9CTkQuUE9SVCDmmK8qKuWPmOmVvyoq55qE77yIQVRZUCDlhrPlrprvvInvvIwKICAgIC8vIOWPquWPluWJjSA0IOWtl+iKguS8muaKiuWJqeS9mSA2fjE4IOWtl+iKgueVmeWcqCBzb2NrZXQg57yT5Yay6YeM77yM6ZqP5ZCO6KKrIHVuZGljaQogICAgLy8g5b2T5oiQIEhUVFAvVExTIOaVsOaNruivu+i1sCDigJTigJQg6KGo546w5Li65o+h5omL5oiQ5Yqf5ZCO57Sn6Lef5LiA5Liq6I6r5ZCN5YW25aaZ55qE6Kej5p6Q6ZSZ6K+v77yMCiAgICAvLyDmiJbogIXlk43lupTmtYHph4zlh63nqbrlpJrlh7rlnoPlnL7lrZfoioLjgIIKICAgIGNvbnN0IHJlcGx5ID0gYXdhaXQgcmVhZCg0KQogICAgaWYgKHJlcGx5WzFdICE9PSAweDAwKSB7CiAgICAgIGZhaWwobmV3IEVycm9yKGBTT0NLUzUgQ09OTkVDVCDooqvmi5Lnu53vvIjlupTnrZTnoIEgMHgkeyhyZXBseVsxXSA/PyAwKS50b1N0cmluZygxNil977yJYCkpCiAgICB9CiAgICBjb25zdCBhdHlwID0gcmVwbHlbM10KICAgIGlmIChhdHlwID09PSAweDAxKSBhd2FpdCByZWFkKDQgKyAyKQogICAgZWxzZSBpZiAoYXR5cCA9PT0gMHgwNCkgYXdhaXQgcmVhZCgxNiArIDIpCiAgICBlbHNlIGlmIChhdHlwID09PSAweDAzKSBhd2FpdCByZWFkKDEpLnRoZW4oKGxlbkJ5dGUpID0+IHJlYWQoKGxlbkJ5dGVbMF0gPz8gMCkgKyAyKSkKICAgIC8vIOacquefpSBBVFlQ77ya5peg5rOV56Gu5a6a5Ymp5L2Z6ZW/5bqm77yM5o+h5omL5bey5oiQ5Yqf5L2G5LiN6IO95a6J5YWo57un57utCiAgICBlbHNlIGZhaWwobmV3IEVycm9yKGBTT0NLUzUg5bqU562U55qE5Zyw5Z2A57G75Z6LIDB4JHsoYXR5cCA/PyAwKS50b1N0cmluZygxNil9IOS4jeWPl+aUr+aMgWApKQoKICAgIC8vIOKaoO+4jyAqKuS4jeimgSoq5Zyo5Lqk5Ye65YmNIHBhdXNl77yadW5kaWNpIOaOpeeuoeWQjuS4jeS8miByZXN1bWUg5LiA5Liq5bey5pqC5YGc55qECiAgICAvLyBzb2NrZXTvvIjlroPlgYflrpogY29ubmVjdG9yIOS6pOWbnueahOaYr+a1geWKqOeahO+8ie+8jOWunua1i+S8muiuqeivt+axguaMguWIsOi2heaXtuOAggogICAgLy8g5o+h5omL5pyf6Ze055qE5a2X6IqC5Lmf5LiN5Lya5LiiIOKAlOKAlCDmiJHku6znmoQgYGRhdGFgIOebkeWQrOWcqOavj+asoSByZWFkIOe7k+adn+aXtuW3suaRmOmZpO+8jAogICAgLy8g5Ymp5L2Z5pWw5o2u55WZ5ZyoIE5vZGUg55qE5rWB57yT5Yay6YeM77yMdW5kaWNpIOaMguS4iiByZWFkZXIg5ZCO54Wn5bi46K+75Ye644CCCiAgICByZXR1cm4gc29ja2V0CiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIHNvY2tldC5kZXN0cm95KCkKICAgIHRocm93IGVycm9yCiAgfQp9CgovKioKICogU09DS1M1IERpc3BhdGNoZXLvvJrmioroh6rlrprkuYkgY29ubmVjdG9yIOS6pOe7mSB1bmRpY2kg55qEIGBBZ2VudGDjgIIKICoKICog6Zqn6YGTIHNvY2tldCDkuqTnu5kgdW5kaWNpIOWQju+8jOWug+S8mue7p+e7reWcqOS4iumdouWBmiBUTFMg5o+h5omL5LiOIEhUVFAvMS54IOaUtuWPkeOAggogKiDimqDvuI8g56uv5Y+j5Y+W5LiN5Yiw5pe26YCA5ZueIDQ0M++8muebruagh+aYryBodHRwc++8iFplbiDnq6/ngrnvvInml7YgdW5kaWNpIOS4jeS8mue7meaYvuW8j+err+WPo+OAggogKi8KZnVuY3Rpb24gYnVpbGRTb2Nrc0Rpc3BhdGNoZXIocHJveHk6IE5vcm1hbGl6ZWRQcm94eSk6IERpc3BhdGNoZXIgewogIHJldHVybiBuZXcgQWdlbnQoewogICAgY29ubmVjdDogKChvcHRzOiB7IGhvc3RuYW1lPzogc3RyaW5nOyBob3N0Pzogc3RyaW5nOyBwb3J0PzogbnVtYmVyIHwgc3RyaW5nIH0sIGNhbGxiYWNrOiAoZXJyOiBFcnJvciB8IG51bGwsIHNvY2tldD86IHVua25vd24pID0+IHZvaWQpID0+IHsKICAgICAgY29uc3QgaG9zdCA9IFN0cmluZyhvcHRzLmhvc3RuYW1lID8/IG9wdHMuaG9zdCA/PyAnJykKICAgICAgY29uc3QgcG9ydCA9IE51bWJlcihvcHRzLnBvcnQgPz8gNDQzKQogICAgICBpZiAoaG9zdC5sZW5ndGggPT09IDApIHsKICAgICAgICBjYWxsYmFjayhuZXcgRXJyb3IoJ1NPQ0tTNSDku6PnkIbvvJrnm67moIcgaG9zdCDkuLrnqbonKSwgdW5kZWZpbmVkKQogICAgICAgIHJldHVybgogICAgICB9CiAgICAgIG9wZW5Tb2NrczVUdW5uZWwocHJveHksIGhvc3QsIHBvcnQpCiAgICAgICAgLnRoZW4oKHNvY2tldCkgPT4geyBjYWxsYmFjayhudWxsLCBzb2NrZXQpIH0pCiAgICAgICAgLmNhdGNoKChlcnJvcjogRXJyb3IpID0+IHsgY2FsbGJhY2soZXJyb3IsIHVuZGVmaW5lZCkgfSkKICAgIH0pIGFzIG5ldmVyLAogIH0gYXMgbmV2ZXIpCn0K
+/**
+ * 每账号代理 → undici Dispatcher。
+ *
+ * ## 两条实现路线（设计文档 §3）
+ *
+ * - **HTTP(S)**：undici 的 `ProxyAgent`。⚠️ 必须传
+ *   `clientFactory` + `pipelining: 0` —— 默认的 keep-alive 连接池会被
+ *   Clash 类代理静默关闭空闲 CONNECT 隧道，导致请求挂死
+ *   （opencode2dsh / dsh-llm-proxy 都实测踩过，数据 2/10 → 10/10）。
+ * - **SOCKS5**：Node 生态**没有**可用的纯 JS 栈（npm 的 `socks-proxy-agent`
+ *   是给 node:http 的 Agent，不是 undici Dispatcher），故自实现最小
+ *   CONNECT 隧道：RFC 1928 握手 + RFC 1929 认证 + CONNECT，
+ *   **不**自写加密协议栈（设计文档 §8 明确排除）。
+ *
+ * ## 作用域：仅本 provider
+ *
+ * 只在 `fetch(url, { dispatcher })` 里逐请求传入，**不动全局 dispatcher**
+ * （opencode2dsh 的 R1 教训：两个插件抢全局槽位会互相短路整个路由层）。
+ *
+ * ## ⚠️ 依赖说明
+ *
+ * 本模块是**全仓库唯一**新增的 npm 依赖（undici）。原本的设计要求「零新依赖」，
+ * 但 per-request 代理的 `ProxyAgent` / 可插 connector 的 `Agent` 都住在 undici
+ * 里，而它既不在本仓库依赖中、也无法从 Node 内部路径 require 到
+ * （`node:undici` 不存在、`globalThis.ProxyAgent` 未定义、
+ * `--use-env-proxy` 是**进程全局**的，给不了「每账号不同出口」）。
+ * 用户已确认接受这一处破例。
+ */
+
+import { Agent, Pool, ProxyAgent } from 'undici'
+import type { Dispatcher } from 'undici'
+import { connect as netConnect, type Socket } from 'node:net'
+import { URL } from 'node:url'
+import type { NormalizedProxy } from './opencode.js'
+
+/** LRU 上限：连接是惰性建立的，缓存过多实例只是占内存。 */
+const PROXY_CACHE_LIMIT = 16
+
+const cache = new Map<string, Dispatcher>()
+
+/** 取（或建）该代理地址的 Dispatcher。 */
+export function buildProxyDispatcher(proxy: NormalizedProxy): Dispatcher {
+  const existing = cache.get(proxy.url)
+  if (existing !== undefined) return existing
+  const created = createProxyDispatcher(proxy)
+  // 触碰即移到末尾，实现 LRU 的淘汰顺序
+  cache.delete(proxy.url)
+  cache.set(proxy.url, created)
+  while (cache.size > PROXY_CACHE_LIMIT) {
+    const oldest = cache.keys().next()
+    if (oldest.done === true) break
+    const victim = cache.get(oldest.value)
+    cache.delete(oldest.value)
+    if (victim !== undefined) {
+      // 淘汰路径不 await（失败只落在实例内部，不该拖慢请求路径）；
+      // 插件 dispose 时 closeAllProxyDispatchers 会兜底等待。
+      void Promise.resolve(victim.close?.()).catch(() => {})
+    }
+  }
+  return created
+}
+
+/** 创建独立生命周期的代理，供渠道共享出网层管理，不占每账号代理缓存。 */
+export function createProxyDispatcher(proxy: NormalizedProxy): Dispatcher {
+  return proxy.kind === 'http' ? buildHttpDispatcher(proxy.url) : buildSocksDispatcher(proxy)
+}
+
+/** 当前缓存的代理实例数（诊断用）。 */
+export function proxyCacheSize(): number {
+  return cache.size
+}
+
+/** 关闭并清空全部缓存实例（插件 dispose 路径）。 */
+export async function closeAllProxyDispatchers(): Promise<void> {
+  const all = [...cache.values()]
+  cache.clear()
+  await Promise.allSettled(all.map(async (d) => {
+    try {
+      await d.close()
+    } catch {
+      // 已被对端断开的实例 close() 会抛；这在 dispose 路径无关紧要
+    }
+  }))
+}
+
+/** HTTP(S) 代理：ProxyAgent + 禁用代理侧 keep-alive 复用。 */
+function buildHttpDispatcher(url: string): Dispatcher {
+  return new ProxyAgent({
+    uri: url,
+    // ⚠️ `pipelining: 0` 是必需的（见模块头）；`clientFactory` 由 undici 在
+    // 每次建连时调用，用它把默认 Pool 换成禁用复用的 Pool。
+    clientFactory: (origin: string, opts: object) => new Pool(origin, { ...(opts as object), pipelining: 0 } as never),
+  } as never)
+}
+
+/**
+ * SOCKS5 握手的**首帧**（可单测的纯函数）。
+ *
+ * - 无认证 → `[0x05, 0x01, 0x00]`（VER=5，NMETHODS=1，METHOD=NO AUTH）
+ * - 有认证 → `[0x05, 0x02, 0x00, 0x02]`（NMETHODS=2，NO AUTH + USER/PASS）
+ *
+ * ⚠️ 凭据用 `decodeURIComponent` 解码：用户在 URL 里写 `%40` 表示 `@`。
+ */
+export function buildSocks5Handshake(proxy: Pick<NormalizedProxy, 'url'>): Uint8Array {
+  const parsed = new URL(proxy.url)
+  const wantsAuth = parsed.username.length > 0
+  return wantsAuth
+    ? new Uint8Array([0x05, 0x02, 0x00, 0x02])
+    : new Uint8Array([0x05, 0x01, 0x00])
+}
+
+/** 走 SOCKS5 代理建立一条到 `host:port` 的 TCP 隧道。 */
+async function openSocks5Tunnel(proxy: NormalizedProxy, host: string, port: number): Promise<Socket> {
+  const parsed = new URL(proxy.url)
+  const socket: Socket = await new Promise((resolve, reject) => {
+    const s = netConnect({ host: parsed.hostname, port: Number(parsed.port) })
+    s.once('connect', () => resolve(s))
+    s.once('error', reject)
+  })
+  // ⚠️ 这里**不能**写 `const fail = (e) => reject(e)`：`reject` 只是上面那个
+  // `new Promise` 执行器的作用域参数，在外层函数里已不存在（写出来会变成
+  // ReferenceError，把「认证失败」变成「代码崩溃」——typecheck 抓到的真实 bug）。
+  // 正确做法是直接 throw：本函数整体被 try/catch 包住，catch 负责 destroy socket。
+  const fail = (error: Error): never => {
+    throw error
+  }
+  const write = (bytes: Uint8Array): Promise<void> => new Promise((resolve, reject) => {
+    socket.write(Buffer.from(bytes), (err) => (err ? reject(err) : resolve()))
+  })
+
+  /**
+   * 带缓冲的定长读取器。
+   *
+   * ## ⚠️ 为什么必须跨调用保存余量（真实 bug，由 `opencode-proxy-live.spec.ts` 抓到）
+   *
+   * TCP **不保证**按我们的读请求切包：SOCKS5 服务端常把整个 10 字节 REPLY
+   * 一次写完，而握手要分三次读（2 字节方法应答、4 字节前缀、6 字节地址端口）。
+   * 若每次 `read(n)` 只取走 n 字节、**丢弃同 chunk 里的其余字节**，
+   * 第二次 `read(6)` 就会永远等不到数据 —— 表现为握手卡死直到 undici 超时。
+   *
+   * ⇒ 余量必须留到下一次 `read` 里用。这也是本函数不用
+   * `socket.once('data')` 逐次读取的根本原因。
+   */
+  let leftover: Buffer<ArrayBufferLike> = Buffer.alloc(0)
+  let pending: { n: number; resolve: (value: Uint8Array) => void; reject: (err: Error) => void } | undefined
+
+  const detach = (): void => {
+    socket.off('data', onData)
+    socket.off('error', onError)
+    socket.off('close', onClose)
+  }
+  const fulfill = (): void => {
+    if (pending === undefined || leftover.length < pending.n) return
+    const n = pending.n
+    const target = pending
+    pending = undefined
+    const value = new Uint8Array(leftover.subarray(0, n))
+    leftover = leftover.subarray(n)
+    detach()
+    target.resolve(value)
+  }
+  const onData = (chunk: Buffer): void => {
+    leftover = leftover.length === 0 ? chunk : Buffer.concat([leftover, chunk])
+    fulfill()
+  }
+  const onError = (error: Error): void => {
+    const target = pending
+    pending = undefined
+    detach()
+    target?.reject(error)
+  }
+  // ⚠️ 对端在应答中途关闭时必须 reject：否则这个 Promise 永不 settle，
+  // 请求会挂到 undici 自己的超时才结束，用户看到的是「转圈很久才失败」。
+  const onClose = (): void => {
+    const target = pending
+    pending = undefined
+    detach()
+    target?.reject(new Error('SOCKS5 代理在握手完成前关闭了连接'))
+  }
+
+  const read = (n: number): Promise<Uint8Array> => new Promise((resolve, reject) => {
+    if (n <= 0) {
+      resolve(new Uint8Array(0))
+      return
+    }
+    // 一次只允许一个在途请求：本模块的握手步骤是严格串行 await 的
+    pending = { n, resolve, reject }
+    socket.on('data', onData)
+    socket.once('error', onError)
+    socket.once('close', onClose)
+    fulfill()
+  })
+
+  try {
+    await write(buildSocks5Handshake(proxy))
+    const methodReply = await read(2)
+    const method = methodReply[1]
+    if (method === 0x02) {
+      const user = Buffer.from(decodeURIComponent(parsed.username), 'utf8')
+      const pass = Buffer.from(decodeURIComponent(parsed.password), 'utf8')
+      // RFC 1929：VER=1 ULEN uname PLEN passwd
+      await write(new Uint8Array([0x01, user.length, ...user, pass.length, ...pass]))
+      const authReply = await read(2)
+      if (authReply[1] !== 0x00) fail(new Error('SOCKS5 用户名/密码认证失败'))
+    } else if (method !== 0x00) {
+      fail(new Error(`SOCKS5 服务端要求未知认证方式 0x${(method ?? 0).toString(16)}`))
+    }
+
+    // CONNECT：VER CMD=0x01 RSV ATYP=0x03(域名) LEN host PORT
+    // ⚠️ 端口必须转成**无符号 16 位**：`port >> 8` 在 >32767 时是负数，
+    // 写进帧里会变成错误的字节（443/1080 之类常用值没事，但 40000+ 会坏）。
+    const target = Buffer.from(host, 'utf8')
+    await write(new Uint8Array([
+      0x05, 0x01, 0x00, 0x03, target.length, ...target,
+      (port >>> 8) & 0xff, port & 0xff,
+    ]))
+    // ⚠️⚠️ **必须读完整个应答，不能只读 4 字节前缀**（真实 bug，由
+    // `opencode-proxy-live.spec.ts` 的真实联通测试抓到）：
+    // RFC 1928 的 REPLY 里 BND.ADDR/BND.PORT 是**变长**的（ATYP 决定），
+    // 只取前 4 字节会把剩余 6~18 字节留在 socket 缓冲里，随后被 undici
+    // 当成 HTTP/TLS 数据读走 —— 表现为握手成功后紧跟一个莫名其妙的解析错误，
+    // 或者响应流里凭空多出垃圾字节。
+    const reply = await read(4)
+    if (reply[1] !== 0x00) {
+      fail(new Error(`SOCKS5 CONNECT 被拒绝（应答码 0x${(reply[1] ?? 0).toString(16)}）`))
+    }
+    const atyp = reply[3]
+    if (atyp === 0x01) await read(4 + 2)
+    else if (atyp === 0x04) await read(16 + 2)
+    else if (atyp === 0x03) await read(1).then((lenByte) => read((lenByte[0] ?? 0) + 2))
+    // 未知 ATYP：无法确定剩余长度，握手已成功但不能安全继续
+    else fail(new Error(`SOCKS5 应答的地址类型 0x${(atyp ?? 0).toString(16)} 不受支持`))
+
+    // ⚠️ **不要**在交出前 pause：undici 接管后不会 resume 一个已暂停的
+    // socket（它假定 connector 交回的是流动的），实测会让请求挂到超时。
+    // 握手期间的字节也不会丢 —— 我们的 `data` 监听在每次 read 结束时已摘除，
+    // 剩余数据留在 Node 的流缓冲里，undici 挂上 reader 后照常读出。
+    return socket
+  } catch (error) {
+    socket.destroy()
+    throw error
+  }
+}
+
+/**
+ * SOCKS5 Dispatcher：把自定义 connector 交给 undici 的 `Agent`。
+ *
+ * 隧道 socket 交给 undici 后，它会继续在上面做 TLS 握手与 HTTP/1.x 收发。
+ * ⚠️ 端口取不到时退回 443：目标是 https（Zen 端点）时 undici 不会给显式端口。
+ */
+function buildSocksDispatcher(proxy: NormalizedProxy): Dispatcher {
+  return new Agent({
+    connect: ((opts: { hostname?: string; host?: string; port?: number | string }, callback: (err: Error | null, socket?: unknown) => void) => {
+      const host = String(opts.hostname ?? opts.host ?? '')
+      const port = Number(opts.port ?? 443)
+      if (host.length === 0) {
+        callback(new Error('SOCKS5 代理：目标 host 为空'), undefined)
+        return
+      }
+      openSocks5Tunnel(proxy, host, port)
+        .then((socket) => { callback(null, socket) })
+        .catch((error: Error) => { callback(error, undefined) })
+    }) as never,
+  } as never)
+}

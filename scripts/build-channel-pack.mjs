@@ -1,1 +1,155 @@
-LyoqCiAqIEJ1bmRsZSB0aGUgdmVuZG9yZWQgZnJlZS1jaGFubmVsIHBhY2sgaW50byBvbmUgZmlsZS4KICoKICogICAgIG5vZGUgc2NyaXB0cy9idWlsZC1jaGFubmVsLXBhY2subWpzCiAqICAgICBub2RlIHNjcmlwdHMvYnVpbGQtY2hhbm5lbC1wYWNrLm1qcyAtLWNoZWNrCiAqCiAqIGB2ZW5kb3IvY2hhbm5lbC1wYWNrL3NyYy8qKmAgaXMgdGhlIHRyYWNrZWQgc291cmNlIG9mIHRoZSBhYnNvcmJlZCBwbHVnaW4KICogKHByb3ZlbmFuY2UgaW4gdmVuZG9yL2NoYW5uZWwtcGFjay9OT1RJQ0UubWQpLiBTaGlwcGluZyBpdCBhcyBhIHRyZWUgd291bGQgcHV0CiAqIH4zNjAgZmlsZXMgaW4gdGhlIHJlbGVhc2UgbWFuaWZlc3QsIGFuZCB0aGUgbWFuaWZlc3QgcmVmdXNlcyBtb3JlIHRoYW4gODAg4oCUCiAqIGEgY2FwIHRoYXQgZXhpc3RzIHNvIGFuIHVwZ3JhZGUgY2Fubm90IGJlY29tZSBhbiB1bmJvdW5kZWQgZG93bmxvYWQuIFNvIHRoZQogKiBwYWNrIGlzIGJ1bmRsZWQgaW5zdGVhZDogYHZlbmRvci9jaGFubmVsLXBhY2svcGFjay5qc2AgcGx1cyB0aGUgUW9kZXIgV0FTTSBpdAogKiBsb2FkcyBiZXNpZGUgaXRzZWxmLgogKgogKiBXaGF0IHN0YXlzIGV4dGVybmFsLCBhbmQgd2h5OgogKiAtIGBAZGVlcHNlZWstYWkvKmAg4oCUIGhvc3QtcHJvdmlkZWQuIFRoZSBwYWNrIG11c3Qgc2hhcmUgdGhlIHJ1bm5pbmcga2VybmVsJ3MKICogICBvd24gaW5zdGFuY2VzIChjb3JkaXMgY29udGV4dHMsIHRoZSBsbG0gcmVnaXN0cnkpLCBzbyBidW5kbGluZyBhIHNlY29uZAogKiAgIGNvcHkgd291bGQgYnJlYWsgaWRlbnRpdHkgY2hlY2tzLCBub3QganVzdCBibG9hdCB0aGUgZmlsZS4KICogLSBgbm9kZToqYCDigJQgcGxhdGZvcm0gYnVpbHRpbnMuCiAqIEV2ZXJ5dGhpbmcgZWxzZSAoYHVuZGljaWApIGlzIGlubGluZWQsIHdoaWNoIGlzIHdoYXQgbGV0cyB0aGUgcGFja2FnZQogKiBzdGF5IHNlbGYtY29udGFpbmVkIHdpdGhvdXQgdmVuZG9yaW5nIG5vZGVfbW9kdWxlcy4KICoKICogUnVuIGFmdGVyIGVkaXRpbmcvcmUtdmVuZG9yaW5nIGBzcmMvYDsgcmVxdWlyZXMgZXNidWlsZCAoZGV2RGVwZW5kZW5jeSwgb3IgYW55CiAqIGNoZWNrb3V0IHRoYXQgaGFzIGl0IG9uIHRoZSByZXNvbHV0aW9uIHBhdGgpLgogKgogKiBUaGUgYnVpbGQgaXMgc3RhZ2VkOiB0aGUgYnVuZGxlIGlzIHdyaXR0ZW4gdG8gYSB0ZW1wb3JhcnkgZmlsZSBuZXh0IHRvCiAqIGBwYWNrLmpzYCBhbmQgb25seSByZW5hbWVkIGludG8gcGxhY2UgYWZ0ZXIgaXQgcGFzc2VzIHRoZSBjaGVja3MgYmVsb3csIHNvIGEKICogcmVncmVzc2lvbiBjYW5ub3QgcmVhY2ggdGhlIHNoaXBwZWQgYXJ0aWZhY3QgKGlzc3VlICM1NzIpLgogKi8KaW1wb3J0IHsgZXhpc3RzU3luYywgcmVhZEZpbGVTeW5jLCByZW5hbWVTeW5jLCBzdGF0U3luYywgdW5saW5rU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCBwYXRoIGZyb20gJ25vZGU6cGF0aCcKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCwgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgeyBtYXJrZXJSZWdyZXNzaW9ucywgc3RhbGVNYXJrZXJzIH0gZnJvbSAnLi9saWIvY2hhbm5lbC1wYWNrLWdhdGUubWpzJwoKY29uc3Qgcm9vdCA9IHBhdGguam9pbihmaWxlVVJMVG9QYXRoKG5ldyBVUkwoJy4uJywgaW1wb3J0Lm1ldGEudXJsKSkpCmNvbnN0IHBhY2tEaXIgPSBwYXRoLmpvaW4ocm9vdCwgJ3ZlbmRvcicsICdjaGFubmVsLXBhY2snKQpjb25zdCBlbnRyeSA9IHBhdGguam9pbihwYWNrRGlyLCAnc3JjJywgJ2luZGV4LnRzJykKY29uc3Qgb3V0ZmlsZSA9IHBhdGguam9pbihwYWNrRGlyLCAncGFjay5qcycpCmNvbnN0IHN0YWdpbmcgPSBwYXRoLmpvaW4ocGFja0RpciwgYHBhY2suanMuYnVpbGQtJHtwcm9jZXNzLnBpZH1gKQpjb25zdCBhcmdzID0gcHJvY2Vzcy5hcmd2LnNsaWNlKDIpCmlmIChhcmdzLnNvbWUoYXJnID0+IGFyZyAhPT0gJy0tY2hlY2snKSB8fCBhcmdzLmxlbmd0aCA+IDEpIHsKICBjb25zb2xlLmVycm9yKCd1c2FnZTogbm9kZSBzY3JpcHRzL2J1aWxkLWNoYW5uZWwtcGFjay5tanMgWy0tY2hlY2tdJykKICBwcm9jZXNzLmV4aXQoMSkKfQpjb25zdCBjaGVja09ubHkgPSBhcmdzLmluY2x1ZGVzKCctLWNoZWNrJykKCi8qKiBSZW1vdmUgdGhlIHN0YWdlZCBidW5kbGUgd2l0aG91dCBtYXNraW5nIHRoZSBlcnJvciB0aGF0IHNlbnQgdXMgaGVyZS4gKi8KZnVuY3Rpb24gZGlzY2FyZFN0YWdpbmcoKSB7CiAgdHJ5IHsgdW5saW5rU3luYyhzdGFnaW5nKSB9IGNhdGNoIHsgLyogYWxyZWFkeSBnb25lLCBvciBuZXZlciB3cml0dGVuICovIH0KfQoKbGV0IGVzYnVpbGQKdHJ5IHsKICAvLyBSZXNvbHZlZCB0aHJvdWdoIENKUyByZXNvbHV0aW9uIHNvIE5PREVfUEFUSCBhbmQgYW4gZXhwbGljaXQKICAvLyBPRk1fRVNCVUlMRF9ESVIgYm90aCB3b3JrOiBFU00gYGltcG9ydGAgaWdub3JlcyBOT0RFX1BBVEgsIGFuZCBhCiAgLy8gcmUtdmVuZG9yaW5nIHNlc3Npb24gdXN1YWxseSBoYXMgZXNidWlsZCBpbiBhIHNpYmxpbmcgY2hlY2tvdXQgcmF0aGVyIHRoYW4KICAvLyBpbiB0aGlzIHBhY2thZ2UuCiAgY29uc3QgeyBjcmVhdGVSZXF1aXJlIH0gPSBhd2FpdCBpbXBvcnQoJ25vZGU6bW9kdWxlJykKICBjb25zdCByZXF1aXJlID0gY3JlYXRlUmVxdWlyZShpbXBvcnQubWV0YS51cmwpCiAgY29uc3QgY2FuZGlkYXRlcyA9IFtwcm9jZXNzLmVudi5PRk1fRVNCVUlMRF9ESVIsIHByb2Nlc3MuY3dkKCksIHJvb3RdLmZpbHRlcihCb29sZWFuKQogIGNvbnN0IHJlc29sdmVkID0gcmVxdWlyZS5yZXNvbHZlKCdlc2J1aWxkJywgeyBwYXRoczogY2FuZGlkYXRlcyB9KQogIGVzYnVpbGQgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChyZXNvbHZlZCkuaHJlZikKfSBjYXRjaCAoZXJyb3IpIHsKICBjb25zb2xlLmVycm9yKCdidWlsZC1jaGFubmVsLXBhY2s6IGVzYnVpbGQgaXMgcmVxdWlyZWQgdG8gcmVidWlsZCB0aGUgcGFjay4nKQogIGNvbnNvbGUuZXJyb3IoJyAgaW5zdGFsbCBpdCAobnBtIGkgLUQgZXNidWlsZCksIG9yIHBvaW50IE9GTV9FU0JVSUxEX0RJUiBhdCBhIGRpcmVjdG9yeSB0aGF0IGhhcyBpdC4nKQogIGNvbnNvbGUuZXJyb3IoYCAgKCR7ZXJyb3I/Lm1lc3NhZ2UgPz8gZXJyb3J9KWApCiAgcHJvY2Vzcy5leGl0KDEpCn0KCi8vIEJhc2VsaW5lIGZvciB0aGUgbWFya2VyIGdhdGU6IHRoZSBidW5kbGUgY3VycmVudGx5IHNoaXBwZWQuIEEgZmlyc3QtdGltZQovLyBidWlsZCAobm8gcGFjay5qcyB5ZXQpIGhhcyBub3RoaW5nIHRvIGNvbXBhcmUgYWdhaW5zdCBhbmQgc2tpcHMgdGhlIGdhdGUuCmNvbnN0IHNoaXBwZWQgPSBleGlzdHNTeW5jKG91dGZpbGUpID8gcmVhZEZpbGVTeW5jKG91dGZpbGUsICd1dGY4JykgOiBudWxsCgpjb25zdCByZXN1bHQgPSBhd2FpdCBlc2J1aWxkLmJ1aWxkKHsKICBlbnRyeVBvaW50czogW2VudHJ5XSwKICBvdXRmaWxlOiBzdGFnaW5nLAogIGJ1bmRsZTogdHJ1ZSwKICBmb3JtYXQ6ICdlc20nLAogIHBsYXRmb3JtOiAnbm9kZScsCiAgdGFyZ2V0OiBbJ25vZGUyMiddLAogIC8vIFRoZSBrZXJuZWwncyBvd24gbW9kdWxlcyBtdXN0IHJlc29sdmUgYXQgcnVuIHRpbWUsIHRvIHRoZSBob3N0J3MgY29waWVzLgogIGV4dGVybmFsOiBbJ0BkZWVwc2Vlay1haS8qJywgJ25vZGU6KiddLAogIHNvdXJjZW1hcDogZmFsc2UsCiAgbGVnYWxDb21tZW50czogJ25vbmUnLAogIGxvZ0xldmVsOiAnd2FybmluZycsCiAgLy8gVGhlIHBhY2sgaXMgRVNNIHdpdGggZHluYW1pYyBgaW1wb3J0KCcuL2xvZ2luLmpzJylgIGZvciBicm93c2VyLW9wZW5pbmcKICAvLyBoZWxwZXJzOyB3aXRob3V0IHNwbGl0dGluZyBlc2J1aWxkIGlubGluZXMgdGhvc2UgYXMgYWxyZWFkeS1yZXNvbHZlZAogIC8vIHByb21pc2VzLCB3aGljaCBpcyB3aGF0IGEgc2luZ2xlLWZpbGUgYnVuZGxlIG5lZWRzLgogIHNwbGl0dGluZzogZmFsc2UsCiAgYmFubmVyOiB7CiAgICBqczogWwogICAgICAnLy8gR2VuZXJhdGVkIGJ5IHNjcmlwdHMvYnVpbGQtY2hhbm5lbC1wYWNrLm1qcyDigJQgZG8gbm90IGVkaXQuJywKICAgICAgJy8vIFNvdXJjZTogdmVuZG9yL2NoYW5uZWwtcGFjay9zcmMgKHRoZSBhYnNvcmJlZCBmcmVlLWNoYW5uZWwgcGFjazsgc2VlIE5PVElDRS5tZCkuJywKICAgICAgLy8gQnVuZGxlZCBDSlMgZGVwZW5kZW5jaWVzICh1bmRpY2kgaW4gcGFydGljdWxhcikgY2FsbCByZXF1aXJlKCkgZm9yIG5vZGUKICAgICAgLy8gYnVpbHRpbnMuIEluIGFuIEVTTSBidW5kbGUgZXNidWlsZCByb3V0ZXMgdGhvc2UgdGhyb3VnaCBhIGhlbHBlciB0aGF0CiAgICAgIC8vIHRocm93cyAiRHluYW1pYyByZXF1aXJlIG9mIC4uLiBpcyBub3Qgc3VwcG9ydGVkIiB1bmxlc3MgYSByZWFsIGByZXF1aXJlYAogICAgICAvLyBpcyBpbiBzY29wZSDigJQgbWVhc3VyZWQ6IHRoZSBwYWNrIGZhaWxlZCB0byBtb3VudCB3aXRoIGV4YWN0bHkgdGhhdCBlcnJvcgogICAgICAvLyBmb3Igbm9kZTphc3NlcnQuIGNyZWF0ZVJlcXVpcmUgc3VwcGxpZXMgb25lOyB0aGUgaGVscGVyIHByZWZlcnMgaXQKICAgICAgLy8gYmVjYXVzZSBpdCBjaGVja3MgYHR5cGVvZiByZXF1aXJlICE9PSAidW5kZWZpbmVkImAgZmlyc3QuCiAgICAgICJpbXBvcnQgeyBjcmVhdGVSZXF1aXJlIGFzIF9fb2ZtQ3JlYXRlUmVxdWlyZSB9IGZyb20gJ25vZGU6bW9kdWxlJyIsCiAgICAgICdjb25zdCByZXF1aXJlID0gX19vZm1DcmVhdGVSZXF1aXJlKGltcG9ydC5tZXRhLnVybCknLAogICAgXS5qb2luKCdcbicpLAogIH0sCn0pCgovLyBBIGJ1bmRsZSB0aGF0IHNpbGVudGx5IGxvc3QgaXRzIGVudHJ5IHdvdWxkIHN0aWxsIGJlIGEgdmFsaWQgZmlsZSwgc28gdGhlCi8vIGJ1aWxkIHN0YXRlcyBpdHMgc2l6ZSBpbnN0ZWFkIG9mIHRydXN0aW5nIHRoZSBleGl0IGNvZGUgYWxvbmUuCmNvbnN0IGJ5dGVzID0gc3RhdFN5bmMoc3RhZ2luZykuc2l6ZQpjb25zdCBidWlsdCA9IHJlYWRGaWxlU3luYyhzdGFnaW5nLCAndXRmOCcpCmlmICghYnVpbHQuc2xpY2UoMCwgNDAwKS5pbmNsdWRlcygnR2VuZXJhdGVkIGJ5IHNjcmlwdHMvYnVpbGQtY2hhbm5lbC1wYWNrLm1qcycpKSB7CiAgZGlzY2FyZFN0YWdpbmcoKQogIGNvbnNvbGUuZXJyb3IoJ2J1aWxkLWNoYW5uZWwtcGFjazogdGhlIGJ1bmRsZSBsb3N0IGl0cyBiYW5uZXIg4oCUIHJlZnVzaW5nIHRvIGNhbGwgdGhpcyBhIHN1Y2Nlc3MnKQogIHByb2Nlc3MuZXhpdCgxKQp9CgovLyBUaGUgZ2F0ZS4gYHNyYy9gIG9sZGVyIHRoYW4gYHBhY2suanNgIHJlYnVpbGRzIGludG8gYSAqc21hbGxlciogYnVuZGxlIHRoYXQKLy8gc3RpbGwgbW91bnRzIGNsZWFubHksIHNvIG5vdGhpbmcgZG93bnN0cmVhbSBub3RpY2VzIHVudGlsIGEgdXNlciBoaXRzIHRoZQovLyByZS1vcGVuZWQgZGVmZWN0LiBSZWZ1c2UgdG8gd3JpdGUgaXQsIGFuZCBrZWVwIHRoZSBzaGlwcGVkIGZpbGUgdW50b3VjaGVkLgppZiAoc2hpcHBlZCAhPT0gbnVsbCAmJiBwcm9jZXNzLmVudi5PRk1fUEFDS19HQVRFICE9PSAnb2ZmJykgewogIGNvbnN0IGxvc3QgPSBtYXJrZXJSZWdyZXNzaW9ucyhzaGlwcGVkLCBidWlsdCkKICBpZiAobG9zdC5sZW5ndGggPiAwKSB7CiAgICBkaXNjYXJkU3RhZ2luZygpCiAgICBjb25zb2xlLmVycm9yKCdidWlsZC1jaGFubmVsLXBhY2s6IHJlZnVzaW5nIHRvIHdyaXRlIGEgYnVuZGxlIHRoYXQgZHJvcHMgZXhpc3RpbmcgbG9naWMgKCM1NzIpJykKICAgIGZvciAoY29uc3QgeyBtYXJrZXIsIGJlZm9yZSwgYWZ0ZXIgfSBvZiBsb3N0KSB7CiAgICAgIGNvbnNvbGUuZXJyb3IoYCAgJHtKU09OLnN0cmluZ2lmeShtYXJrZXIpfTogc2hpcHBlZCAke2JlZm9yZX0g4oaSIHJlYnVpbHQgJHthZnRlcn1gKQogICAgfQogICAgY29uc29sZS5lcnJvcignICBgdmVuZG9yL2NoYW5uZWwtcGFjay9zcmNgIGlzIG9sZGVyIHRoYW4gdGhlIHNoaXBwZWQgYHBhY2suanNgLicpCiAgICBjb25zb2xlLmVycm9yKCcgIFJlLXZlbmRvciBzcmMvIGZyb20gdGhlIHVwc3RyZWFtIGNvbW1pdCB0aGUgYnVuZGxlIGNhbWUgZnJvbSwgdGhlbiByZWJ1aWxkLicpCiAgICBjb25zb2xlLmVycm9yKCcgIFRvIGJ1aWxkIGFueXdheSAoaW50ZW50aW9uYWwgcmVmYWN0b3IpLCByZS1ydW4gd2l0aCBPRk1fUEFDS19HQVRFPW9mZi4nKQogICAgcHJvY2Vzcy5leGl0KDEpCiAgfQogIC8vIEEgbWFya2VyIHRoZSBzaGlwcGVkIGJ1bmRsZSBubyBsb25nZXIgY29udGFpbnMgY2FuIG5ldmVyIGZpcmUsIHNvIGl0IHN0b3BzCiAgLy8gcHJvdGVjdGluZyBhbnl0aGluZy4gU2F5IHNvIGluc3RlYWQgb2YgbGV0dGluZyB0aGUgbGlzdCByb3QgdW5ub3RpY2VkLgogIGNvbnN0IHN0YWxlID0gc3RhbGVNYXJrZXJzKHNoaXBwZWQpCiAgaWYgKHN0YWxlLmxlbmd0aCA+IDApIHsKICAgIGNvbnNvbGUud2FybihgYnVpbGQtY2hhbm5lbC1wYWNrOiAke3N0YWxlLmxlbmd0aH0gZ2F0ZSBtYXJrZXIocykgYWJzZW50IGZyb20gdGhlIHNoaXBwZWQgYnVuZGxlYCkKICAgIGZvciAoY29uc3QgbWFya2VyIG9mIHN0YWxlKSBjb25zb2xlLndhcm4oYCAgJHtKU09OLnN0cmluZ2lmeShtYXJrZXIpfWApCiAgICBjb25zb2xlLndhcm4oJyAgUmVmcmVzaCBzY3JpcHRzL2xpYi9jaGFubmVsLXBhY2stZ2F0ZS5tanMgc28gdGhlIGdhdGUga2VlcHMgZ3VhcmRpbmcgc29tZXRoaW5nLicpCiAgfQp9CgppZiAoY2hlY2tPbmx5KSB7CiAgZGlzY2FyZFN0YWdpbmcoKQogIGlmIChzaGlwcGVkICE9PSBidWlsdCkgewogICAgY29uc29sZS5lcnJvcignYnVpbGQtY2hhbm5lbC1wYWNrOiBwYWNrLmpzIGRpZmZlcnMgZnJvbSBpdHMgc291cmNlOyBydW4gbm9kZSBzY3JpcHRzL2J1aWxkLWNoYW5uZWwtcGFjay5tanMnKQogICAgcHJvY2Vzcy5leGl0KDEpCiAgfQogIGNvbnNvbGUubG9nKCdidWlsZC1jaGFubmVsLXBhY2s6IHNvdXJjZSBhbmQgcGFjay5qcyBtYXRjaDsgc2hpcHBlZCBhcnRpZmFjdCB1bmNoYW5nZWQnKQp9IGVsc2UgewogIC8vIE9ubHkgbm93IGRvZXMgdGhlIGFydGlmYWN0IG1vdmU6IGEgZmFpbGVkIGNoZWNrIGxlYXZlcyB0aGUgc2hpcHBlZCBmaWxlIGFsb25lLgogIHJlbmFtZVN5bmMoc3RhZ2luZywgb3V0ZmlsZSkKICBjb25zb2xlLmxvZyhgYnVpbGQtY2hhbm5lbC1wYWNrOiB3cm90ZSAke3BhdGgucmVsYXRpdmUocm9vdCwgb3V0ZmlsZSl9ICgkeyhieXRlcyAvIDEwMjQgLyAxMDI0KS50b0ZpeGVkKDIpfSBNaUIpYCkKfQppZiAocmVzdWx0Lndhcm5pbmdzLmxlbmd0aCA+IDApIHsKICBjb25zb2xlLmxvZyhgYnVpbGQtY2hhbm5lbC1wYWNrOiAke3Jlc3VsdC53YXJuaW5ncy5sZW5ndGh9IHdhcm5pbmcocylgKQp9Cg==
+/**
+ * Bundle the vendored free-channel pack into one file.
+ *
+ *     node scripts/build-channel-pack.mjs
+ *     node scripts/build-channel-pack.mjs --check
+ *
+ * `vendor/channel-pack/src/**` is the tracked source of the absorbed plugin
+ * (provenance in vendor/channel-pack/NOTICE.md). Shipping it as a tree would put
+ * ~360 files in the release manifest, and the manifest refuses more than 80 —
+ * a cap that exists so an upgrade cannot become an unbounded download. So the
+ * pack is bundled instead: `vendor/channel-pack/pack.js` plus the Qoder WASM it
+ * loads beside itself.
+ *
+ * What stays external, and why:
+ * - `@deepseek-ai/*` — host-provided. The pack must share the running kernel's
+ *   own instances (cordis contexts, the llm registry), so bundling a second
+ *   copy would break identity checks, not just bloat the file.
+ * - `node:*` — platform builtins.
+ * Everything else (`undici`) is inlined, which is what lets the package
+ * stay self-contained without vendoring node_modules.
+ *
+ * Run after editing/re-vendoring `src/`; requires esbuild (devDependency, or any
+ * checkout that has it on the resolution path).
+ *
+ * The build is staged: the bundle is written to a temporary file next to
+ * `pack.js` and only renamed into place after it passes the checks below, so a
+ * regression cannot reach the shipped artifact (issue #572).
+ */
+import { existsSync, readFileSync, renameSync, statSync, unlinkSync } from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath, pathToFileURL } from 'node:url'
+import { markerRegressions, staleMarkers } from './lib/channel-pack-gate.mjs'
+
+const root = path.join(fileURLToPath(new URL('..', import.meta.url)))
+const packDir = path.join(root, 'vendor', 'channel-pack')
+const entry = path.join(packDir, 'src', 'index.ts')
+const outfile = path.join(packDir, 'pack.js')
+const staging = path.join(packDir, `pack.js.build-${process.pid}`)
+const args = process.argv.slice(2)
+if (args.some(arg => arg !== '--check') || args.length > 1) {
+  console.error('usage: node scripts/build-channel-pack.mjs [--check]')
+  process.exit(1)
+}
+const checkOnly = args.includes('--check')
+
+/** Remove the staged bundle without masking the error that sent us here. */
+function discardStaging() {
+  try { unlinkSync(staging) } catch { /* already gone, or never written */ }
+}
+
+let esbuild
+try {
+  // Resolved through CJS resolution so NODE_PATH and an explicit
+  // OFM_ESBUILD_DIR both work: ESM `import` ignores NODE_PATH, and a
+  // re-vendoring session usually has esbuild in a sibling checkout rather than
+  // in this package.
+  const { createRequire } = await import('node:module')
+  const require = createRequire(import.meta.url)
+  const candidates = [process.env.OFM_ESBUILD_DIR, process.cwd(), root].filter(Boolean)
+  const resolved = require.resolve('esbuild', { paths: candidates })
+  esbuild = await import(pathToFileURL(resolved).href)
+} catch (error) {
+  console.error('build-channel-pack: esbuild is required to rebuild the pack.')
+  console.error('  install it (npm i -D esbuild), or point OFM_ESBUILD_DIR at a directory that has it.')
+  console.error(`  (${error?.message ?? error})`)
+  process.exit(1)
+}
+
+// Baseline for the marker gate: the bundle currently shipped. A first-time
+// build (no pack.js yet) has nothing to compare against and skips the gate.
+const shipped = existsSync(outfile) ? readFileSync(outfile, 'utf8') : null
+
+const result = await esbuild.build({
+  entryPoints: [entry],
+  outfile: staging,
+  bundle: true,
+  format: 'esm',
+  platform: 'node',
+  target: ['node22'],
+  // The kernel's own modules must resolve at run time, to the host's copies.
+  external: ['@deepseek-ai/*', 'node:*'],
+  sourcemap: false,
+  legalComments: 'none',
+  logLevel: 'warning',
+  // The pack is ESM with dynamic `import('./login.js')` for browser-opening
+  // helpers; without splitting esbuild inlines those as already-resolved
+  // promises, which is what a single-file bundle needs.
+  splitting: false,
+  banner: {
+    js: [
+      '// Generated by scripts/build-channel-pack.mjs — do not edit.',
+      '// Source: vendor/channel-pack/src (the absorbed free-channel pack; see NOTICE.md).',
+      // Bundled CJS dependencies (undici in particular) call require() for node
+      // builtins. In an ESM bundle esbuild routes those through a helper that
+      // throws "Dynamic require of ... is not supported" unless a real `require`
+      // is in scope — measured: the pack failed to mount with exactly that error
+      // for node:assert. createRequire supplies one; the helper prefers it
+      // because it checks `typeof require !== "undefined"` first.
+      "import { createRequire as __ofmCreateRequire } from 'node:module'",
+      'const require = __ofmCreateRequire(import.meta.url)',
+    ].join('\n'),
+  },
+})
+
+// A bundle that silently lost its entry would still be a valid file, so the
+// build states its size instead of trusting the exit code alone.
+const bytes = statSync(staging).size
+const built = readFileSync(staging, 'utf8')
+if (!built.slice(0, 400).includes('Generated by scripts/build-channel-pack.mjs')) {
+  discardStaging()
+  console.error('build-channel-pack: the bundle lost its banner — refusing to call this a success')
+  process.exit(1)
+}
+
+// The gate. `src/` older than `pack.js` rebuilds into a *smaller* bundle that
+// still mounts cleanly, so nothing downstream notices until a user hits the
+// re-opened defect. Refuse to write it, and keep the shipped file untouched.
+if (shipped !== null && process.env.OFM_PACK_GATE !== 'off') {
+  const lost = markerRegressions(shipped, built)
+  if (lost.length > 0) {
+    discardStaging()
+    console.error('build-channel-pack: refusing to write a bundle that drops existing logic (#572)')
+    for (const { marker, before, after } of lost) {
+      console.error(`  ${JSON.stringify(marker)}: shipped ${before} → rebuilt ${after}`)
+    }
+    console.error('  `vendor/channel-pack/src` is older than the shipped `pack.js`.')
+    console.error('  Re-vendor src/ from the upstream commit the bundle came from, then rebuild.')
+    console.error('  To build anyway (intentional refactor), re-run with OFM_PACK_GATE=off.')
+    process.exit(1)
+  }
+  // A marker the shipped bundle no longer contains can never fire, so it stops
+  // protecting anything. Say so instead of letting the list rot unnoticed.
+  const stale = staleMarkers(shipped)
+  if (stale.length > 0) {
+    console.warn(`build-channel-pack: ${stale.length} gate marker(s) absent from the shipped bundle`)
+    for (const marker of stale) console.warn(`  ${JSON.stringify(marker)}`)
+    console.warn('  Refresh scripts/lib/channel-pack-gate.mjs so the gate keeps guarding something.')
+  }
+}
+
+if (checkOnly) {
+  discardStaging()
+  if (shipped !== built) {
+    console.error('build-channel-pack: pack.js differs from its source; run node scripts/build-channel-pack.mjs')
+    process.exit(1)
+  }
+  console.log('build-channel-pack: source and pack.js match; shipped artifact unchanged')
+} else {
+  // Only now does the artifact move: a failed check leaves the shipped file alone.
+  renameSync(staging, outfile)
+  console.log(`build-channel-pack: wrote ${path.relative(root, outfile)} (${(bytes / 1024 / 1024).toFixed(2)} MiB)`)
+}
+if (result.warnings.length > 0) {
+  console.log(`build-channel-pack: ${result.warnings.length} warning(s)`)
+}

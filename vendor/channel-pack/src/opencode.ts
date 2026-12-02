@@ -1,1 +1,256 @@
-LyoqCiAqIE9wZW5Db2RlIOWHreaNrue7k+aehOOAgeaMh+e6uea0vueUn+S4juS7o+eQhuWcsOWdgOW9kuS4gOOAggogKgogKiAjIyDmjIfnurnkvp3mja7vvIh2MiDlrqLmiLfnq6/lvaLnirbvvIwyMDI2LTEwLTE0IOi1t++8iQogKgogKiDlhY3otLnovabpgZPoh6ogMjAyNi0xMC0xNCDotbfmjIkgKip2MiDlrqLmiLfnq68qKuagoemqjO+8jOacrOaWh+S7tuS4jgogKiBgc3JjL3Vwc3RyZWFtLmpzYO+8iOaPkuS7tuiHquW3seeahOWFjei0uei9pumBk++8ieS/neaMgeWQjOS4gOWll+W9oueKtu+8mgogKgogKiAtIGBVc2VyLUFnZW50YCDlv4XpobvmmK8gYG9wZW5jb2RlLzxjaGFubmVsPi88dmVyc2lvbj4vPGNsaWVudD5g77yMbWFqb3Ig4omlIDLvvJsKICogICDml6fnmoQgYG9wZW5jb2RlLzEuMTgueGAg6KKr5oyJ5ZCN5a2X5ouS5o6J77yINDAzIEZyZWVUaWVyRXJyb3LvvInjgIIKICogLSDlpLTpm4bmmK8gYHgtb3BlbmNvZGUtc2Vzc2lvbmAgKyBgeC1vcGVuY29kZS1zZXNzaW9uLWlkYCArIGB4LXNlc3Npb24tYWZmaW5pdHlgCiAqICAgKyBgeC1zZXNzaW9uLWlkYO+8iOWbm+S4quWQjOWAvO+8iSsgYHgtb3BlbmNvZGUtcHJvamVjdGAgKyBgeC1vcGVuY29kZS1jbGllbnRg44CCCiAqIC0gKirkuI3lj5EgYHgtb3BlbmNvZGUtcmVxdWVzdGAqKu+8mumCo+aYryB2MSDkuJPnlKjlpLTvvIx2MiDmlLbliLDljbMgNDAz44CCCiAqCiAqIOKaoO+4jyDmnKzmlofku7bml6fms6jph4rvvIgxLjE4LjIyIOa6kOeggemAkOihjOaguOWvue+8ieivtOOAjOS4jeWPkSB4LXNlc3Npb24tYWZmaW5pdHkgLwogKiB4LXNlc3Npb24taWTjgI3igJTigJQg6YKj5p2h57uT6K665bGe5LqOIHYxIOWuouaIt+err++8jHYyIOW3suWPjei/h+adpeimgeaxguWug+S7rO+8jOaVheWIoOmZpOOAggogKgogKiAjIyDkuLrku4DkuYggcHJvamVjdCBpZCDnlKggNDAgaGV4CiAqCiAqIOecn+WunuWPluWAvOaYryBgc2hhMSgiZ2l0LXJlbW90ZToiICsg5b2S5LiA5YyWIHJlbW90ZSBVUkwpYAogKiDvvIhgcGFja2FnZXMvY29yZS9zcmMvcHJvamVjdC50c2Ag55qEIGByZXNvbHZlKClg77yJ77yM5pys5py6IG9wZW5jb2RlLmRiIOWunua1iwogKiDlvaLlpoIgYDg5NWRlYmZlMTZiMWZjY2E1ZWJmYTJlMjRiN2I5MTQ3OTdlNjMyZWNg44CCCiAqIG9wZW5jb2RlMmRzaCDnlKjnmoTmmK8gYHByal88MjRoZXg+YO+8iOaXoOS+neaNrueahOacjeWKoeerr+W9oueKtueMnOa1i++8ie+8jOaIkeS7rOi3n+ecn+WuniBDTEkg5ZCM5b2i44CCCiAqCiAqICMjIHNlc3Npb24gaWQg55qE5b2i54q25LiN5piv6ZqP5oSP6YCJ55qECiAqCiAqIFplbiDnmoQgRnJlZVRpZXIg6Zeo56aB5a+5IHNlc3Npb24gaWQg5YGa5LqG5q2j5YiZ5qCh6aqM77yaCiAqIGBzZXNfYCArIDEyIOS9jeWwj+WGmSBoZXggKyAxNCDkvY0gYmFzZTYy77yI6KeBIGBkZXJpdmVTZXNzaW9uSWRg77yJ44CC5b2i54q25LiN5a+55bCx5pivCiAqIDQwMyBGcmVlVGllckVycm9y77ybMTIg5L2NIGhleCDov5jlv4XpobvmmK8qKumTuOmAoOW9oueKtioq77yIYH4obXPCtzB4MTAwMCtzZXEpYO+8ie+8jAogKiDkuJQgc2VxIOW/hemhu+W+iOWwj++8iOS4iua4uOWunua1iyAw4oCTMTYg6YCa6L+H44CB4omlMTAwIOaLkue7ne+8ieOAggogKi8KCmltcG9ydCB7IGNyZWF0ZUhhc2gsIHJhbmRvbUJ5dGVzIH0gZnJvbSAnbm9kZTpjcnlwdG8nCmltcG9ydCB7IE9QRU5DT0RFIH0gZnJvbSAnLi9vcGVuY29kZS1wcm9kdWN0LmpzJwoKLyoqIOS4gOS7veWPr+aMgeS5heWMlueahOaMh+e6ueOAgiAqLwpleHBvcnQgaW50ZXJmYWNlIE9wZW5jb2RlRmluZ2VycHJpbnQgewogIC8qKiA0MCDkvY3lsI/lhpkgaGV477yM5LiO55yf5a6eIENMSSBwcm9qZWN0IGlkIOWQjOW9ouOAgiAqLwogIHByb2plY3RJZDogc3RyaW5nCiAgLyoqIOi9ruaNouS7o+asoe+8mysxIOWQjiBwcm9qZWN0IGlkIOaVtOS9k+WPmOWMluOAgiAqLwogIGdlbmVyYXRpb246IG51bWJlcgp9CgovKiog6LSm5Y+35Yet5o2u77yI5a2YIGBjdHguY3JlZGVudGlhbHNg77yM5LiN6L+bIHNldHRpbmdzIOaYjuaWh++8ieOAgiAqLwpleHBvcnQgaW50ZXJmYWNlIE9wZW5jb2RlQ3JlZGVudGlhbCB7CiAgLyoqIFplbiBBUEkga2V577yIYHNrLeKApmDvvInvvIzouqvku73mnKzkvZPvvJvljL/lkI3mp73nlKjlrZfpnaLph48gYHB1YmxpY2DjgIIgKi8KICBhcGlfa2V5OiBzdHJpbmcKICBuaWNrbmFtZT86IHN0cmluZwogIC8qKiDpppbmrKHmt7vliqDml7bnlJ/miJDvvJvml6fotKblj7fnvLrlpLHml7bnlLEgYG5ld0FjY291bnRGaW5nZXJwcmludGAg6KGl44CCICovCiAgZmluZ2VycHJpbnQ/OiBPcGVuY29kZUZpbmdlcnByaW50CiAgLyoqIOS7o+eQhiBVUkzvvJvnqbov57y655yBID0g55u06L+e77yI5LiO5YW25a6D5peg5Luj55CG6LSm5Y+35YWx5Lqr5pys5py65Ye65Y+j77yJ44CCICovCiAgcHJveHk/OiBzdHJpbmcKfQoKY29uc3QgQkFTRTYyID0gJzAxMjM0NTY3ODlBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWmFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6JwoKLyoqCiAqIHNlc3Npb24gaWQg5bC+5q6155qEKirmgLvplb/luqYqKu+8iDEyIOS9jSBoZXgg5pe26Ze05oizICsg6ZqP5py65q6177yJ44CCCiAqCiAqIOKaoO+4jyDlj5blgLwgMjYg55u05o6l5p2l6Ieq5a6Y5pa5IGBpZC9pbmRleC50c2Ag55qEIGBjb25zdCBMRU5HVEggPSAyNmDvvJsKICog6ZqP5py65q616ZW/5bqmID0gYExFTkdUSCAtIDEyYCA9ICoqMTQqKuOAguWIq+aKiiAyNiDlvZPmiJDpmo/mnLrmrrXplb/luqYKICog77yI5oiR56ys5LiA54mI5bCx5piv6L+Z5LmI6ZSZ55qE77yM5Luj5Lu35piv5Yy/5ZCN6YCa6YGT5YWo57q/IDQwM++8ieOAggogKi8KY29uc3QgU0VTU0lPTl9UQUlMX0xFTkdUSCA9IDI2Ci8qKiDpmo/mnLrmrrXplb/luqbvvIgyNiAtIDEyID0gMTTvvInjgIIgKi8KY29uc3QgU0VTU0lPTl9SQU5ET01fTEVOR1RIID0gU0VTU0lPTl9UQUlMX0xFTkdUSCAtIDEyCgovKiog5Zu65a6a6ZW/5bqmIGJhc2U2MiDpmo/mnLrkuLLvvIjlr7npvZDlrpjmlrkgaWQg5qih5Z2X55qEIGByYW5kb21CYXNlNjJg77yJ44CCICovCmZ1bmN0aW9uIHJhbmRvbUJhc2U2MihsZW5ndGg6IG51bWJlcik6IHN0cmluZyB7CiAgY29uc3QgYnl0ZXMgPSByYW5kb21CeXRlcyhsZW5ndGgpCiAgbGV0IG91dCA9ICcnCiAgZm9yIChsZXQgaSA9IDA7IGkgPCBsZW5ndGg7IGkrKykgb3V0ICs9IEJBU0U2MltieXRlc1tpXSEgJSBCQVNFNjIubGVuZ3RoXQogIHJldHVybiBvdXQKfQoKLyoqCiAqIOa0vueUnyBwcm9qZWN0IGlk44CCCiAqCiAqIEBwYXJhbSBpZGVudGl0eSAg6LSm5Y+35qCH6K+G77yI5o6l57q/5bGC5LygIEFQSSBrZXnvvJvljL/lkI3mp73kvKDlm7rlrprkuLIgYCdhbm9ueW1vdXMnYO+8ieOAggogKiBAcGFyYW0gZ2VuZXJhdGlvbiDova7mjaLku6PmrKHjgIIKICoKICog5Yi75oSPKirkuI0qKuaKiiBrZXkg5YWo5paH55u05o6l6L+b5ZOI5biM6ZO+55qE5piO5paH5L2N572u77yaaWRlbnRpdHkg5YWI6L+HIFNIQS0yNTbvvIwKICog5YaN5LulIGBnaXQtcmVtb3RlOmAg5YmN57yA6LWwIFNIQS0xIOKAlOKAlCDml6LlpI3nlKjnnJ/lrp4gQ0xJIOeahOa0vueUn+WkluW9ou+8jAogKiDlj4jkvb/mmI7mlocga2V5IOeJh+auteS4jeWHuueOsOWcqOS7u+S9leWPr+S7jiBwcm9qZWN0IGlkIOWPjeaOqOeahOS4remXtOmHj+OAggogKi8KZXhwb3J0IGZ1bmN0aW9uIGRlcml2ZVByb2plY3RJZChpZGVudGl0eTogc3RyaW5nLCBnZW5lcmF0aW9uOiBudW1iZXIpOiBzdHJpbmcgewogIGNvbnN0IGlubmVyID0gY3JlYXRlSGFzaCgnc2hhMjU2JykudXBkYXRlKGAke2lkZW50aXR5fSAke2dlbmVyYXRpb259YCkuZGlnZXN0KCdoZXgnKQogIHJldHVybiBjcmVhdGVIYXNoKCdzaGExJykudXBkYXRlKGBnaXQtcmVtb3RlOm9wZW5jb2RlLyR7aW5uZXJ9YCkuZGlnZXN0KCdoZXgnKQp9CgovKioKICog5rS+55SfIHNlc3Npb24gaWTvvJpgc2VzX2AgKyAxMiDkvY3lsI/lhpkgaGV477yINiDlrZfoioLml7bpl7TmiLPvvIkrICoqMTQqKiDkvY0gYmFzZTYy44CCCiAqCiAqICMjIOKaoO+4j+KaoO+4jyDlsL7mrrXmmK8gMTQg6ICM5LiN5pivIDI277yI55yf5a6e5oql6ZqcIDIwMjYtMTAtMDHvvIkKICoKICog5a6Y5pa5IGBpZC9pbmRleC50c2Ag6YeM5YaZ55qE5pivIGBjb25zdCBMRU5HVEggPSAyNmDvvIzkvYbpgqPmmK8qKuaVtOauteWwvumDqOmVv+W6pioqCiAqIO+8iGByYW5kb21CYXNlNjIoTEVOR1RIIC0gMTIpYO+8ie+8jOS4jeaYr+maj+acuuautemVv+W6puOAguaIkeesrOS4gOeJiOivr+ivu+aIkOOAjOmaj+acuiAyNiDkvY3jgI3vvIwKICog5Lqn5Ye6IGBzZXNfYCArIDM4IOWtl+espu+8jOW9oueKtuS4jeWvuSDih5Ig5Yy/5ZCN6YCa6YGT5LiA5b6LIDQwMyBgRnJlZVRpZXJFcnJvcmAKICog77yIImZyZWUgdGllciBjYW4gb25seSBiZSB1c2VkIGZyb20gd2l0aGluIE9wZW5Db2RlIu+8ieOAguatpOWklu+8jOWJjSAxMiDkvY3kuZ/kuI3og70KICog5Y+q5piv5Lu75oSP6ZqP5py6IGhleO+8jOe9keWFs+S8muagoemqjOWug+aYr+WQpuadpeiHquWumOaWueeahOaXtumXtOmTuOmAoOeul+azleOAggogKgogKiDimqDvuI8gKirmr4/mrKHosIPnlKjpg73mmK/mlrDlgLwqKu+8muiwg+eUqOaWuei0n+i0o+WcqCoq5LiA5qyhIERTSCDkvJror53lhoUqKue8k+WtmOWkjeeUqAogKiDvvIjop4EgYG9wZW5jb2RlLWFkYXB0ZXIudHNgIOeahCBgc2Vzc2lvbklkc2DvvInjgILmr4/mrKHpg73pmo/mnLrkvJrorqnlkIzkuIDkvJror50KICog5Zyo5pyN5Yqh56uv6KKr55yL5oiQ5aSa5Liq54us56uL5Lya6K+d77yM5Y+N6ICM56C05Z2P5Lqy5ZKM44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gZGVyaXZlU2Vzc2lvbklkKCk6IHN0cmluZyB7CiAgY29uc3QgdGltZXN0YW1wID0gRGF0ZS5ub3coKQogIGlmICh0aW1lc3RhbXAgIT09IGxhc3RTZXNzaW9uU3RhbXApIHsKICAgIGxhc3RTZXNzaW9uU3RhbXAgPSB0aW1lc3RhbXAKICAgIHNlc3Npb25TZXF1ZW5jZSA9IDAKICB9CiAgc2Vzc2lvblNlcXVlbmNlICs9IDEKICBjb25zdCB2YWx1ZSA9IH4oQmlnSW50KHRpbWVzdGFtcCkgKiAweDEwMDBuICsgQmlnSW50KHNlc3Npb25TZXF1ZW5jZSkpCiAgbGV0IGhleCA9ICcnCiAgZm9yIChsZXQgaSA9IDA7IGkgPCA2OyBpICs9IDEpIHsKICAgIGhleCArPSBOdW1iZXIoKHZhbHVlID4+IEJpZ0ludCg0MCAtIDggKiBpKSkgJiAweGZmbikudG9TdHJpbmcoMTYpLnBhZFN0YXJ0KDIsICcwJykKICB9CiAgLy8g4pqg77iPIOmaj+acuuauteWbuuWumiAxNCDkvY3vvIgyNiAtIDEy77yJ77yb5YaZ5oiQIDI2IOS8muiuqeaAu+mVv+WPmOaIkCAzOCDogIzooqvpl6jnpoHmi5Lnu53jgIIKICByZXR1cm4gYHNlc18ke2hleH0ke3JhbmRvbUJhc2U2MihTRVNTSU9OX1JBTkRPTV9MRU5HVEgpfWAKfQoKbGV0IGxhc3RTZXNzaW9uU3RhbXAgPSAwCmxldCBzZXNzaW9uU2VxdWVuY2UgPSAwCgovKioKICogdjIg5a6i5oi356uvIFVBIOeahOW9oueKtu+8mmBvcGVuY29kZS88Y2hhbm5lbD4vPHZlcnNpb24+LzxjbGllbnQ+YOOAggogKgogKiDkuI4gOXJvdXRlciDnmoQgYGhhc1ZhbGlkT3BlbmNvZGVWZXJzaW9uYCDlkIzkuIDliKTmja7vvIjmlbTkuLLljLnphY3jgIFtYWpvciDiiaUgMu+8ie+8mgogKiDlj6rmnInnnJ/plb/ov5nmoLfnmoTkuLLmiY3lhYHorrjpgI/kvKDvvIzlhbbkvZnkuIDlvovlm57okL3liLDkuqflk4HluLjph4/jgIIKICovCmNvbnN0IE9QRU5DT0RFX1YyX1VBID0gL15vcGVuY29kZVwvW2EtejAtOS1dK1wvKFxkKylcLlxkK1wuXGQrXC9bYS16MC05LV0rJC9pCgovKiogVUHvvJrmnKzmnLrniYjmnKzmjqLmtYvlgLzvvIjoi6Xlt7LmmK8gdjIg5b2i54q277yJ5oiW5Lqn5ZOB5bi46YeP44CCICovCmV4cG9ydCBmdW5jdGlvbiBvcGVuY29kZVVzZXJBZ2VudChvdmVycmlkZT86IHN0cmluZyk6IHN0cmluZyB7CiAgY29uc3QgdmFsdWUgPSBvdmVycmlkZT8udHJpbSgpCiAgaWYgKHZhbHVlICE9PSB1bmRlZmluZWQgJiYgdmFsdWUubGVuZ3RoID4gMCAmJiBPUEVOQ09ERV9WMl9VQS50ZXN0KHZhbHVlKSkgcmV0dXJuIHZhbHVlCiAgcmV0dXJuIE9QRU5DT0RFLmRlZmF1bHRVc2VyQWdlbnQKfQoKLyoqCiAqIOacrOacuiBgb3BlbmNvZGUgLS12ZXJzaW9uYCDnmoTovpPlh7rvvIjlvaLlpoIgYDIuMC4yNmDvvInihpIgdjIgVUHjgIIKICoKICog4pqg77iPIOaXp+WunueOsOebtOaOpeaLvCBgb3BlbmNvZGUvJHt2ZXJzaW9ufWDvvIzpgqPmmK8gdjEg5b2i54q277yMdjIg6Zeo56aB5LiA5b6LIDQwM+OAggogKiDmjqLmtYvkuI3liLDniYjmnKzvvIjmnKzmnLrmsqHoo4Ugb3BlbmNvZGUg5pivKirmraPluLjmg4XlhrUqKu+8ieaXtui/lOWbniB1bmRlZmluZWTvvIznlLEKICoge0BsaW5rIG9wZW5jb2RlVXNlckFnZW50fSDlm57okL3liLDkuqflk4HluLjph4/jgIIKICovCmV4cG9ydCBmdW5jdGlvbiBvcGVuY29kZVVzZXJBZ2VudEZvclZlcnNpb24odmVyc2lvbj86IHN0cmluZyk6IHN0cmluZyB8IHVuZGVmaW5lZCB7CiAgY29uc3QgdmFsdWUgPSB2ZXJzaW9uPy50cmltKCkKICBpZiAodmFsdWUgPT09IHVuZGVmaW5lZCB8fCAhL15cZCtcLlxkK1wuXGQrJC8udGVzdCh2YWx1ZSkpIHJldHVybiB1bmRlZmluZWQKICBjb25zdCBbbWFqb3JdID0gdmFsdWUuc3BsaXQoJy4nKQogIGlmIChOdW1iZXIobWFqb3IpIDwgMikgcmV0dXJuIHVuZGVmaW5lZAogIHJldHVybiBgb3BlbmNvZGUvbGF0ZXN0LyR7dmFsdWV9L2NsaWAKfQoKLyoqIOaehOmAoOWPkeW+gCBaZW4g55qE5a6M5pW05oyH57q55aS06ZuG77yIdjIg5b2i54q277yJ44CCICovCmV4cG9ydCBmdW5jdGlvbiBvcGVuY29kZUhlYWRlcnMoCiAgZmluZ2VycHJpbnQ6IE9wZW5jb2RlRmluZ2VycHJpbnQsCiAgc2Vzc2lvbklkOiBzdHJpbmcsCiAgdXNlckFnZW50OiBzdHJpbmcsCik6IFJlY29yZDxzdHJpbmcsIHN0cmluZz4gewogIHJldHVybiB7CiAgICAneC1vcGVuY29kZS1wcm9qZWN0JzogZmluZ2VycHJpbnQucHJvamVjdElkLAogICAgJ3gtb3BlbmNvZGUtc2Vzc2lvbic6IHNlc3Npb25JZCwKICAgIC8vIHYy77ya6L+Z5Zub5Liq5aS05ZCM5YC877yM57y65LiA5Y2zIDQwM+OAggogICAgJ3gtb3BlbmNvZGUtc2Vzc2lvbi1pZCc6IHNlc3Npb25JZCwKICAgICd4LXNlc3Npb24tYWZmaW5pdHknOiBzZXNzaW9uSWQsCiAgICAneC1zZXNzaW9uLWlkJzogc2Vzc2lvbklkLAogICAgJ3gtb3BlbmNvZGUtY2xpZW50JzogJ2NsaScsCiAgICAndXNlci1hZ2VudCc6IHVzZXJBZ2VudCwKICB9Cn0KCmV4cG9ydCB0eXBlIE9wZW5jb2RlUHJveHlLaW5kID0gJ2h0dHAnIHwgJ3NvY2tzNScKCmV4cG9ydCBpbnRlcmZhY2UgTm9ybWFsaXplZFByb3h5IHsKICBraW5kOiBPcGVuY29kZVByb3h5S2luZAogIC8qKiDlj6/nm7TmjqXkuqTnu5kgZGlzcGF0Y2hlciDnmoTlrozmlbQgVVJM44CCICovCiAgdXJsOiBzdHJpbmcKICAvKiog5bGV56S655So77yI6ISx5pWP77yM5a+G56CB5LulICoqKiDku6Pmm7/vvInjgIIgKi8KICBsYWJlbDogc3RyaW5nCn0KCi8qKiDohLHmlY8gVVJMIOS4reeahOWvhuegge+8iOmdouadv+S4juaXpeW/l+mDveWPquWbnuaYvui/meS4qu+8ieOAgiAqLwpmdW5jdGlvbiBtYXNrTGFiZWwodXJsOiBzdHJpbmcpOiBzdHJpbmcgewogIHJldHVybiB1cmwucmVwbGFjZSgvXihcdys6XC9cL1teOkAvXSspOlteQC9dKkAvLCAnJDE6KioqQCcpCn0KCi8qKgogKiDku44qKuWOn+Wni+i+k+WFpSoq6YeM5Y+W5p2D5aiB5q6177yIc2NoZW1lIOS5i+WQjuOAgXBhdGgg5LmL5YmN77yJ44CCCiAqCiAqIOKaoO+4jyDnq6/lj6PmoKHpqozlv4XpobvotbDov5nph4zogIzkuI3mmK8gYG5ldyBVUkwoLi4uKS5wb3J0YO+8mldIQVRXRyBVUkwg5Lya5oqKCiAqICoq5pi+5byP55qE6buY6K6k56uv5Y+j5oq55o6JKirvvIhgbmV3IFVSTCgnaHR0cHM6Ly9oOjQ0MycpLnBvcnQgPT09ICcnYO+8ie+8jAogKiDkuo7mmK/jgIznlKjmiLfnoa7lrp7loavkuoYgNDQz44CN5Lya6KKr6K+v5Yik5oiQ44CM57y656uv5Y+j44CN6ICM5ouS57ud5LiA5Liq5a6M5YWo5ZCI5rOV55qE5Zyw5Z2A44CCCiAqLwpmdW5jdGlvbiBhdXRob3JpdHlPZihyYXc6IHN0cmluZyk6IHN0cmluZyB7CiAgY29uc3QgYWZ0ZXJTY2hlbWUgPSByYXcucmVwbGFjZSgvXlthLXpBLVpdW2EtekEtWjAtOSsuLV0qOlwvXC8vLCAnJykKICBjb25zdCBjdXQgPSBhZnRlclNjaGVtZS5zZWFyY2goL1svPyNdLykKICByZXR1cm4gY3V0ID09PSAtMSA/IGFmdGVyU2NoZW1lIDogYWZ0ZXJTY2hlbWUuc2xpY2UoMCwgY3V0KQp9CgovKiog5p2D5aiB5q616YeM5piv5ZCm5bim5LqG5pi+5byP56uv5Y+j77yI5bey5Yml5o6JIGB1c2VyOnBhc3NAYCDliY3nvIDvvInjgIIgKi8KZnVuY3Rpb24gaGFzRXhwbGljaXRQb3J0KGF1dGhvcml0eTogc3RyaW5nKTogYm9vbGVhbiB7CiAgY29uc3QgaG9zdFBhcnQgPSBhdXRob3JpdHkuaW5jbHVkZXMoJ0AnKSA/IGF1dGhvcml0eS5zbGljZShhdXRob3JpdHkubGFzdEluZGV4T2YoJ0AnKSArIDEpIDogYXV0aG9yaXR5CiAgcmV0dXJuIC86XGQrJC8udGVzdChob3N0UGFydCkKfQoKLyoqCiAqIOW9kuS4gOeUqOaIt+i+k+WFpeeahOS7o+eQhuWcsOWdgOOAggogKgogKiDmjqXlj5fkuInnsbvvvIjorr7orqHmlofmoaMgwqcz77yJ77ya5pys5Zyw5Luj55CG5a6i5oi356uv56uv5Y+j77yI6KO4IGBob3N0OnBvcnRg77yJ44CBSFRUUChTKeOAgVNPQ0tTNeOAggogKiDnqbrkuLLooajnpLrjgIzmuIXpmaTku6PnkIbjgI3vvIzov5Tlm54gYG9rOiBmYWxzZWAg6K6p6LCD55So5pa56LWw5riF55CG5YiG5pSv44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gbm9ybWFsaXplUHJveHkoaW5wdXQ6IHN0cmluZyk6IHsgb2s6IHRydWU7IHByb3h5OiBOb3JtYWxpemVkUHJveHkgfSB8IHsgb2s6IGZhbHNlOyByZWFzb246IHN0cmluZyB9IHsKICBjb25zdCByYXcgPSBpbnB1dC50cmltKCkKICBpZiAocmF3Lmxlbmd0aCA9PT0gMCkgcmV0dXJuIHsgb2s6IGZhbHNlLCByZWFzb246ICfku6PnkIblnLDlnYDkuLrnqbrvvIjlpoLpnIDmuIXpmaTvvIzor7fngrnjgIzmuIXpmaTku6PnkIbjgI3vvIknIH0KCiAgLy8g6KO4IGhvc3Q6cG9ydCDooaUgaHR0cDovL++8iOacrOWcsOS7o+eQhuWuouaIt+err+err+WPo+acgOW4uOingeeahOWhq+azle+8iQogIGNvbnN0IHdpdGhTY2hlbWUgPSAvXlthLXpBLVpdW2EtekEtWjAtOSsuLV0qOlwvXC8vLnRlc3QocmF3KSA/IHJhdyA6IGBodHRwOi8vJHtyYXd9YAogIC8vIHNvY2tzNWg6Ly8g5pivIHNvY2tzNSDnmoTjgIznlLHku6PnkIbop6PmnpAgRE5T44CN5Y+Y5L2T77yMdW5kaWNpIOS+p+ihjOS4uuS4gOiHtO+8jOW9kuS4gOS4uiBzb2NrczU6Ly8KICBjb25zdCB1cmwgPSB3aXRoU2NoZW1lLnJlcGxhY2UoL15zb2NrczVoOlwvXC8vLCAnc29ja3M1Oi8vJykKCiAgbGV0IHBhcnNlZDogVVJMCiAgdHJ5IHsKICAgIHBhcnNlZCA9IG5ldyBVUkwodXJsKQogIH0gY2F0Y2ggewogICAgcmV0dXJuIHsgb2s6IGZhbHNlLCByZWFzb246ICfml6Dms5Xop6PmnpDkuLogVVJM77yI5b2i5aaCIGh0dHA6Ly9ob3N0OnBvcnTvvIknIH0KICB9CgogIGNvbnN0IGtpbmQ6IE9wZW5jb2RlUHJveHlLaW5kIHwgdW5kZWZpbmVkID0KICAgIHBhcnNlZC5wcm90b2NvbCA9PT0gJ2h0dHA6JyB8fCBwYXJzZWQucHJvdG9jb2wgPT09ICdodHRwczonCiAgICAgID8gJ2h0dHAnCiAgICAgIDogcGFyc2VkLnByb3RvY29sID09PSAnc29ja3M1OicKICAgICAgICA/ICdzb2NrczUnCiAgICAgICAgOiB1bmRlZmluZWQKICBpZiAoa2luZCA9PT0gdW5kZWZpbmVkKSB7CiAgICByZXR1cm4geyBvazogZmFsc2UsIHJlYXNvbjogYOS4jeaUr+aMgeeahOWNj+iuriAke3BhcnNlZC5wcm90b2NvbC5yZXBsYWNlKCc6JywgJycpfe+8iOS7heaUr+aMgSBodHRwL2h0dHBzL3NvY2tzNe+8iWAgfQogIH0KICBpZiAocGFyc2VkLmhvc3RuYW1lLmxlbmd0aCA9PT0gMCkgcmV0dXJuIHsgb2s6IGZhbHNlLCByZWFzb246ICfnvLrlsJHkuLvmnLrlkI0nIH0KICAvLyDimqDvuI8g56uv5Y+j5a2Y5Zyo5oCn5LuOKirljp/lp4vkuLIqKueahOadg+WogeauteWIpO+8iOingSBgaGFzRXhwbGljaXRQb3J0YCDnmoTms6jph4rvvInvvIwKICAvLyDkuI3nlKggYHBhcnNlZC5wb3J0YCDigJTigJQg5ZCO6ICF5Lya5oqK55So5oi35pi+5byP5YaZ55qEIDQ0My84MCDmirnmiJDnqbrkuLLjgIIKICBpZiAoIWhhc0V4cGxpY2l0UG9ydChhdXRob3JpdHlPZihyYXcpKSkgcmV0dXJuIHsgb2s6IGZhbHNlLCByZWFzb246ICfnvLrlsJHnq6/lj6PvvIjlpoIgaHR0cDovLzEyNy4wLjAuMTo3ODk377yJJyB9CgogIC8vIOKaoO+4jyDmiYvlt6Xmi7zmjqXogIzpnZ7nm7TmjqXnlKggYHBhcnNlZC50b1N0cmluZygpYO+8muWQjuiAheS8muinhOiMg+WMlum7mOiupOerr+WPo+OAgQogIC8vIOihpeWwvuaWnOadoO+8jOS6p+eUn+S4jueUqOaIt+i+k+WFpeS4jeS4gOiHtOeahCBVUkzjgILov5nph4zlj6rlj5blt7Lnoa7orqTlrZjlnKjnmoQgaG9zdDpwb3J044CCCiAgY29uc3Qgc2NoZW1lID0ga2luZCA9PT0gJ3NvY2tzNScgPyAnc29ja3M1JyA6IHBhcnNlZC5wcm90b2NvbC5yZXBsYWNlKCc6JywgJycpCiAgY29uc3QgYXV0aCA9IHBhcnNlZC51c2VybmFtZS5sZW5ndGggPiAwCiAgICA/IGAke3BhcnNlZC51c2VybmFtZX0ke3BhcnNlZC5wYXNzd29yZC5sZW5ndGggPiAwID8gYDoke3BhcnNlZC5wYXNzd29yZH1gIDogJyd9QGAKICAgIDogJycKICAvLyDimqDvuI8g56uv5Y+j55So5p2D5aiB5q616YeM6Kej5p6Q5Ye65p2l55qEKirljp/lp4vmlbDlrZcqKu+8iGBwYXJzZWQucG9ydGAg5Y+v6IO95piv56m65Liy77yJ44CCCiAgY29uc3QgcmF3SG9zdFBvcnQgPSBhdXRob3JpdHlPZihyYXcpCiAgY29uc3QgaG9zdE9ubHkgPSBhdXRoLmxlbmd0aCA+IDAgPyByYXdIb3N0UG9ydC5zbGljZShyYXdIb3N0UG9ydC5sYXN0SW5kZXhPZignQCcpICsgMSkgOiByYXdIb3N0UG9ydAogIGNvbnN0IHBvcnRNYXRjaCA9IC86KFxkKykkLy5leGVjKGhvc3RPbmx5KQogIGNvbnN0IHBvcnQgPSBwb3J0TWF0Y2g/LlsxXSA/PyBwYXJzZWQucG9ydAogIGNvbnN0IG5vcm1hbGl6ZWQgPSBgJHtzY2hlbWV9Oi8vJHthdXRofSR7cGFyc2VkLmhvc3RuYW1lfToke3BvcnR9YAogIHJldHVybiB7IG9rOiB0cnVlLCBwcm94eTogeyBraW5kLCB1cmw6IG5vcm1hbGl6ZWQsIGxhYmVsOiBtYXNrTGFiZWwobm9ybWFsaXplZCkgfSB9Cn0K
+/**
+ * OpenCode 凭据结构、指纹派生与代理地址归一。
+ *
+ * ## 指纹依据（v2 客户端形状，2026-10-14 起）
+ *
+ * 免费车道自 2026-10-14 起按 **v2 客户端**校验，本文件与
+ * `src/upstream.js`（插件自己的免费车道）保持同一套形状：
+ *
+ * - `User-Agent` 必须是 `opencode/<channel>/<version>/<client>`，major ≥ 2；
+ *   旧的 `opencode/1.18.x` 被按名字拒掉（403 FreeTierError）。
+ * - 头集是 `x-opencode-session` + `x-opencode-session-id` + `x-session-affinity`
+ *   + `x-session-id`（四个同值）+ `x-opencode-project` + `x-opencode-client`。
+ * - **不发 `x-opencode-request`**：那是 v1 专用头，v2 收到即 403。
+ *
+ * ⚠️ 本文件旧注释（1.18.22 源码逐行核对）说「不发 x-session-affinity /
+ * x-session-id」—— 那条结论属于 v1 客户端，v2 已反过来要求它们，故删除。
+ *
+ * ## 为什么 project id 用 40 hex
+ *
+ * 真实取值是 `sha1("git-remote:" + 归一化 remote URL)`
+ * （`packages/core/src/project.ts` 的 `resolve()`），本机 opencode.db 实测
+ * 形如 `895debfe16b1fcca5ebfa2e24b7b914797e632ec`。
+ * opencode2dsh 用的是 `prj_<24hex>`（无依据的服务端形状猜测），我们跟真实 CLI 同形。
+ *
+ * ## session id 的形状不是随意选的
+ *
+ * Zen 的 FreeTier 门禁对 session id 做了正则校验：
+ * `ses_` + 12 位小写 hex + 14 位 base62（见 `deriveSessionId`）。形状不对就是
+ * 403 FreeTierError；12 位 hex 还必须是**铸造形状**（`~(ms·0x1000+seq)`），
+ * 且 seq 必须很小（上游实测 0–16 通过、≥100 拒绝）。
+ */
+
+import { createHash, randomBytes } from 'node:crypto'
+import { OPENCODE } from './opencode-product.js'
+
+/** 一份可持久化的指纹。 */
+export interface OpencodeFingerprint {
+  /** 40 位小写 hex，与真实 CLI project id 同形。 */
+  projectId: string
+  /** 轮换代次；+1 后 project id 整体变化。 */
+  generation: number
+}
+
+/** 账号凭据（存 `ctx.credentials`，不进 settings 明文）。 */
+export interface OpencodeCredential {
+  /** Zen API key（`sk-…`），身份本体；匿名槽用字面量 `public`。 */
+  api_key: string
+  nickname?: string
+  /** 首次添加时生成；旧账号缺失时由 `newAccountFingerprint` 补。 */
+  fingerprint?: OpencodeFingerprint
+  /** 代理 URL；空/缺省 = 直连（与其它无代理账号共享本机出口）。 */
+  proxy?: string
+}
+
+const BASE62 = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'
+
+/**
+ * session id 尾段的**总长度**（12 位 hex 时间戳 + 随机段）。
+ *
+ * ⚠️ 取值 26 直接来自官方 `id/index.ts` 的 `const LENGTH = 26`；
+ * 随机段长度 = `LENGTH - 12` = **14**。别把 26 当成随机段长度
+ * （我第一版就是这么错的，代价是匿名通道全线 403）。
+ */
+const SESSION_TAIL_LENGTH = 26
+/** 随机段长度（26 - 12 = 14）。 */
+const SESSION_RANDOM_LENGTH = SESSION_TAIL_LENGTH - 12
+
+/** 固定长度 base62 随机串（对齐官方 id 模块的 `randomBase62`）。 */
+function randomBase62(length: number): string {
+  const bytes = randomBytes(length)
+  let out = ''
+  for (let i = 0; i < length; i++) out += BASE62[bytes[i]! % BASE62.length]
+  return out
+}
+
+/**
+ * 派生 project id。
+ *
+ * @param identity  账号标识（接线层传 API key；匿名槽传固定串 `'anonymous'`）。
+ * @param generation 轮换代次。
+ *
+ * 刻意**不**把 key 全文直接进哈希链的明文位置：identity 先过 SHA-256，
+ * 再以 `git-remote:` 前缀走 SHA-1 —— 既复用真实 CLI 的派生外形，
+ * 又使明文 key 片段不出现在任何可从 project id 反推的中间量。
+ */
+export function deriveProjectId(identity: string, generation: number): string {
+  const inner = createHash('sha256').update(`${identity} ${generation}`).digest('hex')
+  return createHash('sha1').update(`git-remote:opencode/${inner}`).digest('hex')
+}
+
+/**
+ * 派生 session id：`ses_` + 12 位小写 hex（6 字节时间戳）+ **14** 位 base62。
+ *
+ * ## ⚠️⚠️ 尾段是 14 而不是 26（真实报障 2026-10-01）
+ *
+ * 官方 `id/index.ts` 里写的是 `const LENGTH = 26`，但那是**整段尾部长度**
+ * （`randomBase62(LENGTH - 12)`），不是随机段长度。我第一版误读成「随机 26 位」，
+ * 产出 `ses_` + 38 字符，形状不对 ⇒ 匿名通道一律 403 `FreeTierError`
+ * （"free tier can only be used from within OpenCode"）。此外，前 12 位也不能
+ * 只是任意随机 hex，网关会校验它是否来自官方的时间铸造算法。
+ *
+ * ⚠️ **每次调用都是新值**：调用方负责在**一次 DSH 会话内**缓存复用
+ * （见 `opencode-adapter.ts` 的 `sessionIds`）。每次都随机会让同一会话
+ * 在服务端被看成多个独立会话，反而破坏亲和。
+ */
+export function deriveSessionId(): string {
+  const timestamp = Date.now()
+  if (timestamp !== lastSessionStamp) {
+    lastSessionStamp = timestamp
+    sessionSequence = 0
+  }
+  sessionSequence += 1
+  const value = ~(BigInt(timestamp) * 0x1000n + BigInt(sessionSequence))
+  let hex = ''
+  for (let i = 0; i < 6; i += 1) {
+    hex += Number((value >> BigInt(40 - 8 * i)) & 0xffn).toString(16).padStart(2, '0')
+  }
+  // ⚠️ 随机段固定 14 位（26 - 12）；写成 26 会让总长变成 38 而被门禁拒绝。
+  return `ses_${hex}${randomBase62(SESSION_RANDOM_LENGTH)}`
+}
+
+let lastSessionStamp = 0
+let sessionSequence = 0
+
+/**
+ * v2 客户端 UA 的形状：`opencode/<channel>/<version>/<client>`。
+ *
+ * 与 9router 的 `hasValidOpencodeVersion` 同一判据（整串匹配、major ≥ 2）：
+ * 只有真长这样的串才允许透传，其余一律回落到产品常量。
+ */
+const OPENCODE_V2_UA = /^opencode\/[a-z0-9-]+\/(\d+)\.\d+\.\d+\/[a-z0-9-]+$/i
+
+/** UA：本机版本探测值（若已是 v2 形状）或产品常量。 */
+export function opencodeUserAgent(override?: string): string {
+  const value = override?.trim()
+  if (value !== undefined && value.length > 0 && OPENCODE_V2_UA.test(value)) return value
+  return OPENCODE.defaultUserAgent
+}
+
+/**
+ * 本机 `opencode --version` 的输出（形如 `2.0.26`）→ v2 UA。
+ *
+ * ⚠️ 旧实现直接拼 `opencode/${version}`，那是 v1 形状，v2 门禁一律 403。
+ * 探测不到版本（本机没装 opencode 是**正常情况**）时返回 undefined，由
+ * {@link opencodeUserAgent} 回落到产品常量。
+ */
+export function opencodeUserAgentForVersion(version?: string): string | undefined {
+  const value = version?.trim()
+  if (value === undefined || !/^\d+\.\d+\.\d+$/.test(value)) return undefined
+  const [major] = value.split('.')
+  if (Number(major) < 2) return undefined
+  return `opencode/latest/${value}/cli`
+}
+
+/** 构造发往 Zen 的完整指纹头集（v2 形状）。 */
+export function opencodeHeaders(
+  fingerprint: OpencodeFingerprint,
+  sessionId: string,
+  userAgent: string,
+): Record<string, string> {
+  return {
+    'x-opencode-project': fingerprint.projectId,
+    'x-opencode-session': sessionId,
+    // v2：这四个头同值，缺一即 403。
+    'x-opencode-session-id': sessionId,
+    'x-session-affinity': sessionId,
+    'x-session-id': sessionId,
+    'x-opencode-client': 'cli',
+    'user-agent': userAgent,
+  }
+}
+
+export type OpencodeProxyKind = 'http' | 'socks5'
+
+export interface NormalizedProxy {
+  kind: OpencodeProxyKind
+  /** 可直接交给 dispatcher 的完整 URL。 */
+  url: string
+  /** 展示用（脱敏，密码以 *** 代替）。 */
+  label: string
+}
+
+/** 脱敏 URL 中的密码（面板与日志都只回显这个）。 */
+function maskLabel(url: string): string {
+  return url.replace(/^(\w+:\/\/[^:@/]+):[^@/]*@/, '$1:***@')
+}
+
+/**
+ * 从**原始输入**里取权威段（scheme 之后、path 之前）。
+ *
+ * ⚠️ 端口校验必须走这里而不是 `new URL(...).port`：WHATWG URL 会把
+ * **显式的默认端口抹掉**（`new URL('https://h:443').port === ''`），
+ * 于是「用户确实填了 443」会被误判成「缺端口」而拒绝一个完全合法的地址。
+ */
+function authorityOf(raw: string): string {
+  const afterScheme = raw.replace(/^[a-zA-Z][a-zA-Z0-9+.-]*:\/\//, '')
+  const cut = afterScheme.search(/[/?#]/)
+  return cut === -1 ? afterScheme : afterScheme.slice(0, cut)
+}
+
+/** 权威段里是否带了显式端口（已剥掉 `user:pass@` 前缀）。 */
+function hasExplicitPort(authority: string): boolean {
+  const hostPart = authority.includes('@') ? authority.slice(authority.lastIndexOf('@') + 1) : authority
+  return /:\d+$/.test(hostPart)
+}
+
+/**
+ * 归一用户输入的代理地址。
+ *
+ * 接受三类（设计文档 §3）：本地代理客户端端口（裸 `host:port`）、HTTP(S)、SOCKS5。
+ * 空串表示「清除代理」，返回 `ok: false` 让调用方走清理分支。
+ */
+export function normalizeProxy(input: string): { ok: true; proxy: NormalizedProxy } | { ok: false; reason: string } {
+  const raw = input.trim()
+  if (raw.length === 0) return { ok: false, reason: '代理地址为空（如需清除，请点「清除代理」）' }
+
+  // 裸 host:port 补 http://（本地代理客户端端口最常见的填法）
+  const withScheme = /^[a-zA-Z][a-zA-Z0-9+.-]*:\/\//.test(raw) ? raw : `http://${raw}`
+  // socks5h:// 是 socks5 的「由代理解析 DNS」变体，undici 侧行为一致，归一为 socks5://
+  const url = withScheme.replace(/^socks5h:\/\//, 'socks5://')
+
+  let parsed: URL
+  try {
+    parsed = new URL(url)
+  } catch {
+    return { ok: false, reason: '无法解析为 URL（形如 http://host:port）' }
+  }
+
+  const kind: OpencodeProxyKind | undefined =
+    parsed.protocol === 'http:' || parsed.protocol === 'https:'
+      ? 'http'
+      : parsed.protocol === 'socks5:'
+        ? 'socks5'
+        : undefined
+  if (kind === undefined) {
+    return { ok: false, reason: `不支持的协议 ${parsed.protocol.replace(':', '')}（仅支持 http/https/socks5）` }
+  }
+  if (parsed.hostname.length === 0) return { ok: false, reason: '缺少主机名' }
+  // ⚠️ 端口存在性从**原始串**的权威段判（见 `hasExplicitPort` 的注释），
+  // 不用 `parsed.port` —— 后者会把用户显式写的 443/80 抹成空串。
+  if (!hasExplicitPort(authorityOf(raw))) return { ok: false, reason: '缺少端口（如 http://127.0.0.1:7897）' }
+
+  // ⚠️ 手工拼接而非直接用 `parsed.toString()`：后者会规范化默认端口、
+  // 补尾斜杠，产生与用户输入不一致的 URL。这里只取已确认存在的 host:port。
+  const scheme = kind === 'socks5' ? 'socks5' : parsed.protocol.replace(':', '')
+  const auth = parsed.username.length > 0
+    ? `${parsed.username}${parsed.password.length > 0 ? `:${parsed.password}` : ''}@`
+    : ''
+  // ⚠️ 端口用权威段里解析出来的**原始数字**（`parsed.port` 可能是空串）。
+  const rawHostPort = authorityOf(raw)
+  const hostOnly = auth.length > 0 ? rawHostPort.slice(rawHostPort.lastIndexOf('@') + 1) : rawHostPort
+  const portMatch = /:(\d+)$/.exec(hostOnly)
+  const port = portMatch?.[1] ?? parsed.port
+  const normalized = `${scheme}://${auth}${parsed.hostname}:${port}`
+  return { ok: true, proxy: { kind, url: normalized, label: maskLabel(normalized) } }
+}

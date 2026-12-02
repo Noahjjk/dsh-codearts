@@ -1,1 +1,151 @@
-LyoqCiAqIOOAjOeUqOmHj+W+veagh+aYvuekuuWBj+WlveOAjeeahCoq54us56uLKirmjIHkuYXljJbmlofmoaPjgIIKICoKICogIyMg5a2Y55qE5piv5LuA5LmICiAqCiAqIOaooeWei+mAieaLqeWZqOaXgemCo+aemuW+veagh+WcqOaKmOWPoOaAgeWPquaYvuekuuS4gOS4quivu+aVsO+8muiuoumYhe+8iOeql+WPo+eZvuWIhuavlCAvIOWll+mkkOWJqeS9me+8iQogKiDmiJbnp6/liIbkvZnpop3jgILlgY/lpb3lsLHmmK/jgIzlhYjmmL7npLrlk6rkuKrjgI3vvJoKICoKICogLSBgYXV0b2DvvIjpu5jorqTvvInvvJrmnInorqLpmIXor7vmlbDlsLHmmL7npLrorqLpmIXvvIzlkKbliJnmmL7npLrnp6/liIbvvJsKICogLSBgc3Vic2NyaXB0aW9uYO+8muWni+e7iOWFiOivleiuoumYhe+8iOayoeacieiuoumYheaVsOaNrueahOa4oOmBk+iHqueEtuWbnuiQveWIsOenr+WIhu+8ie+8mwogKiAtIGBjcmVkaXRzYO+8muWni+e7iOaYvuekuuenr+WIhu+8iCoq5Lmf5piv5aWX6aSQ5Yik5a6a6K+v5Yik5pe255qE5YWc5bqV5byA5YWzKirvvInjgIIKICoKICogIyMg5Li65LuA5LmI5ouG5oiQ54us56uL5paH5qGj77yM6ICM5LiN5piv5aGe6L+bIHN0YXRlLmpzb24KICoKICog5LiOIGBwZXJtYW5lbnQtbG9jay1zdG9yZS50c2Ag5ZCM5Zug77yaYCREU0hfSE9NRS9jaGFubmVsLXBhY2svc3RhdGUuanNvbmAg5pivCiAqICoqZHNoIGhvbWUg57qn44CB5aSaIHByb2ZpbGUg5YWx5LqrKirjgIHkuJQqKuaVtOS9k+abv+aNoioq6K+t5LmJ55qE5paH5qGj44CC5ZCM5py65LiK5Y+m5LiA5p2hCiAqIOW3peS9nOWMuumHjOeahOaXp+eJiOacrOS7o+eggeS4jeiupOivhuaWsOWtl+aute+8jOWug+WBmuS7u+S9leS4gOasoeaVtOS9k+WGmeWFpe+8iOWKoOWIoOi0puWPt+OAgeaUueaooeWeiwogKiDlvIDlhbPvvInpg73kvJrmiormlrDlrZfmrrXpnZnpu5jmirnmjonjgILlgY/lpb3ooqvmirnmjonnmoTlkI7mnpzlj6rmmK/jgIzmmL7npLrlm57okL3liLDpu5jorqTjgI3vvIwKICog6L+c5rKh5pyJ6ZSB5a6a6KGo6YKj5LmI5Y2x6Zmp77yM5L2GKirmsqHmnInnkIbnlLHmiorms6jlrprkvJrooqvmirnmjonnmoTlrZfmrrXmlL7ov5vljrsqKiDigJTigJQKICog54us56uL5paH5qGj55qE6K+75YaZ6ICF5Y+q5pyJ5pys5paH5Lu277yM6Leo5bel5L2c5Yy65aSp54S25LqS5LiN5bmy5omw44CCCiAqCiAqICMjIOS4jiBzdGF0ZS5qc29uIOS4jeWQjO+8jOi/memHjOayoeacieOAjOi/geenu+OAjemXrumimAogKgogKiDmnKzmlofku7bmmK/mlrDlop7og73lipvvvIzno4Hnm5jkuIrkuI3lrZjlnKjljoblj7LlrZfmrrXvvIzmlYXkuI3pnIDopoEgYHBlcm1hbmVudC1sb2NrLXN0b3JlLnRzYAogKiDpgqPlpZfjgIzmlofmoaPkuI3lrZjlnKjml7bor7vogIHlrZfmrrXjgI3nmoTljZXlkJHov4Hnp7vjgILmlofmoaPmjZ/lnY8gLyDlrZfmrrXpnZ7ms5XkuIDlvovlm57okL3liLAKICog6buY6K6k5YC8IGBhdXRvYCDlubbnlZnkuIDmnaEgd2FybiDigJTigJQg5YGP5aW95piv5bGV56S65bGC6K6+572u77yM6YWN572u5YaZ5Z2P5LiN6K+l6K6p5o+S5Lu26LW35LiN5p2l44CCCiAqLwoKaW1wb3J0IHsgZXhpc3RzU3luYywgbWtkaXJTeW5jLCByZWFkRmlsZVN5bmMsIHJlbmFtZVN5bmMsIHdyaXRlRmlsZVN5bmMgfSBmcm9tICdub2RlOmZzJwppbXBvcnQgeyBqb2luIH0gZnJvbSAnbm9kZTpwYXRoJwppbXBvcnQgdHlwZSB7IENvbnRleHQgfSBmcm9tICdAZGVlcHNlZWstYWkvY29yZGlzJwppbXBvcnQgeyByZXNvbHZlQ2hhbm5lbFBhY2tIb21lIH0gZnJvbSAnLi9jaGFubmVsLXBhY2stc3RvcmUuanMnCgovKiog54us56uL5paH5qGj55qE5paH5Lu25ZCN77yI5LiOIHN0YXRlLmpzb24g5ZCM55uu5b2V77yJ44CCICovCmV4cG9ydCBjb25zdCBCQURHRV9QUkVGRVJFTkNFU19GSUxFID0gJ3VpLXByZWZlcmVuY2VzLmpzb24nCgovKioKICog5LiJ5oCB5YGP5aW955qEKirllK/kuIDmnYPlqIHmnprkuL4qKuOAggogKgogKiDimqDvuI8g5YmN56uv77yIYHBsdWdpbi1zcmMvY2xpZW50L2JhZGdlLW1vZGVsLmpzYO+8ieS4jiBSUEMg5qCh6aqM6YO95b+F6aG75Lul5a6D5Li65YeG77yaCiAqIOWuouaIt+err+WPpuWGmeS4gOS7veWtl+mdoumHj+aVsOe7hOS8muWcqOWwhuadpeWKoOaho+S9jeaXtumdmem7mOa8guenuyDigJTigJQg6KGo546w5Li644CMVUkg6IO96YCJ44CBCiAqIOacjeWKoeerr+S4gOW+iyBiYWQtcmVxdWVzdOOAjeOAggogKi8KZXhwb3J0IGNvbnN0IEJBREdFX1BSRUZFUkVOQ0VTID0gWydhdXRvJywgJ3N1YnNjcmlwdGlvbicsICdjcmVkaXRzJ10gYXMgY29uc3QKCi8qKiDlgY/lpb3lj5blgLzjgIIgKi8KZXhwb3J0IHR5cGUgQmFkZ2VQcmVmZXJlbmNlID0gKHR5cGVvZiBCQURHRV9QUkVGRVJFTkNFUylbbnVtYmVyXQoKLyoqIOm7mOiupOWBj+Wlve+8muiHquWKqO+8iOacieiuoumYheaYvuekuuiuoumYhe+8jOWQpuWImeenr+WIhu+8ieOAgiAqLwpleHBvcnQgY29uc3QgREVGQVVMVF9CQURHRV9QUkVGRVJFTkNFOiBCYWRnZVByZWZlcmVuY2UgPSAnYXV0bycKCi8qKgogKiDlvZLkuIDljJblgY/lpb3vvJrpnZ7ms5XlgLzvvIjnvLrnnIEgLyBudWxsIC8g5pWw5a2XIC8g5aSn5bCP5YaZ5LiN5ZCM55qE5LiyIC8g5pyq55+l5qGj5L2N77yJCiAqIOS4gOW+i+WbnuiQvem7mOiupOWAvOOAggogKgogKiDimqDvuI8g5Yi75oSPKirkuI3lgZoqKuOAjOWuveadvuWMuemFjeOAje+8iOWmgiBgJ0F1dG8nYCDliKTmiJAgYGF1dG9g77yJ77yaUlBDIOWGmeWFpei3r+W+hOimgeaxggogKiDkuKXmoLzlj5blgLzlubbmi5Lnu53pnZ7ms5XovpPlhaXvvIjop4EgYHVzYWdlLmJhZGdlUHJlZmVyZW5jZWDvvInvvIzoi6Xov5nph4zlj4jmgoTmgoTmjqXlj5cKICog5Y+Y5L2T77yM5Lik5aSE5Yik5o2u5bCx5Lya5LiN5LiA6Ie044CCCiAqLwpleHBvcnQgZnVuY3Rpb24gc2FuaXRpemVCYWRnZVByZWZlcmVuY2UocmF3OiB1bmtub3duKTogQmFkZ2VQcmVmZXJlbmNlIHsKICByZXR1cm4gdHlwZW9mIHJhdyA9PT0gJ3N0cmluZycgJiYgKEJBREdFX1BSRUZFUkVOQ0VTIGFzIHJlYWRvbmx5IHN0cmluZ1tdKS5pbmNsdWRlcyhyYXcpCiAgICA/IChyYXcgYXMgQmFkZ2VQcmVmZXJlbmNlKQogICAgOiBERUZBVUxUX0JBREdFX1BSRUZFUkVOQ0UKfQoKLyoqIOWBj+WlveaWh+aho+WQjuerr+eahOenjeexu++8muaWh+S7tu+8iOato+W4uO+8ieaIluWGheWtmO+8iOaXoOazleWumuS9jSBkc2ggaG9tZSDml7bnmoTmmL7lvI/pmY3nuqfvvInjgIIgKi8KZXhwb3J0IHR5cGUgQmFkZ2VQcmVmZXJlbmNlU3RvcmVLaW5kID0gJ2ZpbGUnIHwgJ21lbW9yeScKCi8qKiDlgY/lpb3mlofmoaPnmoTor7vlhpnmjqXlj6PvvIjlkIzmraXor7vjgIHlvILmraXlhpnvvIzkuI4gYENoYW5uZWxQYWNrU3RvcmVgIOWQjOasvue6puWumu+8ieOAgiAqLwpleHBvcnQgaW50ZXJmYWNlIEJhZGdlUHJlZmVyZW5jZVN0b3JlIHsKICByZWFkb25seSBraW5kOiBCYWRnZVByZWZlcmVuY2VTdG9yZUtpbmQKICAvKiog6L295YWl5YGP5aW977yb5paH5qGj5LiN5a2Y5ZyoIC8g5o2f5Z2PIC8g5a2X5q616Z2e5rOV5pe26L+U5Zue6buY6K6k5YC844CCICovCiAgbG9hZCgpOiBCYWRnZVByZWZlcmVuY2UKICAvKiog5YaZ5YWl5YGP5aW977yI5Y6f5a2Q5YaZ77yJ44CCICovCiAgc2F2ZShwcmVmZXJlbmNlOiBCYWRnZVByZWZlcmVuY2UpOiBQcm9taXNlPHZvaWQ+Cn0KCi8qKiDku4XlhoXlrZjlkI7nq6/vvJrml6Dms5XlrprkvY0gZHNoIGhvbWUg5pe255qE5pi+5byP6ZmN57qn77yI5LiOIE1lbW9yeVN0b3JlIOWQjOetlu+8ieOAgiAqLwpjbGFzcyBNZW1vcnlQcmVmZXJlbmNlU3RvcmUgaW1wbGVtZW50cyBCYWRnZVByZWZlcmVuY2VTdG9yZSB7CiAgcmVhZG9ubHkga2luZCA9ICdtZW1vcnknIGFzIGNvbnN0CiAgcHJpdmF0ZSBwcmVmZXJlbmNlOiBCYWRnZVByZWZlcmVuY2UgPSBERUZBVUxUX0JBREdFX1BSRUZFUkVOQ0UKCiAgbG9hZCgpOiBCYWRnZVByZWZlcmVuY2UgewogICAgcmV0dXJuIHRoaXMucHJlZmVyZW5jZQogIH0KCiAgYXN5bmMgc2F2ZShwcmVmZXJlbmNlOiBCYWRnZVByZWZlcmVuY2UpOiBQcm9taXNlPHZvaWQ+IHsKICAgIHRoaXMucHJlZmVyZW5jZSA9IHByZWZlcmVuY2UKICB9Cn0KCi8qKiDmlofku7blkI7nq6/vvJpgJERTSF9IT01FL2NoYW5uZWwtcGFjay91aS1wcmVmZXJlbmNlcy5qc29uYO+8iOWOn+WtkOWGme+8mnRtcCArIHJlbmFtZe+8ieOAgiAqLwpjbGFzcyBGaWxlUHJlZmVyZW5jZVN0b3JlIGltcGxlbWVudHMgQmFkZ2VQcmVmZXJlbmNlU3RvcmUgewogIHJlYWRvbmx5IGtpbmQgPSAnZmlsZScgYXMgY29uc3QKCiAgY29uc3RydWN0b3IoCiAgICBwcml2YXRlIHJlYWRvbmx5IHBhdGg6IHN0cmluZywKICAgIHByaXZhdGUgcmVhZG9ubHkgbG9nZ2VyOiB7IHdhcm4obWVzc2FnZTogc3RyaW5nKTogdm9pZCB9IHwgdW5kZWZpbmVkLAogICkge30KCiAgbG9hZCgpOiBCYWRnZVByZWZlcmVuY2UgewogICAgdHJ5IHsKICAgICAgaWYgKCFleGlzdHNTeW5jKHRoaXMucGF0aCkpIHJldHVybiBERUZBVUxUX0JBREdFX1BSRUZFUkVOQ0UKICAgICAgY29uc3QgcGFyc2VkID0gSlNPTi5wYXJzZShyZWFkRmlsZVN5bmModGhpcy5wYXRoLCAndXRmLTgnKSkgYXMgdW5rbm93bgogICAgICByZXR1cm4gc2FuaXRpemVCYWRnZVByZWZlcmVuY2UocHJlZmVyZW5jZUZpZWxkT2YocGFyc2VkKSkKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIC8vIOaNn+Wdj+aXtuWbnuiQvem7mOiupOWAvOiAjOS4jeaYr+aKm+mUme+8muW+veagh+aYr+WxleekuuWxguWKn+iDve+8jOivu+S4jeWIsOWBj+WlveacgOWkmuaYrwogICAgICAvLyDjgIzmmL7npLrlj6PlvoTlm57liLDoh6rliqjjgI3vvIzkuI3or6XorqnmlbTkuKogUlBDIOerr+eCuei/nuWdkOWksei0peOAggogICAgICB0aGlzLmxvZ2dlcj8ud2FybihgW2NoYW5uZWwtcGFja10g6K+75Y+WICR7dGhpcy5wYXRofSDlpLHotKXvvIznlKjph4/lvr3moIflgY/lpb3mjInpu5jorqTlgLzlpITnkIY6ICR7U3RyaW5nKGVycm9yKX1gKQogICAgICByZXR1cm4gREVGQVVMVF9CQURHRV9QUkVGRVJFTkNFCiAgICB9CiAgfQoKICBhc3luYyBzYXZlKHByZWZlcmVuY2U6IEJhZGdlUHJlZmVyZW5jZSk6IFByb21pc2U8dm9pZD4gewogICAgbWtkaXJTeW5jKGpvaW4odGhpcy5wYXRoLCAnLi4nKSwgeyByZWN1cnNpdmU6IHRydWUgfSkKICAgIGNvbnN0IHRtcCA9IGAke3RoaXMucGF0aH0udG1wYAogICAgLy8g5bimIHNjaGVtYSDmoIforrDvvJrkuI7mnKzku5PlupPlhbblroPnirbmgIHmlofmoaPlkIzmg6/kvovvvIzkvr/kuo7lsIbmnaXmvJTov5vml7bliKTliKvjgIIKICAgIHdyaXRlRmlsZVN5bmModG1wLCBKU09OLnN0cmluZ2lmeSh7IHNjaGVtYTogU0NIRU1BLCBiYWRnZVByZWZlcmVuY2U6IHByZWZlcmVuY2UgfSwgbnVsbCwgMiksICd1dGYtOCcpCiAgICByZW5hbWVTeW5jKHRtcCwgdGhpcy5wYXRoKQogIH0KfQoKY29uc3QgU0NIRU1BID0gJ2NoYW5uZWwtcGFjay91aS1wcmVmZXJlbmNlcy92MScKCi8qKgogKiDlj5blh7rmlofmoaPph4znmoTlgY/lpb3lrZfmrrXvvIzlkIzml7blhbzlrrkqKuijuOWtl+espuS4sioq5b2i5oCB44CCCiAqCiAqIOijuOWtl+espuS4su+8iOaWh+S7tuWGheWuueWwseaYryBgImNyZWRpdHMiYO+8ieS4jeaYr+acrOWunueOsOWGmeWHuueahOW9ouaAge+8jOS9hueKtuaAgeaWh+aho+WPr+iDvQogKiDooqvmiYvlt6XnvJbovpHov4fvvJvorqTlroPmr5TmiorlroPlvZPpnZ7ms5XlgLzmm7TotLTov5HnlKjmiLfmhI/lm77vvIjlkI7ogIXkvJrpnZnpu5jlm57liLAgYGF1dG9g77yMCiAqIOeUqOaIt+S8muS7peS4uuOAjOiuvue9ruayoeS/neWtmOOAje+8ieOAggogKi8KZnVuY3Rpb24gcHJlZmVyZW5jZUZpZWxkT2YocGFyc2VkOiB1bmtub3duKTogdW5rbm93biB7CiAgaWYgKHR5cGVvZiBwYXJzZWQgIT09ICdvYmplY3QnIHx8IHBhcnNlZCA9PT0gbnVsbCB8fCBBcnJheS5pc0FycmF5KHBhcnNlZCkpIHJldHVybiBwYXJzZWQKICBjb25zdCByZWNvcmQgPSBwYXJzZWQgYXMgUmVjb3JkPHN0cmluZywgdW5rbm93bj4KICByZXR1cm4gcmVjb3JkLmJhZGdlUHJlZmVyZW5jZQp9CgovKioKICog5Yib5bu65YGP5aW95ZCO56uv44CCCiAqCiAqIGhvbWUg55qE6Kej5p6Q5LiO6LSm5Y+35rGgIC8g6ZSB5a6a6KGoKirlkIzkuIDkuKrlh73mlbAqKu+8iGByZXNvbHZlQ2hhbm5lbFBhY2tIb21lYO+8ie+8jOS/neivgeS4ieS7vQogKiDmlofmoaPmsLjov5zokL3lnKjlkIzkuIDnm67lvZUg4oCU4oCUIOWQpuWImeS8muWHuueOsOOAjOi0puWPt+axoOWcqCBBIOWkhOOAgeWBj+WlveaWh+aho+WcqCBCIOWkhOOAjeeahOWIhuijguOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIGNyZWF0ZUJhZGdlUHJlZmVyZW5jZVN0b3JlKGN0eDogQ29udGV4dCk6IEJhZGdlUHJlZmVyZW5jZVN0b3JlIHsKICBjb25zdCBob21lID0gcmVzb2x2ZUNoYW5uZWxQYWNrSG9tZShjdHgpCiAgaWYgKGhvbWUgPT09IHVuZGVmaW5lZCkgewogICAgY3R4LmxvZ2dlcj8ud2Fybj8uKCdbY2hhbm5lbC1wYWNrXSDml6Dms5XlrprkvY0gRFNIIGhvbWXvvIznlKjph4/lvr3moIflgY/lpb3ku4XlrZjlnKjkuo7lhoXlrZjkuK0nKQogICAgcmV0dXJuIG5ldyBNZW1vcnlQcmVmZXJlbmNlU3RvcmUoKQogIH0KICByZXR1cm4gbmV3IEZpbGVQcmVmZXJlbmNlU3RvcmUoam9pbihob21lLCAnY2hhbm5lbC1wYWNrJywgQkFER0VfUFJFRkVSRU5DRVNfRklMRSksIGN0eC5sb2dnZXIpCn0K
+/**
+ * 「用量徽标显示偏好」的**独立**持久化文档。
+ *
+ * ## 存的是什么
+ *
+ * 模型选择器旁那枚徽标在折叠态只显示一个读数：订阅（窗口百分比 / 套餐剩余）
+ * 或积分余额。偏好就是「先显示哪个」：
+ *
+ * - `auto`（默认）：有订阅读数就显示订阅，否则显示积分；
+ * - `subscription`：始终先试订阅（没有订阅数据的渠道自然回落到积分）；
+ * - `credits`：始终显示积分（**也是套餐判定误判时的兜底开关**）。
+ *
+ * ## 为什么拆成独立文档，而不是塞进 state.json
+ *
+ * 与 `permanent-lock-store.ts` 同因：`$DSH_HOME/channel-pack/state.json` 是
+ * **dsh home 级、多 profile 共享**、且**整体替换**语义的文档。同机上另一条
+ * 工作区里的旧版本代码不认识新字段，它做任何一次整体写入（加删账号、改模型
+ * 开关）都会把新字段静默抹掉。偏好被抹掉的后果只是「显示回落到默认」，
+ * 远没有锁定表那么危险，但**没有理由把注定会被抹掉的字段放进去** ——
+ * 独立文档的读写者只有本文件，跨工作区天然互不干扰。
+ *
+ * ## 与 state.json 不同，这里没有「迁移」问题
+ *
+ * 本文件是新增能力，磁盘上不存在历史字段，故不需要 `permanent-lock-store.ts`
+ * 那套「文档不存在时读老字段」的单向迁移。文档损坏 / 字段非法一律回落到
+ * 默认值 `auto` 并留一条 warn —— 偏好是展示层设置，配置写坏不该让插件起不来。
+ */
+
+import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+import type { Context } from '@deepseek-ai/cordis'
+import { resolveChannelPackHome } from './channel-pack-store.js'
+
+/** 独立文档的文件名（与 state.json 同目录）。 */
+export const BADGE_PREFERENCES_FILE = 'ui-preferences.json'
+
+/**
+ * 三态偏好的**唯一权威枚举**。
+ *
+ * ⚠️ 前端（`plugin-src/client/badge-model.js`）与 RPC 校验都必须以它为准：
+ * 客户端另写一份字面量数组会在将来加档位时静默漂移 —— 表现为「UI 能选、
+ * 服务端一律 bad-request」。
+ */
+export const BADGE_PREFERENCES = ['auto', 'subscription', 'credits'] as const
+
+/** 偏好取值。 */
+export type BadgePreference = (typeof BADGE_PREFERENCES)[number]
+
+/** 默认偏好：自动（有订阅显示订阅，否则积分）。 */
+export const DEFAULT_BADGE_PREFERENCE: BadgePreference = 'auto'
+
+/**
+ * 归一化偏好：非法值（缺省 / null / 数字 / 大小写不同的串 / 未知档位）
+ * 一律回落默认值。
+ *
+ * ⚠️ 刻意**不做**「宽松匹配」（如 `'Auto'` 判成 `auto`）：RPC 写入路径要求
+ * 严格取值并拒绝非法输入（见 `usage.badgePreference`），若这里又悄悄接受
+ * 变体，两处判据就会不一致。
+ */
+export function sanitizeBadgePreference(raw: unknown): BadgePreference {
+  return typeof raw === 'string' && (BADGE_PREFERENCES as readonly string[]).includes(raw)
+    ? (raw as BadgePreference)
+    : DEFAULT_BADGE_PREFERENCE
+}
+
+/** 偏好文档后端的种类：文件（正常）或内存（无法定位 dsh home 时的显式降级）。 */
+export type BadgePreferenceStoreKind = 'file' | 'memory'
+
+/** 偏好文档的读写接口（同步读、异步写，与 `ChannelPackStore` 同款约定）。 */
+export interface BadgePreferenceStore {
+  readonly kind: BadgePreferenceStoreKind
+  /** 载入偏好；文档不存在 / 损坏 / 字段非法时返回默认值。 */
+  load(): BadgePreference
+  /** 写入偏好（原子写）。 */
+  save(preference: BadgePreference): Promise<void>
+}
+
+/** 仅内存后端：无法定位 dsh home 时的显式降级（与 MemoryStore 同策）。 */
+class MemoryPreferenceStore implements BadgePreferenceStore {
+  readonly kind = 'memory' as const
+  private preference: BadgePreference = DEFAULT_BADGE_PREFERENCE
+
+  load(): BadgePreference {
+    return this.preference
+  }
+
+  async save(preference: BadgePreference): Promise<void> {
+    this.preference = preference
+  }
+}
+
+/** 文件后端：`$DSH_HOME/channel-pack/ui-preferences.json`（原子写：tmp + rename）。 */
+class FilePreferenceStore implements BadgePreferenceStore {
+  readonly kind = 'file' as const
+
+  constructor(
+    private readonly path: string,
+    private readonly logger: { warn(message: string): void } | undefined,
+  ) {}
+
+  load(): BadgePreference {
+    try {
+      if (!existsSync(this.path)) return DEFAULT_BADGE_PREFERENCE
+      const parsed = JSON.parse(readFileSync(this.path, 'utf-8')) as unknown
+      return sanitizeBadgePreference(preferenceFieldOf(parsed))
+    } catch (error) {
+      // 损坏时回落默认值而不是抛错：徽标是展示层功能，读不到偏好最多是
+      // 「显示口径回到自动」，不该让整个 RPC 端点连坐失败。
+      this.logger?.warn(`[channel-pack] 读取 ${this.path} 失败，用量徽标偏好按默认值处理: ${String(error)}`)
+      return DEFAULT_BADGE_PREFERENCE
+    }
+  }
+
+  async save(preference: BadgePreference): Promise<void> {
+    mkdirSync(join(this.path, '..'), { recursive: true })
+    const tmp = `${this.path}.tmp`
+    // 带 schema 标记：与本仓库其它状态文档同惯例，便于将来演进时判别。
+    writeFileSync(tmp, JSON.stringify({ schema: SCHEMA, badgePreference: preference }, null, 2), 'utf-8')
+    renameSync(tmp, this.path)
+  }
+}
+
+const SCHEMA = 'channel-pack/ui-preferences/v1'
+
+/**
+ * 取出文档里的偏好字段，同时兼容**裸字符串**形态。
+ *
+ * 裸字符串（文件内容就是 `"credits"`）不是本实现写出的形态，但状态文档可能
+ * 被手工编辑过；认它比把它当非法值更贴近用户意图（后者会静默回到 `auto`，
+ * 用户会以为「设置没保存」）。
+ */
+function preferenceFieldOf(parsed: unknown): unknown {
+  if (typeof parsed !== 'object' || parsed === null || Array.isArray(parsed)) return parsed
+  const record = parsed as Record<string, unknown>
+  return record.badgePreference
+}
+
+/**
+ * 创建偏好后端。
+ *
+ * home 的解析与账号池 / 锁定表**同一个函数**（`resolveChannelPackHome`），保证三份
+ * 文档永远落在同一目录 —— 否则会出现「账号池在 A 处、偏好文档在 B 处」的分裂。
+ */
+export function createBadgePreferenceStore(ctx: Context): BadgePreferenceStore {
+  const home = resolveChannelPackHome(ctx)
+  if (home === undefined) {
+    ctx.logger?.warn?.('[channel-pack] 无法定位 DSH home，用量徽标偏好仅存在于内存中')
+    return new MemoryPreferenceStore()
+  }
+  return new FilePreferenceStore(join(home, 'channel-pack', BADGE_PREFERENCES_FILE), ctx.logger)
+}

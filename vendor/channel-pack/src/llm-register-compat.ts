@@ -1,1 +1,408 @@
-LyoqCiAqIGBjdHgubGxtYCDpgILphY3lmajms6jlhoznmoQqKumHjeWQr+W5guetiSoq5YyF6KOF44CCCiAqCiAqICMjIOKaoCDkuLrku4DkuYjpnIDopoHvvIjnnJ/lrp7mlYXpmpzvvIwyMDI2LTA5LTMwIOWQiOW5tiBtYXN0ZXIg5ZCO77yJCiAqCiAqIOWQiOW5tuW9k+aZmiB3ZWIgcHJvZmlsZSDnmoTmj5Lku7bmoJHmv4DmtLvlpLHotKXvvIwqKuaVtOS4qiBDaGFubmVsIFBhY2sgUlBDIOS4jeWPr+eUqCoqCiAq77yI5omA5pyJIHByb3ZpZGVyIOmdouadvyA0MDTvvInvvJoKICoKICogYGBgCiAqIExsbUVycm9yOiBjb25maWd1cmFibGUgcHJvdmlkZXIgIm1pbmltYXgiIGlzIGFscmVhZHkgZGVjbGFyZWQKICogICBhdCByZWdpc3RlckNvbmZpZ3VyYWJsZVByb3ZpZGVycyAo4oCmL2RzaC1sbG0vbGliL2luZGV4LmpzOjE5MzcpCiAqICAgYXQgcmVnaXN0ZXJNaW5pbWF4TGxtIChsaWIvbWluaW1heC1hZGFwdGVyLmpzOjM1MikKICogICBhdCBuZXcgYXBwbHkgKGxpYi9pbmRleC5qczo5MjApCiAqIGBgYAogKgogKiAjIyDmoLnlm6DvvIhjb3JkaXMgKyBkc2gtbGxtIOeahOeUn+WRveWRqOacn+S6pOS6ku+8iQogKgogKiBgY3R4LmxsbS5yZWdpc3RlckFkYXB0ZXIoKWDvvIjku6Xlj4rlvZPml7bnmoQgYHJlZ2lzdGVyQ29uZmlndXJhYmxlUHJvdmlkZXJzKClg77yJ5YaF6YOo6YO95pivCiAqIGB0aGlzLmN0eC5lZmZlY3Qo4oCmKWAg4oCU4oCUICoqZWZmZWN0IOaMguWcqCBsbG0g5pyN5Yqh55qEIGN0eCDkuIoqKu+8iGBzdXBlcihjdHgsJ2xsbScpYAogKiDnmoTpgqPkuKrvvInvvIzlhbbnlJ/lkb3lkajmnJ/nu5HlrpoqKuWuv+S4u+aguSB6b25lKirjgILogIzmj5Lku7YgYXBwbHkg6YeM5rOo5YaM55qEKirlhbblroMqKui1hOa6kAogKiDmjILlnKjmj5Lku7YgZmliZXIg5LiK44CC5b2T5a6/5Li75Zyo5ZCv5Yqo6L+H56iL5LitKirph43lkK/mj5Lku7YgZmliZXIqKu+8iGNvbmZpZy9wYXRjaCDlupTnlKgKICog5pe25bqP77yJ77yM5pawIGZpYmVyIOeahOWQjOatpSBhcHBseSDkuI7ml6cgZmliZXIg55qE5byC5q2lIGRpc3Bvc2XvvIhjb3JkaXMgMTA3NyDooYzvvJoKICogYHJldHVybiBhc3luYyAoKSA9PiB74oCmfWDvvIkqKuS6pOmUmeaJp+ihjCoq77yaCiAqCiAqIC0g5pawIGFwcGx5IOmAkOS4quazqOWGjCBwcm92aWRlciDigJTigJQg5q+P5Liq6YO96LCDIGBkaXJlY3RvcnkuaGFzKClgIOajgOafpe+8mwogKiAtIOaXpyBkaXNwb3NlICoq5byC5q2l5ZywKirpgJDkuKrmuIXnkIYg4oCU4oCUIOS4pOiAheWcqCBgZGlyZWN0b3J5YCDov5nkuKogTWFwIOS4iui1m+i3keOAggogKgogKiDotZvot5HnmoQqKuehruWumuaAp+e7k+aenCoq5Y+W5Yaz5LqOIE1hcCDnmoTmj5LlhaUv5Yig6Zmk6aG65bqP5LiO5Lik6L655q2l6LCDIOKAlOKAlCDlrp7mtYvnqLPlrprmkp7lnKgKICog5bqP5YiX5ZCO5q6155qEIGBtaW5pbWF4YO+8iOWug+e0p+mCu+WQiOW5tuaWsOWinueahCB6Y29kZe+8jOazqOWGjOaXtumXtOacgOmVv++8jOe7meW8guatpSBkaXNwb3NlCiAqIOeVmeS4i+S6hui/veS4iuadpeeahOeql+WPo++8ieOAguaXouaciSAxMCDkuKogcHJvdmlkZXIg5LuO5rKh5pKe6L+H77yM5piv5Zug5Li65a6D5Lus55qE5rOo5YaM5bqP5pu06Z2g5YmN44CBCiAqIGRpc3Bvc2Ug6L+95LiN5LiK77ybbWluaW1heCDmmK8qKuesrCAxMSDkuKoqKu+8jOaBsOWlvei2iui/h+S6huS4tOeVjOeCueOAggogKgogKiAjIyDkv67lpI3or63kuYkKICoKICogYGFuIGFkYXB0ZXIgZm9yIHByb3ZpZGVyIOKApiBpcyBhbHJlYWR5IGRlY2xhcmVkYCDmhI/lkbPnnYDjgIwqKuWQjOWQjeeahOazqOWGjOW3suWtmOWcqCoq44CN44CCCiAqIOWcqOmHjeWQr+WcuuaZr+S4i+mCo+aYryoq5LiK5LiA6L2u5ZCM5LiA5Liq5o+S5Lu255qE5rOo5YaMKirvvIjlkIzkuIDku6PnoIHvvInigJTigJQg5L+d55WZ5a6D44CB6Lez6L+H5pys5qyh5o+Q5LqkCiAqIOaYryoq6K+t5LmJ562J5Lu3KirnmoTvvJrot6/nlLHlkIzmoLfmjIflkJHnrYnku7fnmoTlrp7njrDjgIIKICoKICog4pqgIOi/mSoq5LiN5pivKirlkJ7plJnor6/vvJrpnZ7ph43lpI3nsbvlpLHotKXnhafluLjmipvlh7rvvIjphY3nva7plJnnrYnlv4XpobvmmrTpnLLvvInjgIIKICog5Lmf5rKh5pyJ55So44CM5YWI5p+lIGRpcmVjdG9yeSDlho3ms6jlhozjgI3igJTigJTmn6XkuI7ms6jlhozkuYvpl7TlrZjlnKjlkIzmoLfnmoTnq57mgIHnqpflj6PvvIwKICog5Y+q5pyJIHRyeS9jYXRjaCDog73miormo4Dmn6XkuI7mj5DkuqTlgZrmiJDljp/lrZDjgIIKICoKICogIyMg4pqgIGNvbmZpZ3VyYWJsZSBwcm92aWRlciDlo7DmmI7lt7IqKuWIu+aEj+WBnOeUqCoq77yIMjAyNi0xMC0wMe+8jOeUqOaIt+imgeaxgu+8iQogKgogKiAqKuacuuWItioq77yI5L6d5o2uIGBkc2gtY2xpZW50LXVpLXNldHRpbmdzLW1vZGVsc2Ag55qE5Lqn54mp5rqQ56CB77yJ77yaCiAqIC0g6K+l6aG155qE6KGMKirlj6oqKuadpeiHqiBgY3R4LmxsbS5yZWdpc3RlckNvbmZpZ3VyYWJsZVByb3ZpZGVycygpYCDlo7DmmI7nmoTnm67lvZUKICogICDvvIhgam9pblByb3ZpZGVyRGlyZWN0b3J5KClg77ya5aOw5piO6L+H55qE6L+b55uu5b2V6KGM77yM5pyq5aOw5piO55qE5a2Y5rS76Lev55Sx5Y+q6L+b5qih5Z6L6YCJ5oup5Zmo77yJ77ybCiAqIC0g44CM5bey6YWN572u44CN55qE5Yik5o2u5pivIGBuYW1lc3BhY2Ug5a2Y5ZyoICYmIChzZXR0aW5nc1BhdGgubGVuZ3RoID09PSAwIHx8CiAqICAgc2NoZW1hLmdldFBhdGgobmFtZXNwYWNlLnZhbHVlLCBzZXR0aW5nc1BhdGgpICE9PSB1bmRlZmluZWQpYO+8iGBjb25maWd1cmVkYO+8ie+8mwogKiAgIOacrOaPkuS7tuS8oOeahCBgc2V0dGluZ3NQYXRoOiBbXWAg5L2/6K+l5p2h5Lu2KirmgZLnnJ8qKiDigJTigJQg5LqO5piv5a6D5Lus5LiN5piv44CM5b6F6K6+572u5Y2h54mH44CN77yMCiAqICAg6ICM5piv5Y2B5LqM6KGM5bi46am755qE5bey6YWN572u6KGM77yM5rC46L+c5peg5rOV5LuO6aG16Z2i5LiK5raI5aSx44CCCiAqCiAqICoq5Luj5Lu36K+E5LywKirvvIjlnYflnKggRFNIIDAuMi4wLXJjLjIg55qE5omT5YyF5Lqn54mp6YeM6YCQ5p2h5qC45a+577yJ77yaCiAqIC0gKirmqKHlnovpgInmi6nlmajkuI3lj5flvbHlk40qKu+8muacquWjsOaYjueahOWtmOa0u+i3r+eUseWcqOWQhOmAieaLqeWZqOS4reS7jeeEtuWPr+inge+8iGRzaC1sbG0g5paH5qGj5piO56S677yJ77ybCiAqIC0gKirpppbmrKHov5DooYzlvJXlr7zkuI3lj5flvbHlk40qKu+8mmBwcm92aWRlclVzYWJsZSgpYCDlr7njgIzmsqHmnIkgc2V0dGluZ3Mg5Zyw5Z2A55qE5rS76LeD6Lev55Sx44CNCiAqICAg6L+U5ZueIHRydWXvvIzmlYXkuI3kvJrlm6DmraTph43mlrDlvLnlh7rlrpjmlrkgRGVlcFNlZWsg5Yet5o2u5q2l6aqk77ybCiAqIC0gYGRzaC1hcGktc2Vzc2lvbi1jb250cm9sbGVyYCDnmoQgYGhhc1Byb3ZpZGVyQXBpS2V5YCDmiavnmoTmmK/lkIQgcHJvdmlkZXIgcHJvZmlsZSDnmoQKICogICBgYXBpS2V5RW52YO+8jOacrOaPkuS7tueahCBuYW1lc3BhY2Ug6YeM5rKh5pyJ6K+l5a2X5q6177yM5pys5bCx5oGS5Li6IGZhbHNl44CCCiAqCiAqICoq5Zug5q2kKirvvJrlkIQgYWRhcHRlciDnmoQgYHJlZ2lzdGVyWHh4TGxtYCDlj6rosIMge0BsaW5rIHJlZ2lzdGVyQWRhcHRlcklkZW1wb3RlbnR9IOazqOWGjAogKiDot6/nlLHvvIwqKuS4jeWGjSoq5aOw5piO5Y+v6YWN572uIHByb3ZpZGVy44CCKirmgaLlpI3mlrnlvI8qKu+8muS7jiBnaXQg5Y6G5Y+y5Y+W5Zue5pys5paH5Lu255qE5pen54mI5pysCiAq77yI5ZCrIGByZWdpc3RlckNvbmZpZ3VyYWJsZVByb3ZpZGVyc0lkZW1wb3RlbnRg77yJ77yM5Zyo5Y2B5LiqIGFkYXB0ZXIg55qEIGByZWdpc3Rlclh4eExsbWAKICog6YeM5oGi5aSNIGBjdHgubGxtLnJlZ2lzdGVyQ29uZmlndXJhYmxlUHJvdmlkZXJzKFsuLi5dKWAg5aOw5piO5Z2X77yM5bm25oGi5aSNCiAqIGBzZXR0aW5nc05hbWVzcGFjZUZvcigpYCDnmoTosIPnlKgg4oCU4oCUIOivpeWHveaVsOS4jiBgb3duRW50cnlJZGAg5LuN5L+d55WZ5ZyoCiAqIGBzZXR0aW5ncy1jb21wYXQudHNgIOS4re+8iOW9k+WJjeaXoOiwg+eUqOaWue+8ieOAggogKi8KCmltcG9ydCB7IHdpdGhEZWFkTW9kZWxQcnVuaW5nIH0gZnJvbSAnLi9kZWFkLW1vZGVsLXN0b3JlLmpzJwoKLyoqCiAqIOe8uuWwkeWOguWVhuinhuinieiuoeS7t+WNj+iuruaXtueahOWQjOatpeS8sOeul+OAggogKgogKiDkuI7lrr/kuLsgYHNyYy9hZGFwdGVyLmpzYCDnmoTlkIzlkI3luLjph4/kv53mjIHkuIDoh7TvvJvmuKDpgZPljIXkuI3og73ku47pgqPph4wgaW1wb3J0IOKAlOKAlAogKiDpgqPkvJrmioogYWRhcHRlcuOAgWFnZ3JlZ2F0ZeOAgXByb3ZpZGVycyDlkozmlbTkuKrlrr/kuLvkvp3otZblm77kuIDotbfmiZPov5sgYHBhY2suanNg77yMCiAqIOiAjOi/memHjOWPqumcgOimgeS4gOS4quWNgeihjOeahOWFnOW6leWvueixoeOAggogKi8KY29uc3QgRkFMTEJBQ0tfSU1BR0VfUFJJQ0lORyA9IE9iamVjdC5mcmVlemUoewogIC8qKiBAcGFyYW0ge3JlYWRvbmx5IHsgb2ZmbG9hZGVkPzogYm9vbGVhbiB9W119IGltYWdlcyAqLwogIHByaWNlSW1hZ2VzKGltYWdlczogcmVhZG9ubHkgeyBvZmZsb2FkZWQ/OiBib29sZWFuIH1bXSkgewogICAgcmV0dXJuIGltYWdlcy5tYXAoaW1hZ2UgPT4gaW1hZ2Uub2ZmbG9hZGVkID09PSB0cnVlCiAgICAgID8geyB2aXN1YWxUb2tlbnM6IDAsIHRleHQ6ICdbaW1hZ2Ugb21pdHRlZF0nIH0KICAgICAgOiB7IHZpc3VhbFRva2VuczogMTAyNCwgdGV4dDogJ1tpbWFnZV0nIH0pCiAgfSwKfSkKCi8qKiBkc2gtbGxtIOWvueOAjGNvbmZpZ3VyYWJsZSBwcm92aWRlciDlt7LlrZjlnKjjgI3mipvnmoQgY29kZeOAgioq5b2T5YmN5LuF5L2c6Ziy5b6hKirkv53nlZnjgIIgKi8KY29uc3QgRFVQTElDQVRFX0RJUkVDVE9SWSA9ICdEVVBMSUNBVEVfRElSRUNUT1JZJwoKLyoqCiAqIOWIpOaWreS4gOS4qiBMbG1FcnJvciDmmK/lkKbkuLrjgIzlkIzlkI3ms6jlhozlt7LlrZjlnKjjgI3jgIIKICoKICog4pqgIOWIpOaNrioq5b+F6aG7KirlkKvplJnor6/noIEgKirmiJYqKiDmlofmoYjvvJpkc2gtbGxtIOWvuSBhZGFwdGVyIOmHjeWkjeeahOaKm+mUmQogKu+8iGBhbiBhZGFwdGVyIGZvciBwcm92aWRlciAieCIgaXMgYWxyZWFkeSBkZWNsYXJlZGDvvInnlKjnmoTkuI3mmK8KICogRFVQTElDQVRFX0RJUkVDVE9SWSDnoIHvvIzkuJTkuI3lkIwgZHNoIOeJiOacrOeahOeggeWPr+iDveW+ruiwgyDigJTigJQg5paH5qGI5YWc5bqV5L+d6K+BCiAqIOi3qOeJiOacrOihjOS4uuS4gOiHtOOAguKaoCDlj6rljLnphY3jgIxhbHJlYWR5IGRlY2xhcmVkIC8gYWxyZWFkeSByZWdpc3RlcmVk44CN6L+Z57G7CiAqIOeyvuehruivreS5ie+8jOS4jeeisOazm+ivje+8iOWQpuWImeS8muaKiuecn+WunumFjee9rumUmeivr+WQnuaOie+8ieOAggogKi8KZnVuY3Rpb24gaXNEdXBsaWNhdGVSZWdpc3RyYXRpb25FcnJvcihlcnJvcjogdW5rbm93bik6IGJvb2xlYW4gewogIGlmICh0eXBlb2YgZXJyb3IgIT09ICdvYmplY3QnIHx8IGVycm9yID09PSBudWxsKSByZXR1cm4gZmFsc2UKICBjb25zdCBjb2RlID0gKGVycm9yIGFzIHsgY29kZT86IHVua25vd24gfSkuY29kZQogIGlmIChjb2RlID09PSBEVVBMSUNBVEVfRElSRUNUT1JZKSByZXR1cm4gdHJ1ZQogIGNvbnN0IG1lc3NhZ2UgPSAoZXJyb3IgYXMgeyBtZXNzYWdlPzogdW5rbm93biB9KS5tZXNzYWdlCiAgaWYgKHR5cGVvZiBtZXNzYWdlICE9PSAnc3RyaW5nJykgcmV0dXJuIGZhbHNlCiAgcmV0dXJuIC9hbHJlYWR5IGRlY2xhcmVkfGFscmVhZHkgcmVnaXN0ZXJlZHxpcyBhbHJlYWR5ICg/OmF8YW4pIGFkYXB0ZXIvLnRlc3QobWVzc2FnZSkKfQoKLyoqCiAqIGNvbmZpZ3VyYWJsZSBwcm92aWRlciDnm67lvZXpobnnmoTlhaXlj4LvvIjpgI/kvKAgZHNoLWxsbSDlpZHnuqbvvInjgIIKICoKICog4pqgIOacrOaPkuS7tioq5b2T5YmN5LiN5YaN5Lqn55SfKirov5nnsbvms6jlhozvvIjop4HmqKHlnZflpLTvvInvvIzkv53nlZnor6Xnsbvlnovlj6rmmK/kuLrkuoborqkKICoge0BsaW5rIEFkYXB0ZXJSZWdpc3RlclRhcmdldH0g5aaC5a6e5o+P6L+wIGRzaC1sbG0g55qE5o6l5Y+j5b2i54q244CCCiAqLwpleHBvcnQgaW50ZXJmYWNlIENvbmZpZ3VyYWJsZVByb3ZpZGVyRW50cnkgewogIHByb3ZpZGVyOiBzdHJpbmcKICBkaXNwbGF5TmFtZTogc3RyaW5nCiAgc2V0dGluZ3NOczogc3RyaW5nCiAgc2V0dGluZ3NQYXRoOiByZWFkb25seSBzdHJpbmdbXQp9CgovKioge0BsaW5rIHJlZ2lzdGVyQWRhcHRlcklkZW1wb3RlbnR9IOeahOWFpeWPgu+8iOmAj+S8oCBkc2gtbGxtIOWlkee6pu+8ieOAgiAqLwpleHBvcnQgaW50ZXJmYWNlIEFkYXB0ZXJSZWdpc3RlclRhcmdldCB7CiAgcmVnaXN0ZXJDb25maWd1cmFibGVQcm92aWRlcnMoZW50cmllczogcmVhZG9ubHkgQ29uZmlndXJhYmxlUHJvdmlkZXJFbnRyeVtdKTogdW5rbm93bgogIHJlZ2lzdGVyQWRhcHRlcihwcm92aWRlcnM6IHJlYWRvbmx5IHN0cmluZ1tdLCBhZGFwdGVyOiB1bmtub3duKTogdW5rbm93bgp9CgppbXBvcnQgeyByZWNvcmRUb2tlblVzYWdlLCBwZWVrTGVkZ2VyQWNjb3VudCB9IGZyb20gJy4vdG9rZW4tbGVkZ2VyLmpzJwppbXBvcnQgeyBjaGFubmVsT2ZPcHRpb25zIH0gZnJvbSAnLi9jaGFubmVsLW1hcmtlci5qcycKCi8qKgogKiBkc2gtbGxtIOWvuSBhZGFwdGVyIOeahOacgOWwj+W9oueKtuWlkee6pu+8m+a1geW8j+iusOi0puWSjOe8uuWkseinhuinieiuoeS7t+WcqOazqOWGjOi+ueeVjOihpem9kOOAggogKi8KZXhwb3J0IGludGVyZmFjZSBTdHJlYW1DYXBhYmxlQWRhcHRlciB7CiAgc3RyZWFtKG9wdGlvbnM6IG5ldmVyKTogQXN5bmNJdGVyYWJsZTx1bmtub3duPgogIFtrZXk6IHN0cmluZ106IHVua25vd24KfQoKLyoqCiAqIOaKiumAgumFjeWZqOWMheS4iiAqKlRva2VuIOiusOi0pioq77yIaXNzdWXjgIzmnKzlnLAgVG9rZW4g6K6h5pWw44CN56ysIDEg5pyf55qE5Y2V54K55o6l5YWl77yJ44CCCiAqCiAqICMjIOS4uuS7gOS5iOimgeWcqOi/memHjOWMhe+8iOiAjOS4jeaYr+aUuSAxMyDkuKrpgILphY3lmajvvIkKICoKICog5YWo6YOoIHByb3ZpZGVyIOeahOazqOWGjOmDveaUtuaVm+WIsCB7QGxpbmsgcmVnaXN0ZXJBZGFwdGVySWRlbXBvdGVudH0g4oCU4oCUIOWcqOWug+WGhemDqAogKiDljIXkuIDlsYLvvIzkuIDlpITku6PnoIHopobnm5blhajku5PlupPvvIzkuJQqKuWujOWFqOS4jeeisOWQhOmAgumFjeWZqOeahOaOqOeQhui3r+W+hCoq44CC5YyF6KOF5Y+q5YGa5LiJ5Lu25LqL77yaCiAqCiAqIDEuIOmAj+S8oCBgc3RyZWFtKClgIOS6p+WHuueahCoq5q+P5LiA5LiqKiogY2h1bmvvvIjpgJDluKcgYHlpZWxkYO+8jOS4jeaUueWGheWuueOAgeS4jeaUuemhuuW6j++8ie+8mwogKiAyLiDmjZXojrcgYHR5cGU6J3VzYWdlJ2Ag55qEIGNodW5rIOWGmei0puacrO+8iHVzYWdlUmVwb3J0ZWQgPSB0cnVl77yJ77ybCiAqIDMuIOaNleiOt+aKm+mUmeWGmei0puacrO+8iHVzYWdlUmVwb3J0ZWQgPSBmYWxzZSArIGVycm9y77yJ77yM54S25ZCOKirljp/moLflho3mipsqKuKAlOKAlAogKiAgICDorrDotKbnu53kuI3lkJ7plJnjgIHkuZ/nu53kuI3lj43lmazmjqjnkIbvvIhgcmVjb3JkVG9rZW5Vc2FnZWAg6Ieq6Lqr5Lmf5LiN5oqb77yJ44CCCiAqCiAqICMjIOa4oOmBk+WIpOWumgogKgogKiBgb3B0aW9uc2Ag5LiK5bim572R5YWz55qEIGBHQVRFV0FZX0NIQU5ORUxfTUFSS2DvvIhgc3JjL29wZW5haS1nYXRld2F5L2NoYW5uZWwudHNgCiAqIOaJk+agh++8ieKGkiBgZ2F0ZXdheWDvvIzlkKbliJkgYGRpcmVjdGDjgILmiZPmoIfkuKLlpLHlj6rkvJrkv53lrojorrDmiJAgZGlyZWN077yM5LiN5Lya6ZSZ6LSmCiAqIO+8iOingSBjaGFubmVsLnRzIOaooeWdl+WktOeahOmAgOWMluWIhuaekO+8ieOAggogKgogKiAjIyBwcm92aWRlciAvIG1vZGVsIOeahOWPluWAvAogKgogKiAtIHByb3ZpZGVy77ya5rOo5YaM5pe255qEIGBwcm92aWRlcnNbXWDvvIjot6/nlLHlkI3vvIzkuI4gVUkg55qEIHByb3ZpZGVyIOS4gOiHtO+8ie+8mwogKiAtIG1vZGVs77yaYG9wdGlvbnMubW9kZWxg77yId2lyZSDlj6PlvoTvvInjgIIKICoKICogIyMg4pqg77iPIOS4uuS7gOS5iOeUqCBQcm94eSDogIzkuI3mmK8gYHsgLi4uYWRhcHRlciB9YCDlsZXlvIDvvIjnnJ/lrp7nvLrpmbfvvIzlhpnlrozljbPooqvmtYvor5XmipPkvY/vvIkKICoKICog6YCC6YWN5Zmo5pivICoqY2xhc3Mg5a6e5L6LKirvvIxgcHJvdmlkZXJJbmZvYCAvIGBsaXN0TW9kZWxzYCAvIGByZXNvbHZlTW9kZWxgIOetiQogKiDmlrnms5Xpg73lnKgqKuWOn+Weiyoq5LiK44CC5a+56LGh5bGV5byA5Y+q5ou36LSd6Ieq5pyJ5Y+v5p6a5Li+5bGe5oCnIOKAlOKAlCDlrp7kvovlrZfmrrXkvJrnlZnkuIvvvIwKICog5L2G5YWo6YOo5Y6f5Z6L5pa55rOV5Lya6KKr5Lii5o6J77yM5LqO5pivIGBsaXN0TW9kZWxzKClgIOWPmOaIkCAibm90IGEgZnVuY3Rpb24i77yMCiAqIENoYW5uZWwgUGFjayDnmoTmqKHlnovnm67lvZXmlbTkvZPlpLHmlYjjgIJgUHJveHlgIOeahCBnZXQg6Zm36Zix5oqKKirkuIDliIflsZ7mgKforr/pl64qKui9rOe7mQogKiDljp/pgILphY3lmajvvIjlkKvljp/lnovpk77vvInvvIzlj6rmnIkgYHN0cmVhbWAg6KKr5oiq6I635pu/5o2iIOKAlOKAlCDor63kuYnmmK/jgIzlkIzkuIDkuKrpgILphY3lmajvvIwKICog5o2i5LqG5Liq5bim6K6w6LSm55qEIHN0cmVhbeOAje+8jOiAjOS4jeaYr+OAjOaLt+i0neS6huS4gOS4queci+i1t+adpeWDj+eahOOAjeOAggogKgogKiDimqDvuI8gKirph43lpI3ms6jlhozliIbmlK/kuI3ljIUqKu+8mumHjeWQr+ernuaAgeaXtuS/neeVmeeahOaYryoq5LiK5LiA6L2u5bey5YyF6KOF55qE6Lev55SxKirvvIjlkIzkuIDku6PnoIHvvInvvIwKICog5a+55a6D5YaN5YyF5LiA5bGC5Y+q5Lya6YCg5oiQ5Y+M6K6w44CCYHRyeWAg5YiG5pSv77yI5paw5rOo5YaM77yJ5omN5YyF6KOF44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gd3JhcEFkYXB0ZXJXaXRoVG9rZW5MZWRnZXI8VCBleHRlbmRzIG9iamVjdD4ocHJvdmlkZXJzOiByZWFkb25seSBzdHJpbmdbXSwgYWRhcHRlcjogVCk6IFQgewogIGNvbnN0IHByb3ZpZGVyID0gcHJvdmlkZXJzWzBdID8/ICcnCiAgLyoqCiAgICog5oqK5LiA5qyh5rWB5byP6LCD55So5YyF5LiK6K6w6LSm77yI6aG25bGCIGBzdHJlYW1gIOS4jiBgcHJlcGFyZUNhbGxgIOi/lOWbnueahCBgY2FsbC5zdHJlYW1gCiAgICog5YWx55So5ZCM5LiA5a6e546w77yM5Y+j5b6E5omN5LiN5Lya5YiG5Y+J77yJ44CCCiAgICovCiAgY29uc3QgYWNjb3VudGluZ1N0cmVhbSA9IChvcHRpb25zOiB1bmtub3duLCBvcGVuOiAoKSA9PiBBc3luY0l0ZXJhYmxlPHVua25vd24+KTogQXN5bmNJdGVyYWJsZTx1bmtub3duPiA9PiB7CiAgICBjb25zdCBjaGFubmVsID0gY2hhbm5lbE9mT3B0aW9ucyhvcHRpb25zKQogICAgY29uc3QgbW9kZWwgPSBTdHJpbmcoKG9wdGlvbnMgYXMgeyBtb2RlbD86IHVua25vd24gfSk/Lm1vZGVsID8/ICcnKS5zbGljZSgwLCAxNjApCiAgICByZXR1cm4gcmVjb3JkVGhyb3VnaFN0cmVhbShvcGVuLCB7IGNoYW5uZWwsIHByb3ZpZGVyLCBtb2RlbCwgc3RhcnRlZEF0OiBEYXRlLm5vdygpIH0pCiAgfQoKICByZXR1cm4gbmV3IFByb3h5KGFkYXB0ZXIsIHsKICAgIGdldCh0YXJnZXQsIHByb3ApIHsKICAgICAgaWYgKHByb3AgPT09ICdpbWFnZVJlcXVlc3RQcmljaW5nJykgewogICAgICAgIHJldHVybiAocHJvdmlkZXI6IHN0cmluZywgbW9kZWw6IHN0cmluZykgPT4gewogICAgICAgICAgY29uc3Qgb3JpZ2luYWwgPSBSZWZsZWN0LmdldCh0YXJnZXQsIHByb3AsIHRhcmdldCkgYXMgdW5rbm93bgogICAgICAgICAgLy8g5L+d55WZ5Y6C5ZWG5bey5o+Q5L6b55qE5ZCM5q2l6K6h5Lu377yb5Y6f5a+56LGh5L2c5Li6IHRoaXPvvIzlhbzlrrnpgILphY3lmajnp4HmnInlrZfmrrXjgIIKICAgICAgICAgIGNvbnN0IHByaWNpbmcgPSB0eXBlb2Ygb3JpZ2luYWwgPT09ICdmdW5jdGlvbicgPyBvcmlnaW5hbC5jYWxsKHRhcmdldCwgcHJvdmlkZXIsIG1vZGVsKSA6IHVuZGVmaW5lZAogICAgICAgICAgcmV0dXJuIHByaWNpbmcgPz8gRkFMTEJBQ0tfSU1BR0VfUFJJQ0lORwogICAgICAgIH0KICAgICAgfQogICAgICBpZiAocHJvcCA9PT0gJ3N0cmVhbScpIHsKICAgICAgICAvLyDimqDvuI8gYHRoaXNgIOW/hemhu+e7keWbnioq5Y6f6YCC6YWN5ZmoKirvvIh0YXJnZXQg6ICM5LiN5pivIHByb3h577yJ77ya55yf5a6e6YCC6YWN5Zmo55qECiAgICAgICAgLy8g56eB5pyJ5a2X5q6177yIYCNmaWVsZGDvvInlr7kgcHJveHkg55qEIHRoaXMg5LiN5Y+v6KeB77yM57uRIHByb3h5IOS8muaKmyBUeXBlRXJyb3LjgIIKICAgICAgICByZXR1cm4gKG9wdGlvbnM6IG5ldmVyKSA9PiBhY2NvdW50aW5nU3RyZWFtKAogICAgICAgICAgb3B0aW9ucywKICAgICAgICAgICgpID0+ICh0YXJnZXQgYXMgdW5rbm93biBhcyBTdHJlYW1DYXBhYmxlQWRhcHRlcikuc3RyZWFtLmNhbGwodGFyZ2V0LCBvcHRpb25zKSBhcyBBc3luY0l0ZXJhYmxlPHVua25vd24+LAogICAgICAgICkKICAgICAgfQogICAgICAvKioKICAgICAgICog4pqg77iP4pqg77iPICoq5b+F6aG75ZCM5pe25YyF6KOFIGBwcmVwYXJlQ2FsbGAg6L+U5Zue55qEIGBjYWxsLnN0cmVhbWAqKu+8iOecn+Wunue8uumZt++8jDIwMjYtMTAtMDbvvInjgIIKICAgICAgICoKICAgICAgICogKirnlJ/kuqfot6/lvoTlj6rotbDov5nph4wqKu+8mmRzaC1sbG0g55qEIGBhZGFwdGVyU3RyZWFtYCDnlKgKICAgICAgICogYGFkYXB0ZXIucHJlcGFyZUNhbGwoLi4uKWAg5ou/5Yiw55qEIGBhZGFwdGVyQ2FsbC5zdHJlYW0ob3B0aW9ucylgIOa0vuWPkQogICAgICAgKu+8iGBub2RlX21vZHVsZXMvQGRlZXBzZWVrLWFpL2RzaC1sbG0vbGliL2luZGV4LmpzYO+8mgogICAgICAgKiBgZGlzcGF0Y2ggPSAob3B0aW9ucykgPT4gYWRhcHRlckNhbGwuc3RyZWFtKG9wdGlvbnMpYO+8ie+8jAogICAgICAgKiAqKuS7juS4jeebtOaOpeiwg+eUqOmhtuWxgiBgYWRhcHRlci5zdHJlYW1gKirjgIIKICAgICAgICoKICAgICAgICog5pep5YWI5Y+q5oum6aG25bGCIGBzdHJlYW1gIOaXtu+8jOiusOi0puS5i+aJgOS7peOAjOeisOW3p+OAjeeUn+aViO+8jOWFqOmdoOWQhOmAgumFjeWZqOeahAogICAgICAgKiBgcHJlcGFyZUNhbGxgIOaBsOWlveWGmeaIkOi9rOWPkeW9ouW8jyBgc3RyZWFtOiAobykgPT4gdGhpcy5zdHJlYW0obylg77yM5LiU6LCD55So5pa5CiAgICAgICAqIOe7jyBQcm94eSDlj5YgYHByZXBhcmVDYWxsYCDml7YgYHRoaXNgIOiQveWcqCBQcm94eSDkuIog4oCU4oCUIOi/meaYr+S4gOadoSoq6ZqQ5byP5L6d6LWWKirvvJoKICAgICAgICog5Lu75L2V6YCC6YWN5Zmo5pS55oiQ5oyB5pyJ6Zet5YyF5byV55So77yI5oiW5Zyo5YyF6KOF5bGC55SoIGAuYmluZCjljp/lr7nosaEpYO+8ieWwseS8mioq6Z2Z6buY5aSx5pWIKioKICAgICAgICog77yI6K+35rGC54Wn5bi444CB6LSm5pys5rC46L+c5Li656m677yJ44CC5bey5a6e5rWL77ya6Zet5YyF5byPIHByZXBhcmVDYWxsIOS4i+iusOi0piA9IDAg5p2h44CCCiAgICAgICAqCiAgICAgICAqIOKHkiDmmL7lvI/ljIXoo4Xov5Tlm57nmoQgYGNhbGwuc3RyZWFtYO+8jOS4jumhtuWxgiBgc3RyZWFtYCAqKuWFseeUqOWQjOS4gOWunueOsCoq77yI5L+d6K+BCiAgICAgICAqIOWPo+W+hOS4gOiHtO+8ie+8jOS4jeWGjeS+nei1liBgdGhpc2Ag55qE57uR5a6a6ZO+44CCCiAgICAgICAqIOWQjOS4gOagueWboOeahOaXouacieaVmeiureingSBgc3JjL2RlYWQtbW9kZWwtc3RvcmUudHNg77yIUFIgITY2IOWkjeWuoe+8ieOAggogICAgICAgKi8KICAgICAgaWYgKHByb3AgPT09ICdwcmVwYXJlQ2FsbCcpIHsKICAgICAgICBjb25zdCBvcmlnaW5hbCA9IFJlZmxlY3QuZ2V0KHRhcmdldCwgcHJvcCwgdGFyZ2V0KSBhcyB1bmtub3duCiAgICAgICAgaWYgKHR5cGVvZiBvcmlnaW5hbCAhPT0gJ2Z1bmN0aW9uJykgcmV0dXJuIG9yaWdpbmFsCiAgICAgICAgcmV0dXJuIGFzeW5jICguLi5hcmdzOiB1bmtub3duW10pOiBQcm9taXNlPHVua25vd24+ID0+IHsKICAgICAgICAgIGNvbnN0IGNhbGwgPSBhd2FpdCAob3JpZ2luYWwgYXMgKC4uLmE6IHVua25vd25bXSkgPT4gUHJvbWlzZTx1bmtub3duPikuYXBwbHkodGFyZ2V0LCBhcmdzKQogICAgICAgICAgaWYgKGNhbGwgPT09IG51bGwgfHwgdHlwZW9mIGNhbGwgIT09ICdvYmplY3QnKSByZXR1cm4gY2FsbAogICAgICAgICAgY29uc3QgaW5uZXIgPSAoY2FsbCBhcyB7IHN0cmVhbT86IHVua25vd24gfSkuc3RyZWFtCiAgICAgICAgICBpZiAodHlwZW9mIGlubmVyICE9PSAnZnVuY3Rpb24nKSByZXR1cm4gY2FsbAogICAgICAgICAgcmV0dXJuIHsKICAgICAgICAgICAgLi4uKGNhbGwgYXMgb2JqZWN0KSwKICAgICAgICAgICAgLy8g4pqg77iPIOWPquWMhSBgc3RyZWFtYCDov5nkuIDkuKrlrZfmrrXvvIzlhbbkvZnvvIhtb2RlbEluZm8g562J77yJ5Y6f5qC36YCP5Lyg44CCCiAgICAgICAgICAgIHN0cmVhbTogKG9wdGlvbnM6IHVua25vd24pID0+IGFjY291bnRpbmdTdHJlYW0oCiAgICAgICAgICAgICAgb3B0aW9ucywKICAgICAgICAgICAgICAoKSA9PiAoaW5uZXIgYXMgKG86IHVua25vd24pID0+IEFzeW5jSXRlcmFibGU8dW5rbm93bj4pLmNhbGwodGFyZ2V0LCBvcHRpb25zKSwKICAgICAgICAgICAgKSwKICAgICAgICAgIH0KICAgICAgICB9CiAgICAgIH0KICAgICAgcmV0dXJuIFJlZmxlY3QuZ2V0KHRhcmdldCwgcHJvcCwgdGFyZ2V0KQogICAgfSwKICB9KQp9CgovKioKICog5YyF5L2P5LiA5qyh5rWB5byP6LCD55So55qEKirorrDotKbpqqjmnrYqKu+8iOS4jiB7QGxpbmsgd3JhcEFkYXB0ZXJXaXRoVG9rZW5MZWRnZXJ9IOmFjeWll++8ieOAggogKgogKiDni6znq4vmiJDlh73mlbDmmK/kuLrkuobog73nlKjlgYfpgILphY3lmajlgZrooYzkuLrljZXmtYvvvIjkuI3lv4XotbfnnJ/lrp4gcHJvdmlkZXLvvInjgIIKICoKICog6K+t5LmJ77yaCiAqIC0g5q2j5bi457uT5p2f5LiU5rKh562J5YiwIHVzYWdlIOKHkiDorrAgYHVzYWdlUmVwb3J0ZWQ6IGZhbHNlYO+8iOaYvuekuiBg4oCUYCDkuI3mmL7npLogMO+8ie+8mwogKiAtIOa1geWGheWHuueOsOi/hyB1c2FnZe+8iOWTquaAlSAwIHRva2Vu77yJ4oeSIOiusCBgdXNhZ2VSZXBvcnRlZDogdHJ1ZWDvvJsKICogLSDmipvplJkg4oeSIOiusOWksei0peihjOWQjioq5Y6f5qC35YaN5oqbKirvvIjorrDotKbkuI3lkJ7plJnvvInvvJsKICogLSBgZmluYWxseWAg5YWc5bqV6K6wIGBkdXJhdGlvbk1zYO+8iGNhbmNlbC/mj5DliY0gcmV0dXJuIOS5n+eul+S4gOeslO+8ieOAggogKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uKiByZWNvcmRUaHJvdWdoU3RyZWFtKAogIG9wZW5TdHJlYW06ICgpID0+IEFzeW5jSXRlcmFibGU8dW5rbm93bj4sCiAgbWV0YTogeyBjaGFubmVsOiAnZGlyZWN0JyB8ICdnYXRld2F5JzsgcHJvdmlkZXI6IHN0cmluZzsgbW9kZWw6IHN0cmluZzsgc3RhcnRlZEF0OiBudW1iZXIgfSwKKTogQXN5bmNJdGVyYWJsZTx1bmtub3duPiB7CiAgbGV0IHVzYWdlUmVwb3J0ZWQgPSBmYWxzZQogIGxldCBpbnB1dFRva2VucyA9IDAKICBsZXQgb3V0cHV0VG9rZW5zID0gMAogIGxldCBjYWNoZVJlYWRUb2tlbnM6IG51bWJlciB8IHVuZGVmaW5lZAogIGxldCBjYWNoZVdyaXRlVG9rZW5zOiBudW1iZXIgfCB1bmRlZmluZWQKICBsZXQgcmVhc29uaW5nVG9rZW5zOiBudW1iZXIgfCB1bmRlZmluZWQKICAvKioKICAgKiAqKummluS4quWGheWuueWdl+iAl+aXtioq77yI56ysIDMg5pyf77yJ77ya5pS25Yiw5Lu75L2V5LiA5Z2X77yI5ZCr5oCd6ICD5aKe6YeP77yJ55qE5pe25Yi7IOKIkiDlj5HotbfjgIIKICAgKiAwID0g6L+Y5rKh5pyJ5Lu75L2V5Z2X44CC5Y+j5b6E5LiOIGBjbGluZS1yZXF1ZXN0LWxvZy50dGZ0TXNgIOS4gOiHtCDigJTigJQg55So5oi35Y+j5Lit55qECiAgICog44CM6aaW5a2X55So5pe244CN44CCKirlv4XpobvlnKjmlLblnZfml7bmtYvph48qKu+8muWMheijheWxguaYr+WUr+S4gOWQjOaXtuefpemBk+OAjOWPkei1t+aXtuWIu+OAjeS4jgogICAqIOOAjOavj+Wdl+WIsOi+vuaXtuWIu+OAjeeahOS9jee9ru+8iOWQhOmAgumFjeWZqOWGhemDqOayoeaciee7n+S4gOeahOa1i+mHj+eCue+8ieOAggogICAqLwogIGxldCB0dGZ0TXMgPSAwCiAgLyoqCiAgICog6LSm5Y+35b2S5bGe77yI56ysIDIg5pyf77yJ77yaKip1c2FnZSDluKfliLDovr7ml7YqKuS7juWbnuaKpeihqOivu+WPlu+8iOW9vOaXtuWHreaNruW/heeEtuW3sgogICAqIOino+aekCDigJTigJQgYHJlc29sdmVDcmVkZW50aWFsYCAvIOaxoOafpeivouWFiOS6juS7u+S9lSBTU0Ug5bin77yJ44CC5rWB5byA5aeL5YmN6K+75Y+WCiAgICog5Lya5ou/5Yiw44CM5LiK5LiA56yU6K+35rGC55qE6LSm5Y+344CN77yI55Sf5oiQ5Zmo5oeS5omn6KGM55qE5pe25bqP6Zm36Zix77yJ77yM5ZyoIHVzYWdlIOW4pwogICAqIOaXtuivu+aJjeaYr+OAjOacrOeslOivt+axguW3suino+aekOWHuuWHreaNruOAjeeahOaXtuWIu+OAgueyvuW6pui+ueeVjOingQogICAqIGB0b2tlbi1sZWRnZXIudHNgIOeahCBgcmVwb3J0ZWRBY2NvdW50c2Ag5rOo6YeK44CCCiAgICovCiAgbGV0IGFjY291bnRJZCA9ICcnCiAgbGV0IGZhaWx1cmU6IHN0cmluZyB8IHVuZGVmaW5lZAogIHRyeSB7CiAgICBmb3IgYXdhaXQgKGNvbnN0IGNodW5rIG9mIG9wZW5TdHJlYW0oKSkgewogICAgICAvLyDpppblnZforqHml7bvvJrku7vkvZUgY2h1bmvvvIjmgJ3ogIMv5q2j5paHL+W3peWFt+iwg+eUqOmDveeul+OAjOaooeWei+W8gOWni+ivtOivneOAje+8ieOAggogICAgICAvLyDimqDvuI8g5b+F6aG75Zyo5YW35L2T57G75Z6L5Yik5patKirkuYvliY0qKu+8mua8j+Wdl+S8muiuqeOAjOWPquacieaAneiAg+WinumHj+eahOaFouWQr+WKqOOAjeiiq+iusOaIkCAw44CCCiAgICAgIGlmICh0dGZ0TXMgPT09IDApIHR0ZnRNcyA9IERhdGUubm93KCkgLSBtZXRhLnN0YXJ0ZWRBdAogICAgICBpZiAoCiAgICAgICAgdHlwZW9mIGNodW5rID09PSAnb2JqZWN0JyAmJiBjaHVuayAhPT0gbnVsbAogICAgICAgICYmIChjaHVuayBhcyB7IHR5cGU/OiB1bmtub3duIH0pLnR5cGUgPT09ICd1c2FnZScKICAgICAgKSB7CiAgICAgICAgLy8gZHNoLWxsbSDlpZHnuqbvvJp1c2FnZSBjaHVuayDnmoTlvaLnirYgeyB0eXBlOid1c2FnZScsIHVzYWdlOiBUb2tlblVzYWdlIH3jgIIKICAgICAgICBjb25zdCB1c2FnZSA9IChjaHVuayBhcyB7IHVzYWdlPzogUmVjb3JkPHN0cmluZywgdW5rbm93bj4gfSkudXNhZ2UKICAgICAgICBpZiAodHlwZW9mIHVzYWdlID09PSAnb2JqZWN0JyAmJiB1c2FnZSAhPT0gbnVsbCkgewogICAgICAgICAgdXNhZ2VSZXBvcnRlZCA9IHRydWUKICAgICAgICAgIGlucHV0VG9rZW5zID0gTnVtYmVyKHVzYWdlLmlucHV0VG9rZW5zKQogICAgICAgICAgb3V0cHV0VG9rZW5zID0gTnVtYmVyKHVzYWdlLm91dHB1dFRva2VucykKICAgICAgICAgIGlmIChOdW1iZXIodXNhZ2UuY2FjaGVSZWFkVG9rZW5zKSA+IDApIGNhY2hlUmVhZFRva2VucyA9IE51bWJlcih1c2FnZS5jYWNoZVJlYWRUb2tlbnMpCiAgICAgICAgICBpZiAoTnVtYmVyKHVzYWdlLmNhY2hlV3JpdGVUb2tlbnMpID4gMCkgY2FjaGVXcml0ZVRva2VucyA9IE51bWJlcih1c2FnZS5jYWNoZVdyaXRlVG9rZW5zKQogICAgICAgICAgaWYgKE51bWJlcih1c2FnZS5yZWFzb25pbmdUb2tlbnMpID4gMCkgcmVhc29uaW5nVG9rZW5zID0gTnVtYmVyKHVzYWdlLnJlYXNvbmluZ1Rva2VucykKICAgICAgICAgIGlmIChhY2NvdW50SWQgPT09ICcnKSBhY2NvdW50SWQgPSBwZWVrTGVkZ2VyQWNjb3VudChtZXRhLnByb3ZpZGVyKQogICAgICAgIH0KICAgICAgfQogICAgICB5aWVsZCBjaHVuawogICAgfQogIH0gY2F0Y2ggKGVycm9yKSB7CiAgICBmYWlsdXJlID0gZXJyb3IgaW5zdGFuY2VvZiBFcnJvciA/IGVycm9yLm1lc3NhZ2UgOiBTdHJpbmcoZXJyb3IpCiAgICB0aHJvdyBlcnJvcgogIH0gZmluYWxseSB7CiAgICAvLyDimqDvuI8gZmluYWxseSDph4zorrDotKbvvIjogIzkuI3mmK/miJDlip/liIbmlK/vvInvvJpjYW5jZWwgLyDmj5DliY0gcmV0dXJuIC8g5oqb6ZSZ6YO95b+F6aG76JC96LSm44CCCiAgICAvLyBkdXJhdGlvbk1zIOeUqOOAjOeOsOWcqCDiiJIg5Y+R6LW344CN77ya5oiQ5Yqf5LiO5aSx6LSl5ZCM5Y+j5b6E77yM5bCx5piv6K+35rGC5YWo56iL6ICX5pe244CCCiAgICAvLyDotKblj7flhZzlupXvvJrlpLHotKXor7fmsYLlj6/og73msqHnrYnliLAgdXNhZ2Ug5bin77yI5b285pe25omN6K+76LSm5Y+377yJ4oCU4oCU5aSx6LSl6KGM55qECiAgICAvLyDlvZLlsZ7pgIDlm57jgIzmnIDlkI7kuIDmrKHop6PmnpDlh7rnmoTotKblj7fjgI3vvIzmr5TnlZnnqbrmnInnlKjvvIjmjpLmn6XjgIzlk6rkuKrlj7fmjILkuobjgI3vvInjgIIKICAgIGlmIChhY2NvdW50SWQgPT09ICcnKSBhY2NvdW50SWQgPSBwZWVrTGVkZ2VyQWNjb3VudChtZXRhLnByb3ZpZGVyKQogICAgcmVjb3JkVG9rZW5Vc2FnZSh7CiAgICAgIGNoYW5uZWw6IG1ldGEuY2hhbm5lbCwKICAgICAgcHJvdmlkZXI6IG1ldGEucHJvdmlkZXIsCiAgICAgIG1vZGVsOiBtZXRhLm1vZGVsLAogICAgICAuLi4oYWNjb3VudElkLmxlbmd0aCA+IDAgPyB7IGFjY291bnRJZCB9IDoge30pLAogICAgICB1c2FnZVJlcG9ydGVkLAogICAgICBpbnB1dFRva2VucywKICAgICAgb3V0cHV0VG9rZW5zLAogICAgICAuLi4oY2FjaGVSZWFkVG9rZW5zICE9PSB1bmRlZmluZWQgPyB7IGNhY2hlUmVhZFRva2VucyB9IDoge30pLAogICAgICAuLi4oY2FjaGVXcml0ZVRva2VucyAhPT0gdW5kZWZpbmVkID8geyBjYWNoZVdyaXRlVG9rZW5zIH0gOiB7fSksCiAgICAgIC4uLihyZWFzb25pbmdUb2tlbnMgIT09IHVuZGVmaW5lZCA/IHsgcmVhc29uaW5nVG9rZW5zIH0gOiB7fSksCiAgICAgIC8vIOmmluWtl+eUqOaXtu+8iDAgPSDml6Dku7vkvZXlnZcg4oaSIHJlY29yZFRva2VuVXNhZ2Ug5YaF55yB55Wl6K+l5a2X5q6177yJCiAgICAgIC4uLih0dGZ0TXMgPiAwID8geyB0dGZ0TXMgfSA6IHt9KSwKICAgICAgZHVyYXRpb25NczogRGF0ZS5ub3coKSAtIG1ldGEuc3RhcnRlZEF0LAogICAgICAuLi4oZmFpbHVyZSAhPT0gdW5kZWZpbmVkID8geyBlcnJvcjogZmFpbHVyZSB9IDoge30pLAogICAgfSkKICB9Cn0KCi8qKgogKiDluYLnrYnniYjnmoQgYGN0eC5sbG0ucmVnaXN0ZXJBZGFwdGVyYOOAggogKgogKiDimqAg6YeN5aSN5Zy65pmv5LiL55qE6KGM5Li677ya5L+d55WZ546w5pyJIGFkYXB0ZXIg6Lev55Sx77yI6YeN5ZCv56ue5oCB77yM6KeB5qih5Z2X5aS077yJ44CCCiAqIOKaoCDov5Tlm54gZHNoLWxsbSDnmoQgaGFuZGxl77yI5ZCrIGAucmVwbGFjZSgpYO+8ieKAlOKAlOmHjeWkjeWIhuaUr+ayoeaciSBoYW5kbGUg5Y+v6L+Y77yMCiAqIOi/lOWbniBgdW5kZWZpbmVkYO+8m+iwg+eUqOaWueiLpemcgOimgSByZXBsYWNlIOiDveWKm+W6lOS/neWtmOaIkOWKn+i3r+W+hOeahOi/lOWbnuWAvOOAggogKgogKiAjIyDpobrluKblgZogVG9rZW4g6K6w6LSm5YyF6KOFCiAqCiAqIOKaoCDmiJDlip/ot6/lvoTms6jlhoznmoTmmK8qKuiusOi0puWMheijhSoq77yIYHdyYXBBZGFwdGVyV2l0aFRva2VuTGVkZ2VyYO+8ie+8jOmHjeWkjeWIhuaUrwogKiAqKuS4jeWGjeWMheS4gOWxgioq77yI5LiK5LiA6L2u5bey5piv5YyF6KOF5ZCO55qE6Lev55Sx77yM5YaN5YyF5Lya5Y+M6K6w77yJ44CCCiAqCiAqICMjIOmhuuW4puWBmuOAjOW3suWkseaViOaooeWei+OAjeWJlOmZpOWMheijhQogKgogKiDmnKzlh73mlbDmmK8qKuWFqOmDqOmAgumFjeWZqCoq55qE5ZSv5LiA5rOo5YaM5YWl5Y+j77yM5pWF5Zyo6L+Z6YeM57uf5LiA5YyF6KOF77yM6YG/5YWN5Y2B5Zub5LiqCiAqIGByZWdpc3Rlclh4eExsbWAg5ZCE5YaZ5LiA6YGN77yI6KeBIGBkZWFkLW1vZGVsLXN0b3JlLnRzYCDmqKHlnZflpLTvvJrkuLrku4DkuYjkuI3og73mlLnnlKgKICog44CM6L+c56uv55uu5b2V5q+U5a+544CN77yM5Lul5Y+K5Li65LuA5LmI5Yik5o2u5b+F6aG75pivKirpmLPmgKfor4Hmja4qKu+8ieOAggogKgogKiDimqAg5YyF6KOF5aSx6LSlKirkuI3pmLvmlq3ms6jlhowqKiDigJTigJQg5a6D5Y+q5piv5pi+56S65bGC55qE5pS25pWb77yM5Zue6YCA5Yiw5Y6f6YCC6YWN5Zmo5Y2z5Y+v77yMCiAqIOS4jeiDveWboOS4uuWug+aMguaOieWvvOiHtOaVtOS4qiBwcm92aWRlciDotbfkuI3mnaXjgIIKICoKICogIyMg4pqgIOS4pOWxguWMheijheeahOmhuuW6j++8iOabvuS4gOW6puaYr+ivreS5ieaAp+eahO+8jOeOsOW3suS4jeaVj+aEn++8iQogKgogKiDlvZPliY3pobrluo/mmK8gKirorrDotKblnKjlhoXjgIHliZTpmaTlnKjlpJYqKu+8mgogKgogKiBgYGB0cwogKiB3aXRoRGVhZE1vZGVsUHJ1bmluZyhwcm92aWRlcnMsIHdyYXBBZGFwdGVyV2l0aFRva2VuTGVkZ2VyKHByb3ZpZGVycywgYWRhcHRlcikpCiAqIGBgYAogKgogKiAqKuWOhuWPsioq77yI5YC85b6X6K6w5L2P77yM5Zug5Li65a6D5piv5LiA57G75p6B5piT5aSN5Y+R55qE57y66Zm377yJ77yaYHdyYXBBZGFwdGVyV2l0aFRva2VuTGVkZ2VyYAogKiDml6nlhYgqKuWPquaLpumhtuWxgiBgc3RyZWFtYCoq77yM6ICMIGRzaC1sbG0g55qEIGBhZGFwdGVyU3RyZWFtYCDotbDnmoTmmK8KICogYGFkYXB0ZXIucHJlcGFyZUNhbGwoLi4uKWAg6L+U5Zue55qEIGBhZGFwdGVyQ2FsbC5zdHJlYW0ob3B0aW9ucylgCiAq77yIYGRzaC1sbG0vbGliL2luZGV4LmpzYO+8mmBkaXNwYXRjaCA9IChvcHRpb25zKSA9PiBhZGFwdGVyQ2FsbC5zdHJlYW0ob3B0aW9ucylg77yJ77yMCiAqICoq5LuO5LiN55u05o6l6LCD55So6aG25bGCIGBhZGFwdGVyLnN0cmVhbWAqKuOAguW9k+aXtuiusOi0puS5i+aJgOS7peeUn+aViO+8jOWFqOmdoOWQhOmAgumFjeWZqOeahAogKiBgcHJlcGFyZUNhbGxgIOaBsOWlveWGmeaIkCBgc3RyZWFtOiAobykgPT4gdGhpcy5zdHJlYW0obylg44CB5LiUIGB0aGlzYCDokL3lnKggUHJveHkg5LiKCiAqIOKAlOKAlCDkuIDmnaEqKumakOW8j+S+nei1lioq77ya6aG65bqP5YaZ5Y+N77yI5oiW5Lu75LiA6YCC6YWN5Zmo5pS55oiQ6Zet5YyF5byV55So77yJ5bCxKirpnZnpu5jlpLHmlYgqKuOAggogKgogKiDih5Ig546w5beyKirmmL7lvI/ljIXoo4UgYHByZXBhcmVDYWxsYCDov5Tlm57nmoQgYGNhbGwuc3RyZWFtYCoq77yI6KeBCiAqIGB3cmFwQWRhcHRlcldpdGhUb2tlbkxlZGdlcmAg55qE5rOo6YeK77yJ77yM5Zug5q2kKirkuKTnp43pobrluo/pg73og73orrDotKYqKu+8jOS4jeWGjeS+nei1lgogKiBgdGhpc2Ag57uR5a6a6ZO+44CC6aG65bqP5LuN5L+d5oyB44CM6K6w6LSm5Zyo5YaF44CN5Y+q5piv5Li65LqG5LiO5pei5pyJ5rOo6YeKL+a1i+ivleS4gOiHtOOAggogKgogKiDimqDvuI8g5ZCM5qC55Zug55qE5pei5pyJ5pWZ6K6t6KeBIGBzcmMvZGVhZC1tb2RlbC1zdG9yZS50c2DvvJrlj6rljIUgYHN0cmVhbWAg5Lya6K6p5YyF6KOFCiAqICoq5Zyo55Sf5Lqn546v5aKD5a6M5YWo5LiN55Sf5pWIKirvvIjljZXmtYvljbTlhajnu7/vvIzlm6DkuLrnm7TmjqXosIPkuoYgYHByb3h5LnN0cmVhbWDvvInjgIIKICogKirpgJrnlKjmiYvms5XvvJrliKvpl67jgIzlk6rkuKrmiJDlkZjooqvljIXkuobjgI3vvIzljrsgYG5vZGVfbW9kdWxlc2Ag6K+75raI6LS56ICF55qE55yf5a6e6LCD55So6ZO+44CCKioKICoKICog5Zue5b2S55So5L6L77yaYHRlc3RzL3VuaXQvdG9rZW4tbGVkZ2VyLXdpcmluZy5zcGVjLnRzYCDnmoTjgIzkuKTlsYLljIXoo4XnmoTltYzlpZfpobrluo/jgI3mrrUKICrvvIjmjIkgZHNoLWxsbSDnmoQgYHByZXBhcmVDYWxsIOKGkiBjYWxsLnN0cmVhbWAg55yf5a6e6Lev5b6E6amx5Yqo77yM5ZCr6Zet5YyF5byP6YCC6YWN5Zmo55So5L6L77yJ44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gcmVnaXN0ZXJBZGFwdGVySWRlbXBvdGVudCgKICBsbG06IEFkYXB0ZXJSZWdpc3RlclRhcmdldCwKICBwcm92aWRlcnM6IHJlYWRvbmx5IHN0cmluZ1tdLAogIGFkYXB0ZXI6IHVua25vd24sCiAgd2Fybj86IChtZXNzYWdlOiBzdHJpbmcpID0+IHZvaWQsCik6IHVua25vd24gewogIC8vIOKaoO+4jyDpobrluo/or63kuYnvvIjop4Hlh73mlbAgZG9j77yJ77yaKirorrDotKblnKjlhoXjgIHliZTpmaTlnKjlpJYqKuOAggogIC8vICAgIOWJlOmZpCBQcm94eSDosIPnlKggcHJlcGFyZUNhbGwg5pe2IHRoaXMg57uR5Yiw5a6D5YyF552A55qE6K6w6LSmIFByb3h577yMCiAgLy8gICAg5LqO5pivIHRoaXMuc3RyZWFtIOWRveS4reiusOi0pumZt+mYse+8m+WPjei/h+adpeWImSB0aGlzIOiQveWIsOijuOmAgumFjeWZqOOAgeiusOi0puiiq+e7lei/h+OAggogIGxldCB0YXJnZXQgPSB3cmFwQWRhcHRlcldpdGhUb2tlbkxlZGdlcihwcm92aWRlcnMsIGFkYXB0ZXIgYXMgb2JqZWN0KQogIGlmICh0eXBlb2YgYWRhcHRlciA9PT0gJ29iamVjdCcgJiYgYWRhcHRlciAhPT0gbnVsbCkgewogICAgdHJ5IHsKICAgICAgdGFyZ2V0ID0gd2l0aERlYWRNb2RlbFBydW5pbmcocHJvdmlkZXJzLCB0YXJnZXQpCiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICB3YXJuPy4oYFtsbG0tcmVnaXN0ZXJdIOW3suWkseaViOaooeWei+WJlOmZpOWMheijheWksei0pe+8jOS9v+eUqOWOn+mAgumFjeWZqDogJHtTdHJpbmcoZXJyb3IpfWApCiAgICB9CiAgfQogIHRyeSB7CiAgICByZXR1cm4gbGxtLnJlZ2lzdGVyQWRhcHRlcihwcm92aWRlcnMsIHRhcmdldCkKICB9IGNhdGNoIChlcnJvcikgewogICAgaWYgKCFpc0R1cGxpY2F0ZVJlZ2lzdHJhdGlvbkVycm9yKGVycm9yKSkgdGhyb3cgZXJyb3IKICAgIHdhcm4/LigKICAgICAgYFtsbG0tcmVnaXN0ZXJdIGFkYXB0ZXIgZm9yICR7cHJvdmlkZXJzLm1hcCgocCkgPT4gYCIke3B9ImApLmpvaW4oJywgJyl9IGAKICAgICAgKyAn5bey5rOo5YaM77yI5o+S5Lu2IGZpYmVyIOmHjeWQr+ernuaAge+8ie+8jOS/neeVmeeOsOaciei3r+eUseW5tui3s+i/h+acrOasoeazqOWGjCcsCiAgICApCiAgICByZXR1cm4gdW5kZWZpbmVkCiAgfQp9Cg==
+/**
+ * `ctx.llm` 适配器注册的**重启幂等**包装。
+ *
+ * ## ⚠ 为什么需要（真实故障，2026-09-30 合并 master 后）
+ *
+ * 合并当晚 web profile 的插件树激活失败，**整个 Channel Pack RPC 不可用**
+ *（所有 provider 面板 404）：
+ *
+ * ```
+ * LlmError: configurable provider "minimax" is already declared
+ *   at registerConfigurableProviders (…/dsh-llm/lib/index.js:1937)
+ *   at registerMinimaxLlm (lib/minimax-adapter.js:352)
+ *   at new apply (lib/index.js:920)
+ * ```
+ *
+ * ## 根因（cordis + dsh-llm 的生命周期交互）
+ *
+ * `ctx.llm.registerAdapter()`（以及当时的 `registerConfigurableProviders()`）内部都是
+ * `this.ctx.effect(…)` —— **effect 挂在 llm 服务的 ctx 上**（`super(ctx,'llm')`
+ * 的那个），其生命周期绑定**宿主根 zone**。而插件 apply 里注册的**其它**资源
+ * 挂在插件 fiber 上。当宿主在启动过程中**重启插件 fiber**（config/patch 应用
+ * 时序），新 fiber 的同步 apply 与旧 fiber 的异步 dispose（cordis 1077 行：
+ * `return async () => {…}`）**交错执行**：
+ *
+ * - 新 apply 逐个注册 provider —— 每个都调 `directory.has()` 检查；
+ * - 旧 dispose **异步地**逐个清理 —— 两者在 `directory` 这个 Map 上赛跑。
+ *
+ * 赛跑的**确定性结果**取决于 Map 的插入/删除顺序与两边步调 —— 实测稳定撞在
+ * 序列后段的 `minimax`（它紧邻合并新增的 zcode，注册时间最长，给异步 dispose
+ * 留下了追上来的窗口）。既有 10 个 provider 从没撞过，是因为它们的注册序更靠前、
+ * dispose 追不上；minimax 是**第 11 个**，恰好越过了临界点。
+ *
+ * ## 修复语义
+ *
+ * `an adapter for provider … is already declared` 意味着「**同名的注册已存在**」。
+ * 在重启场景下那是**上一轮同一个插件的注册**（同一代码）—— 保留它、跳过本次提交
+ * 是**语义等价**的：路由同样指向等价的实现。
+ *
+ * ⚠ 这**不是**吞错误：非重复类失败照常抛出（配置错等必须暴露）。
+ * 也没有用「先查 directory 再注册」——查与注册之间存在同样的竞态窗口，
+ * 只有 try/catch 能把检查与提交做成原子。
+ *
+ * ## ⚠ configurable provider 声明已**刻意停用**（2026-10-01，用户要求）
+ *
+ * **机制**（依据 `dsh-client-ui-settings-models` 的产物源码）：
+ * - 该页的行**只**来自 `ctx.llm.registerConfigurableProviders()` 声明的目录
+ *   （`joinProviderDirectory()`：声明过的进目录行，未声明的存活路由只进模型选择器）；
+ * - 「已配置」的判据是 `namespace 存在 && (settingsPath.length === 0 ||
+ *   schema.getPath(namespace.value, settingsPath) !== undefined)`（`configured`）；
+ *   本插件传的 `settingsPath: []` 使该条件**恒真** —— 于是它们不是「待设置卡片」，
+ *   而是十二行常驻的已配置行，永远无法从页面上消失。
+ *
+ * **代价评估**（均在 DSH 0.2.0-rc.2 的打包产物里逐条核对）：
+ * - **模型选择器不受影响**：未声明的存活路由在各选择器中仍然可见（dsh-llm 文档明示）；
+ * - **首次运行引导不受影响**：`providerUsable()` 对「没有 settings 地址的活跃路由」
+ *   返回 true，故不会因此重新弹出官方 DeepSeek 凭据步骤；
+ * - `dsh-api-session-controller` 的 `hasProviderApiKey` 扫的是各 provider profile 的
+ *   `apiKeyEnv`，本插件的 namespace 里没有该字段，本就恒为 false。
+ *
+ * **因此**：各 adapter 的 `registerXxxLlm` 只调 {@link registerAdapterIdempotent} 注册
+ * 路由，**不再**声明可配置 provider。**恢复方式**：从 git 历史取回本文件的旧版本
+ *（含 `registerConfigurableProvidersIdempotent`），在十个 adapter 的 `registerXxxLlm`
+ * 里恢复 `ctx.llm.registerConfigurableProviders([...])` 声明块，并恢复
+ * `settingsNamespaceFor()` 的调用 —— 该函数与 `ownEntryId` 仍保留在
+ * `settings-compat.ts` 中（当前无调用方）。
+ */
+
+import { withDeadModelPruning } from './dead-model-store.js'
+
+/**
+ * 缺少厂商视觉计价协议时的同步估算。
+ *
+ * 与宿主 `src/adapter.js` 的同名常量保持一致；渠道包不能从那里 import ——
+ * 那会把 adapter、aggregate、providers 和整个宿主依赖图一起打进 `pack.js`，
+ * 而这里只需要一个十行的兜底对象。
+ */
+const FALLBACK_IMAGE_PRICING = Object.freeze({
+  /** @param {readonly { offloaded?: boolean }[]} images */
+  priceImages(images: readonly { offloaded?: boolean }[]) {
+    return images.map(image => image.offloaded === true
+      ? { visualTokens: 0, text: '[image omitted]' }
+      : { visualTokens: 1024, text: '[image]' })
+  },
+})
+
+/** dsh-llm 对「configurable provider 已存在」抛的 code。**当前仅作防御**保留。 */
+const DUPLICATE_DIRECTORY = 'DUPLICATE_DIRECTORY'
+
+/**
+ * 判断一个 LlmError 是否为「同名注册已存在」。
+ *
+ * ⚠ 判据**必须**含错误码 **或** 文案：dsh-llm 对 adapter 重复的抛错
+ *（`an adapter for provider "x" is already declared`）用的不是
+ * DUPLICATE_DIRECTORY 码，且不同 dsh 版本的码可能微调 —— 文案兜底保证
+ * 跨版本行为一致。⚠ 只匹配「already declared / already registered」这类
+ * 精确语义，不碰泛词（否则会把真实配置错误吞掉）。
+ */
+function isDuplicateRegistrationError(error: unknown): boolean {
+  if (typeof error !== 'object' || error === null) return false
+  const code = (error as { code?: unknown }).code
+  if (code === DUPLICATE_DIRECTORY) return true
+  const message = (error as { message?: unknown }).message
+  if (typeof message !== 'string') return false
+  return /already declared|already registered|is already (?:a|an) adapter/.test(message)
+}
+
+/**
+ * configurable provider 目录项的入参（透传 dsh-llm 契约）。
+ *
+ * ⚠ 本插件**当前不再产生**这类注册（见模块头），保留该类型只是为了让
+ * {@link AdapterRegisterTarget} 如实描述 dsh-llm 的接口形状。
+ */
+export interface ConfigurableProviderEntry {
+  provider: string
+  displayName: string
+  settingsNs: string
+  settingsPath: readonly string[]
+}
+
+/** {@link registerAdapterIdempotent} 的入参（透传 dsh-llm 契约）。 */
+export interface AdapterRegisterTarget {
+  registerConfigurableProviders(entries: readonly ConfigurableProviderEntry[]): unknown
+  registerAdapter(providers: readonly string[], adapter: unknown): unknown
+}
+
+import { recordTokenUsage, peekLedgerAccount } from './token-ledger.js'
+import { channelOfOptions } from './channel-marker.js'
+
+/**
+ * dsh-llm 对 adapter 的最小形状契约；流式记账和缺失视觉计价在注册边界补齐。
+ */
+export interface StreamCapableAdapter {
+  stream(options: never): AsyncIterable<unknown>
+  [key: string]: unknown
+}
+
+/**
+ * 把适配器包上 **Token 记账**（issue「本地 Token 计数」第 1 期的单点接入）。
+ *
+ * ## 为什么要在这里包（而不是改 13 个适配器）
+ *
+ * 全部 provider 的注册都收敛到 {@link registerAdapterIdempotent} —— 在它内部
+ * 包一层，一处代码覆盖全仓库，且**完全不碰各适配器的推理路径**。包装只做三件事：
+ *
+ * 1. 透传 `stream()` 产出的**每一个** chunk（逐帧 `yield`，不改内容、不改顺序）；
+ * 2. 捕获 `type:'usage'` 的 chunk 写账本（usageReported = true）；
+ * 3. 捕获抛错写账本（usageReported = false + error），然后**原样再抛**——
+ *    记账绝不吞错、也绝不反噬推理（`recordTokenUsage` 自身也不抛）。
+ *
+ * ## 渠道判定
+ *
+ * `options` 上带网关的 `GATEWAY_CHANNEL_MARK`（`src/openai-gateway/channel.ts`
+ * 打标）→ `gateway`，否则 `direct`。打标丢失只会保守记成 direct，不会错账
+ * （见 channel.ts 模块头的退化分析）。
+ *
+ * ## provider / model 的取值
+ *
+ * - provider：注册时的 `providers[]`（路由名，与 UI 的 provider 一致）；
+ * - model：`options.model`（wire 口径）。
+ *
+ * ## ⚠️ 为什么用 Proxy 而不是 `{ ...adapter }` 展开（真实缺陷，写完即被测试抓住）
+ *
+ * 适配器是 **class 实例**，`providerInfo` / `listModels` / `resolveModel` 等
+ * 方法都在**原型**上。对象展开只拷贝自有可枚举属性 —— 实例字段会留下，
+ * 但全部原型方法会被丢掉，于是 `listModels()` 变成 "not a function"，
+ * Channel Pack 的模型目录整体失效。`Proxy` 的 get 陷阱把**一切属性访问**转给
+ * 原适配器（含原型链），只有 `stream` 被截获替换 —— 语义是「同一个适配器，
+ * 换了个带记账的 stream」，而不是「拷贝了一个看起来像的」。
+ *
+ * ⚠️ **重复注册分支不包**：重启竞态时保留的是**上一轮已包装的路由**（同一代码），
+ * 对它再包一层只会造成双记。`try` 分支（新注册）才包装。
+ */
+export function wrapAdapterWithTokenLedger<T extends object>(providers: readonly string[], adapter: T): T {
+  const provider = providers[0] ?? ''
+  /**
+   * 把一次流式调用包上记账（顶层 `stream` 与 `prepareCall` 返回的 `call.stream`
+   * 共用同一实现，口径才不会分叉）。
+   */
+  const accountingStream = (options: unknown, open: () => AsyncIterable<unknown>): AsyncIterable<unknown> => {
+    const channel = channelOfOptions(options)
+    const model = String((options as { model?: unknown })?.model ?? '').slice(0, 160)
+    return recordThroughStream(open, { channel, provider, model, startedAt: Date.now() })
+  }
+
+  return new Proxy(adapter, {
+    get(target, prop) {
+      if (prop === 'imageRequestPricing') {
+        return (provider: string, model: string) => {
+          const original = Reflect.get(target, prop, target) as unknown
+          // 保留厂商已提供的同步计价；原对象作为 this，兼容适配器私有字段。
+          const pricing = typeof original === 'function' ? original.call(target, provider, model) : undefined
+          return pricing ?? FALLBACK_IMAGE_PRICING
+        }
+      }
+      if (prop === 'stream') {
+        // ⚠️ `this` 必须绑回**原适配器**（target 而不是 proxy）：真实适配器的
+        // 私有字段（`#field`）对 proxy 的 this 不可见，绑 proxy 会抛 TypeError。
+        return (options: never) => accountingStream(
+          options,
+          () => (target as unknown as StreamCapableAdapter).stream.call(target, options) as AsyncIterable<unknown>,
+        )
+      }
+      /**
+       * ⚠️⚠️ **必须同时包装 `prepareCall` 返回的 `call.stream`**（真实缺陷，2026-10-06）。
+       *
+       * **生产路径只走这里**：dsh-llm 的 `adapterStream` 用
+       * `adapter.prepareCall(...)` 拿到的 `adapterCall.stream(options)` 派发
+       *（`node_modules/@deepseek-ai/dsh-llm/lib/index.js`：
+       * `dispatch = (options) => adapterCall.stream(options)`），
+       * **从不直接调用顶层 `adapter.stream`**。
+       *
+       * 早先只拦顶层 `stream` 时，记账之所以「碰巧」生效，全靠各适配器的
+       * `prepareCall` 恰好写成转发形式 `stream: (o) => this.stream(o)`，且调用方
+       * 经 Proxy 取 `prepareCall` 时 `this` 落在 Proxy 上 —— 这是一条**隐式依赖**：
+       * 任何适配器改成持有闭包引用（或在包装层用 `.bind(原对象)`）就会**静默失效**
+       * （请求照常、账本永远为空）。已实测：闭包式 prepareCall 下记账 = 0 条。
+       *
+       * ⇒ 显式包装返回的 `call.stream`，与顶层 `stream` **共用同一实现**（保证
+       * 口径一致），不再依赖 `this` 的绑定链。
+       * 同一根因的既有教训见 `src/dead-model-store.ts`（PR !66 复审）。
+       */
+      if (prop === 'prepareCall') {
+        const original = Reflect.get(target, prop, target) as unknown
+        if (typeof original !== 'function') return original
+        return async (...args: unknown[]): Promise<unknown> => {
+          const call = await (original as (...a: unknown[]) => Promise<unknown>).apply(target, args)
+          if (call === null || typeof call !== 'object') return call
+          const inner = (call as { stream?: unknown }).stream
+          if (typeof inner !== 'function') return call
+          return {
+            ...(call as object),
+            // ⚠️ 只包 `stream` 这一个字段，其余（modelInfo 等）原样透传。
+            stream: (options: unknown) => accountingStream(
+              options,
+              () => (inner as (o: unknown) => AsyncIterable<unknown>).call(target, options),
+            ),
+          }
+        }
+      }
+      return Reflect.get(target, prop, target)
+    },
+  })
+}
+
+/**
+ * 包住一次流式调用的**记账骨架**（与 {@link wrapAdapterWithTokenLedger} 配套）。
+ *
+ * 独立成函数是为了能用假适配器做行为单测（不必起真实 provider）。
+ *
+ * 语义：
+ * - 正常结束且没等到 usage ⇒ 记 `usageReported: false`（显示 `—` 不显示 0）；
+ * - 流内出现过 usage（哪怕 0 token）⇒ 记 `usageReported: true`；
+ * - 抛错 ⇒ 记失败行后**原样再抛**（记账不吞错）；
+ * - `finally` 兜底记 `durationMs`（cancel/提前 return 也算一笔）。
+ */
+export async function* recordThroughStream(
+  openStream: () => AsyncIterable<unknown>,
+  meta: { channel: 'direct' | 'gateway'; provider: string; model: string; startedAt: number },
+): AsyncIterable<unknown> {
+  let usageReported = false
+  let inputTokens = 0
+  let outputTokens = 0
+  let cacheReadTokens: number | undefined
+  let cacheWriteTokens: number | undefined
+  let reasoningTokens: number | undefined
+  /**
+   * **首个内容块耗时**（第 3 期）：收到任何一块（含思考增量）的时刻 − 发起。
+   * 0 = 还没有任何块。口径与 `cline-request-log.ttftMs` 一致 —— 用户口中的
+   * 「首字用时」。**必须在收块时测量**：包装层是唯一同时知道「发起时刻」与
+   * 「每块到达时刻」的位置（各适配器内部没有统一的测量点）。
+   */
+  let ttftMs = 0
+  /**
+   * 账号归属（第 2 期）：**usage 帧到达时**从回报表读取（彼时凭据必然已
+   * 解析 —— `resolveCredential` / 池查询先于任何 SSE 帧）。流开始前读取
+   * 会拿到「上一笔请求的账号」（生成器懒执行的时序陷阱），在 usage 帧
+   * 时读才是「本笔请求已解析出凭据」的时刻。精度边界见
+   * `token-ledger.ts` 的 `reportedAccounts` 注释。
+   */
+  let accountId = ''
+  let failure: string | undefined
+  try {
+    for await (const chunk of openStream()) {
+      // 首块计时：任何 chunk（思考/正文/工具调用都算「模型开始说话」）。
+      // ⚠️ 必须在具体类型判断**之前**：漏块会让「只有思考增量的慢启动」被记成 0。
+      if (ttftMs === 0) ttftMs = Date.now() - meta.startedAt
+      if (
+        typeof chunk === 'object' && chunk !== null
+        && (chunk as { type?: unknown }).type === 'usage'
+      ) {
+        // dsh-llm 契约：usage chunk 的形状 { type:'usage', usage: TokenUsage }。
+        const usage = (chunk as { usage?: Record<string, unknown> }).usage
+        if (typeof usage === 'object' && usage !== null) {
+          usageReported = true
+          inputTokens = Number(usage.inputTokens)
+          outputTokens = Number(usage.outputTokens)
+          if (Number(usage.cacheReadTokens) > 0) cacheReadTokens = Number(usage.cacheReadTokens)
+          if (Number(usage.cacheWriteTokens) > 0) cacheWriteTokens = Number(usage.cacheWriteTokens)
+          if (Number(usage.reasoningTokens) > 0) reasoningTokens = Number(usage.reasoningTokens)
+          if (accountId === '') accountId = peekLedgerAccount(meta.provider)
+        }
+      }
+      yield chunk
+    }
+  } catch (error) {
+    failure = error instanceof Error ? error.message : String(error)
+    throw error
+  } finally {
+    // ⚠️ finally 里记账（而不是成功分支）：cancel / 提前 return / 抛错都必须落账。
+    // durationMs 用「现在 − 发起」：成功与失败同口径，就是请求全程耗时。
+    // 账号兜底：失败请求可能没等到 usage 帧（彼时才读账号）——失败行的
+    // 归属退回「最后一次解析出的账号」，比留空有用（排查「哪个号挂了」）。
+    if (accountId === '') accountId = peekLedgerAccount(meta.provider)
+    recordTokenUsage({
+      channel: meta.channel,
+      provider: meta.provider,
+      model: meta.model,
+      ...(accountId.length > 0 ? { accountId } : {}),
+      usageReported,
+      inputTokens,
+      outputTokens,
+      ...(cacheReadTokens !== undefined ? { cacheReadTokens } : {}),
+      ...(cacheWriteTokens !== undefined ? { cacheWriteTokens } : {}),
+      ...(reasoningTokens !== undefined ? { reasoningTokens } : {}),
+      // 首字用时（0 = 无任何块 → recordTokenUsage 内省略该字段）
+      ...(ttftMs > 0 ? { ttftMs } : {}),
+      durationMs: Date.now() - meta.startedAt,
+      ...(failure !== undefined ? { error: failure } : {}),
+    })
+  }
+}
+
+/**
+ * 幂等版的 `ctx.llm.registerAdapter`。
+ *
+ * ⚠ 重复场景下的行为：保留现有 adapter 路由（重启竞态，见模块头）。
+ * ⚠ 返回 dsh-llm 的 handle（含 `.replace()`）——重复分支没有 handle 可还，
+ * 返回 `undefined`；调用方若需要 replace 能力应保存成功路径的返回值。
+ *
+ * ## 顺带做 Token 记账包装
+ *
+ * ⚠ 成功路径注册的是**记账包装**（`wrapAdapterWithTokenLedger`），重复分支
+ * **不再包一层**（上一轮已是包装后的路由，再包会双记）。
+ *
+ * ## 顺带做「已失效模型」剔除包装
+ *
+ * 本函数是**全部适配器**的唯一注册入口，故在这里统一包装，避免十四个
+ * `registerXxxLlm` 各写一遍（见 `dead-model-store.ts` 模块头：为什么不能改用
+ * 「远端目录比对」，以及为什么判据必须是**阳性证据**）。
+ *
+ * ⚠ 包装失败**不阻断注册** —— 它只是显示层的收敛，回退到原适配器即可，
+ * 不能因为它挂掉导致整个 provider 起不来。
+ *
+ * ## ⚠ 两层包装的顺序（曾一度是语义性的，现已不敏感）
+ *
+ * 当前顺序是 **记账在内、剔除在外**：
+ *
+ * ```ts
+ * withDeadModelPruning(providers, wrapAdapterWithTokenLedger(providers, adapter))
+ * ```
+ *
+ * **历史**（值得记住，因为它是一类极易复发的缺陷）：`wrapAdapterWithTokenLedger`
+ * 早先**只拦顶层 `stream`**，而 dsh-llm 的 `adapterStream` 走的是
+ * `adapter.prepareCall(...)` 返回的 `adapterCall.stream(options)`
+ *（`dsh-llm/lib/index.js`：`dispatch = (options) => adapterCall.stream(options)`），
+ * **从不直接调用顶层 `adapter.stream`**。当时记账之所以生效，全靠各适配器的
+ * `prepareCall` 恰好写成 `stream: (o) => this.stream(o)`、且 `this` 落在 Proxy 上
+ * —— 一条**隐式依赖**：顺序写反（或任一适配器改成闭包引用）就**静默失效**。
+ *
+ * ⇒ 现已**显式包装 `prepareCall` 返回的 `call.stream`**（见
+ * `wrapAdapterWithTokenLedger` 的注释），因此**两种顺序都能记账**，不再依赖
+ * `this` 绑定链。顺序仍保持「记账在内」只是为了与既有注释/测试一致。
+ *
+ * ⚠️ 同根因的既有教训见 `src/dead-model-store.ts`：只包 `stream` 会让包装
+ * **在生产环境完全不生效**（单测却全绿，因为直接调了 `proxy.stream`）。
+ * **通用手法：别问「哪个成员被包了」，去 `node_modules` 读消费者的真实调用链。**
+ *
+ * 回归用例：`tests/unit/token-ledger-wiring.spec.ts` 的「两层包装的嵌套顺序」段
+ *（按 dsh-llm 的 `prepareCall → call.stream` 真实路径驱动，含闭包式适配器用例）。
+ */
+export function registerAdapterIdempotent(
+  llm: AdapterRegisterTarget,
+  providers: readonly string[],
+  adapter: unknown,
+  warn?: (message: string) => void,
+): unknown {
+  // ⚠️ 顺序语义（见函数 doc）：**记账在内、剔除在外**。
+  //    剔除 Proxy 调用 prepareCall 时 this 绑到它包着的记账 Proxy，
+  //    于是 this.stream 命中记账陷阱；反过来则 this 落到裸适配器、记账被绕过。
+  let target = wrapAdapterWithTokenLedger(providers, adapter as object)
+  if (typeof adapter === 'object' && adapter !== null) {
+    try {
+      target = withDeadModelPruning(providers, target)
+    } catch (error) {
+      warn?.(`[llm-register] 已失效模型剔除包装失败，使用原适配器: ${String(error)}`)
+    }
+  }
+  try {
+    return llm.registerAdapter(providers, target)
+  } catch (error) {
+    if (!isDuplicateRegistrationError(error)) throw error
+    warn?.(
+      `[llm-register] adapter for ${providers.map((p) => `"${p}"`).join(', ')} `
+      + '已注册（插件 fiber 重启竞态），保留现有路由并跳过本次注册',
+    )
+    return undefined
+  }
+}

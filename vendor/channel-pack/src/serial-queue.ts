@@ -1,1 +1,140 @@
-LyoqCiAqICoq5Liy6KGM6Zif5YiXKirvvJrkv53or4HjgIzlkIzkuIDml7bliLvlj6rmnInkuIDkuKrku7vliqHlnKjot5HjgI3vvIzlhbbkvZnmjpLpmJ/jgIIKICoKICogIyMg5Li65LuA5LmI6ZyA6KaB77yI5a+56b2Q5a6Y5pa5IFpDb2RlIOeahOaKpOagj++8jDIwMjYtMTAtMDHvvIkKICoKICog5a6Y5pa56Zet5rqQ54mIIGBhcHAuYXNhcmAg55qE5riy5p+T5bGC5Lqn54mp6YeM77yMY2FwdGNoYSDkuqflh7oqKuiiq+S4gOS4quWFqOWxgCBwcm9taXNlIOmTvgogKiDkuLLotbfmnaUqKu+8iGBvdXQvcmVuZGVyZXIvYXNzZXRzL3N0eWxlcy0qLmpzYO+8jDUuOE1C77yJ77yaCiAqCiAqIGBgYGpzCiAqIGxldCB3bm4gPSBQcm9taXNlLnJlc29sdmUoKQogKiBhc3luYyBmdW5jdGlvbiBqbm4oZSwgdCwgbikgewogKiAgIGNvbnN0IHIgPSB3bm4sIGkgPSDigKYKICogICB3bm4gPSByLnRoZW4oKCkgPT4gYSkgICAgICAgIC8vIOKGkCDmjqXlnKjkuIrkuIDkuKrkuYvlkI4KICogICB0cnkgeyDigKYgYXdhaXQgdCgpIH0gZmluYWxseSB7IGkoKSB9CiAqIH0KICogLy8g5pel5b+X77yaYFtjYXB0Y2hhXSB6Y29kZS1wbGFuIHZlcmlmaWNhdGlvbiBxdWV1ZSBzbG90IGFjcXVpcmVkYAogKiBgYGAKICoKICog5Lmf5bCx5piv6K+077yaKirlrpjmlrnmr4/or7fmsYLkuqfkuIDkuKogY2FwdGNoYe+8jOS9huS4peagvOS4suihjCoq4oCU4oCU5ZCM5LiA5Yi75Y+q5pyJ5LiA5Liq5Zyo5Lqn44CCCiAqCiAqICMjIOaIkeS7rOe8uuWug+eahOWQjuaenO+8iOWunua1i+ivgeaNru+8iQogKgogKiBgc2Vzc2lvbi1lY2VkMDFlZGAg6YeM6aKd5bqm6ICX5bC95ZCO6L+e57utIDEyIOasoeWksei0peOAgeavj+asoemHjeivlemDvemHjeaWsCBtaW50IOS4gOS4qgogKiBjYXB0Y2hh77yINiDor7fmsYIgw5cgMiB0dXJu77yJ44CC6ICMIERTSCDkvJrlubblj5Hlj5Hor7fmsYLvvIjkuLvlm57lpI0gKyDmoIfpopjnlJ/miJAgKyDljovnvKnvvInvvIwKICog5q+P5Liq6YO954us56uLIG1pbnQg4oCU4oCUIOWPoOWKoOmYv+mHjOS6keeahOOAjCoq5ZCM6K6+5aSH5q+P5bCP5pe2IDE1MCDmrKEqKuOAjem7mOiupOmYiOWAvAogKu+8iOWumOaWueaWh+ahoyBRMjEg5LiO6Ieq5a6a5LmJ562W55Wl6aG156Gu6K6k77yJ77yM5pKe5LiK6ZmQ5pivKirlpKfmpoLnjocqKuiAjOmdnuWBtueEtuOAggogKgogKiAjIyDkuI4gYG1vZGVsLWdhdGUudHNgIOeahOWFs+ezuwogKgogKiBgTW9kZWxHYXRlYCDlhoXpg6jlt7Lnu4/mnInkuIDku73lkIzmoLfnmoTjgIzlsL7lt7TmjIfpkojjgI3pgLvovpHvvIjnlKjkuo7kuIrmuLjlj5Hovabpl7TpmpTvvInjgIIKICog5pys57G75oqK5a6D5oq95oiQKirlj6/lpI3nlKjnmoTljp/or60qKu+8jOS+myBjYXB0Y2hhIOS+p+S9v+eUqCDigJTigJQg5Lik5aSE55qE6K+t5LmJ55u45ZCMCiAqIO+8iOWFiOadpeWFiOacjeWKoeOAgeWksei0peS5n+imgeaUvuihjOS4i+S4gOS4qu+8ie+8jOS9hioq5LqS5LiN6Zi75aGeKirvvIjkuIrmuLjor7fmsYLmjpLpmJ/ml7bkuI3or6UKICog5Y2h5L2PIGNhcHRjaGEg5Lqn5Ye677yM5Y+N5LmL5Lqm54S277yJ44CCCiAqLwoKLyoqIOS4reaWreaXtuaKm+WHuueahOmUmeivr++8iOiwg+eUqOaWueaNruexu+Wei+ivhuWIq++8jOmBv+WFjeivr+W9k+aIkOS4muWKoeWksei0pe+8ieOAgiAqLwpleHBvcnQgY2xhc3MgUXVldWVBYm9ydGVkRXJyb3IgZXh0ZW5kcyBFcnJvciB7CiAgY29uc3RydWN0b3IobWVzc2FnZSA9ICfnrYnlvoXpmJ/liJfmnJ/pl7Tor7fmsYLlt7Llj5bmtognKSB7CiAgICBzdXBlcihtZXNzYWdlKQogICAgdGhpcy5uYW1lID0gJ1F1ZXVlQWJvcnRlZEVycm9yJwogIH0KfQoKLyoqIOmYn+WIl+e7n+iuoe+8iOiviuaWreeUqO+8ieOAgiAqLwpleHBvcnQgaW50ZXJmYWNlIFNlcmlhbFF1ZXVlU3RhdHMgewogIC8qKiDlvZPliY3mjpLpmJ/kuK3nmoTku7vliqHmlbDvvIjkuI3lkKvmraPlnKjot5HnmoTvvInjgIIgKi8KICBwZW5kaW5nOiBudW1iZXIKICAvKiog57Sv6K6h5omn6KGM6L+H55qE5Lu75Yqh5pWw44CCICovCiAgY29tcGxldGVkOiBudW1iZXIKfQoKLyoqIOaehOmAoOmAiemhueOAgiAqLwpleHBvcnQgaW50ZXJmYWNlIFNlcmlhbFF1ZXVlT3B0aW9ucyB7CiAgLyoqIOaYr+WQpuWQr+eUqOS4suihjO+8iGZhbHNlID0g55u05o6l5omn6KGM77yM55So5LqO5LiA6ZSu5Zue5Yiw5byV5YWl5YmN6KGM5Li677yJ44CCICovCiAgZW5hYmxlZD86IGJvb2xlYW4KICAvKiog5Y+W5b2T5YmN5pe25Yi777yI5rOo5YWl5Lul5L6/5Y2V5rWL77yJ44CCICovCiAgbm93PzogKCkgPT4gbnVtYmVyCn0KCi8qKgogKiDlhYjmnaXlhYjmnI3liqHnmoTkuLLooYzpmJ/liJfvvIgqKuWFrOW5syoq77ya5oyJ6LCD55So6aG65bqP77yM5LiN5piv5oyJ5a6M5oiQ6aG65bqP5oqi77yJ44CCCiAqCiAqIOKaoCAqKuWksei0peS5n+W/hemhu+aUvuihjOS4i+S4gOS4qioq77yaYHJ1bigpYCDnmoQgYGZpbmFsbHlgIOaXoOadoeS7tumHiuaUvuWwvuW3tOOAggogKiDlsJHkuoblroPvvIzkuIDkuKrlpLHotKXnmoTku7vliqHkvJrmiormlbTmnaHpmJ/liJcqKuawuOS5heeEiuatuyoqIOKAlOKAlCDov5nkuI7mnKzku5PlupMKICogY2FwdGNoYSDkvqfpgqPmrKEgYHBhZ2VCdXN5YCDmrbvplIHvvIhgQUdFTlRTLm1kYCDorrDov4fvvInmmK/lkIzkuIDnsbvnvLrpmbfjgIIKICovCmV4cG9ydCBjbGFzcyBTZXJpYWxRdWV1ZSB7CiAgcHJpdmF0ZSByZWFkb25seSBlbmFibGVkOiBib29sZWFuCiAgcHJpdmF0ZSB0YWlsOiBQcm9taXNlPHZvaWQ+ID0gUHJvbWlzZS5yZXNvbHZlKCkKICBwcml2YXRlIHBlbmRpbmcgPSAwCiAgcHJpdmF0ZSBjb21wbGV0ZWQgPSAwCgogIGNvbnN0cnVjdG9yKG9wdGlvbnM6IFNlcmlhbFF1ZXVlT3B0aW9ucyA9IHt9KSB7CiAgICB0aGlzLmVuYWJsZWQgPSBvcHRpb25zLmVuYWJsZWQgPz8gdHJ1ZQogIH0KCiAgLyoqIOmYn+WIl+e7n+iuoeOAgiAqLwogIHN0YXRzKCk6IFNlcmlhbFF1ZXVlU3RhdHMgewogICAgcmV0dXJuIHsgcGVuZGluZzogdGhpcy5wZW5kaW5nLCBjb21wbGV0ZWQ6IHRoaXMuY29tcGxldGVkIH0KICB9CgogIC8qKgogICAqIOaOkuWIsOmYn+WwvuW5tuWcqOi9ruWIsOiHquW3seaXtuaJp+ihjCBgdGFzaygpYOOAggogICAqCiAgICogQHBhcmFtIHRhc2sgLSDopoHkuLLooYzmiafooYznmoTku7vliqHjgIIKICAgKiBAcGFyYW0gb3B0aW9ucy5zaWduYWwgLSDosIPnlKjmlrnkuK3mlq3kv6Hlj7fvvJsqKuetieW+heacn+mXtCoq5Lit5pat5Lya5oqbCiAgICogICB7QGxpbmsgUXVldWVBYm9ydGVkRXJyb3J977yI5LiN5omn6KGM5Lu75Yqh77yJ44CCCiAgICovCiAgYXN5bmMgcnVuPFQ+KHRhc2s6ICgpID0+IFByb21pc2U8VD4sIG9wdGlvbnM6IHsgc2lnbmFsPzogQWJvcnRTaWduYWwgfSA9IHt9KTogUHJvbWlzZTxUPiB7CiAgICBpZiAoIXRoaXMuZW5hYmxlZCkgcmV0dXJuIGF3YWl0IHRhc2soKQoKICAgIHRoaXMucGVuZGluZyArPSAxCiAgICBjb25zdCBwcmV2aW91cyA9IHRoaXMudGFpbAogICAgbGV0IHJlbGVhc2UhOiAoKSA9PiB2b2lkCiAgICB0aGlzLnRhaWwgPSBuZXcgUHJvbWlzZTx2b2lkPigocmVzb2x2ZSkgPT4gewogICAgICByZWxlYXNlID0gcmVzb2x2ZQogICAgfSkKCiAgICB0cnkgewogICAgICBhd2FpdCB0aGlzLmF3YWl0V2l0aFNpZ25hbChwcmV2aW91cywgb3B0aW9ucy5zaWduYWwpCiAgICAgIHJldHVybiBhd2FpdCB0YXNrKCkKICAgIH0gZmluYWxseSB7CiAgICAgIHRoaXMucGVuZGluZyAtPSAxCiAgICAgIHRoaXMuY29tcGxldGVkICs9IDEKICAgICAgcmVsZWFzZSgpCiAgICB9CiAgfQoKICAvKioKICAgKiDnrYnlvoXliY3kuIDkuKrku7vliqHvvIzkvYYqKuWTjeW6lOW9k+WJjeiwg+eUqOaWueeahOS4reaWrSoq44CCCiAgICoKICAgKiDimqAg5LiN5Yqg6L+Z5LiA5bGC77yM5YmN6Z2i5p+Q5LiqIG1pbnQg5oyC5L2P77yI5L6L5aaC5rWP6KeI5Zmo5YO15q2755u05Yiw6LaF5pe277yJ5Lya6K6pKirlkI7pnaIKICAgKiDlhajpg6gqKuS4gOi1t+W5suetiSDigJTigJQg6ICM44CM562J5b6F5pyf6Ze055qE5Lit5pat5b+F6aG755Sf5pWI44CN5q2j5piv5pys6aG555uu5Zyo5rWB6K+75Y+W5LiOCiAgICogYE1vZGVsR2F0ZWAg5Lik5aSE6YO96Lip6L+H55qE5ZCM5LiA57G75Z2R44CCCiAgICovCiAgcHJpdmF0ZSBhc3luYyBhd2FpdFdpdGhTaWduYWwocHJvbWlzZTogUHJvbWlzZTx2b2lkPiwgc2lnbmFsPzogQWJvcnRTaWduYWwpOiBQcm9taXNlPHZvaWQ+IHsKICAgIGlmIChzaWduYWwgPT09IHVuZGVmaW5lZCkgewogICAgICBhd2FpdCBwcm9taXNlCiAgICAgIHJldHVybgogICAgfQogICAgaWYgKHNpZ25hbC5hYm9ydGVkKSB0aHJvdyBuZXcgUXVldWVBYm9ydGVkRXJyb3IoKQogICAgYXdhaXQgbmV3IFByb21pc2U8dm9pZD4oKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgICBjb25zdCBvbkFib3J0ID0gKCk6IHZvaWQgPT4gewogICAgICAgIHNpZ25hbC5yZW1vdmVFdmVudExpc3RlbmVyKCdhYm9ydCcsIG9uQWJvcnQpCiAgICAgICAgcmVqZWN0KG5ldyBRdWV1ZUFib3J0ZWRFcnJvcigpKQogICAgICB9CiAgICAgIHNpZ25hbC5hZGRFdmVudExpc3RlbmVyKCdhYm9ydCcsIG9uQWJvcnQsIHsgb25jZTogdHJ1ZSB9KQogICAgICB2b2lkIHByb21pc2UudGhlbigKICAgICAgICAoKSA9PiB7CiAgICAgICAgICBzaWduYWwucmVtb3ZlRXZlbnRMaXN0ZW5lcignYWJvcnQnLCBvbkFib3J0KQogICAgICAgICAgcmVzb2x2ZSgpCiAgICAgICAgfSwKICAgICAgICAoZXJyb3I6IHVua25vd24pID0+IHsKICAgICAgICAgIHNpZ25hbC5yZW1vdmVFdmVudExpc3RlbmVyKCdhYm9ydCcsIG9uQWJvcnQpCiAgICAgICAgICByZWplY3QoZXJyb3IgYXMgRXJyb3IpCiAgICAgICAgfSwKICAgICAgKQogICAgfSkKICB9Cn0K
+/**
+ * **串行队列**：保证「同一时刻只有一个任务在跑」，其余排队。
+ *
+ * ## 为什么需要（对齐官方 ZCode 的护栏，2026-10-01）
+ *
+ * 官方闭源版 `app.asar` 的渲染层产物里，captcha 产出**被一个全局 promise 链
+ * 串起来**（`out/renderer/assets/styles-*.js`，5.8MB）：
+ *
+ * ```js
+ * let wnn = Promise.resolve()
+ * async function jnn(e, t, n) {
+ *   const r = wnn, i = …
+ *   wnn = r.then(() => a)        // ← 接在上一个之后
+ *   try { … await t() } finally { i() }
+ * }
+ * // 日志：`[captcha] zcode-plan verification queue slot acquired`
+ * ```
+ *
+ * 也就是说：**官方每请求产一个 captcha，但严格串行**——同一刻只有一个在产。
+ *
+ * ## 我们缺它的后果（实测证据）
+ *
+ * `session-eced01ed` 里额度耗尽后连续 12 次失败、每次重试都重新 mint 一个
+ * captcha（6 请求 × 2 turn）。而 DSH 会并发发请求（主回复 + 标题生成 + 压缩），
+ * 每个都独立 mint —— 叠加阿里云的「**同设备每小时 150 次**」默认阈值
+ *（官方文档 Q21 与自定义策略页确认），撞上限是**大概率**而非偶然。
+ *
+ * ## 与 `model-gate.ts` 的关系
+ *
+ * `ModelGate` 内部已经有一份同样的「尾巴指针」逻辑（用于上游发车间隔）。
+ * 本类把它抽成**可复用的原语**，供 captcha 侧使用 —— 两处的语义相同
+ * （先来先服务、失败也要放行下一个），但**互不阻塞**（上游请求排队时不该
+ * 卡住 captcha 产出，反之亦然）。
+ */
+
+/** 中断时抛出的错误（调用方据类型识别，避免误当成业务失败）。 */
+export class QueueAbortedError extends Error {
+  constructor(message = '等待队列期间请求已取消') {
+    super(message)
+    this.name = 'QueueAbortedError'
+  }
+}
+
+/** 队列统计（诊断用）。 */
+export interface SerialQueueStats {
+  /** 当前排队中的任务数（不含正在跑的）。 */
+  pending: number
+  /** 累计执行过的任务数。 */
+  completed: number
+}
+
+/** 构造选项。 */
+export interface SerialQueueOptions {
+  /** 是否启用串行（false = 直接执行，用于一键回到引入前行为）。 */
+  enabled?: boolean
+  /** 取当前时刻（注入以便单测）。 */
+  now?: () => number
+}
+
+/**
+ * 先来先服务的串行队列（**公平**：按调用顺序，不是按完成顺序抢）。
+ *
+ * ⚠ **失败也必须放行下一个**：`run()` 的 `finally` 无条件释放尾巴。
+ * 少了它，一个失败的任务会把整条队列**永久焊死** —— 这与本仓库
+ * captcha 侧那次 `pageBusy` 死锁（`AGENTS.md` 记过）是同一类缺陷。
+ */
+export class SerialQueue {
+  private readonly enabled: boolean
+  private tail: Promise<void> = Promise.resolve()
+  private pending = 0
+  private completed = 0
+
+  constructor(options: SerialQueueOptions = {}) {
+    this.enabled = options.enabled ?? true
+  }
+
+  /** 队列统计。 */
+  stats(): SerialQueueStats {
+    return { pending: this.pending, completed: this.completed }
+  }
+
+  /**
+   * 排到队尾并在轮到自己时执行 `task()`。
+   *
+   * @param task - 要串行执行的任务。
+   * @param options.signal - 调用方中断信号；**等待期间**中断会抛
+   *   {@link QueueAbortedError}（不执行任务）。
+   */
+  async run<T>(task: () => Promise<T>, options: { signal?: AbortSignal } = {}): Promise<T> {
+    if (!this.enabled) return await task()
+
+    this.pending += 1
+    const previous = this.tail
+    let release!: () => void
+    this.tail = new Promise<void>((resolve) => {
+      release = resolve
+    })
+
+    try {
+      await this.awaitWithSignal(previous, options.signal)
+      return await task()
+    } finally {
+      this.pending -= 1
+      this.completed += 1
+      release()
+    }
+  }
+
+  /**
+   * 等待前一个任务，但**响应当前调用方的中断**。
+   *
+   * ⚠ 不加这一层，前面某个 mint 挂住（例如浏览器僵死直到超时）会让**后面
+   * 全部**一起干等 —— 而「等待期间的中断必须生效」正是本项目在流读取与
+   * `ModelGate` 两处都踩过的同一类坑。
+   */
+  private async awaitWithSignal(promise: Promise<void>, signal?: AbortSignal): Promise<void> {
+    if (signal === undefined) {
+      await promise
+      return
+    }
+    if (signal.aborted) throw new QueueAbortedError()
+    await new Promise<void>((resolve, reject) => {
+      const onAbort = (): void => {
+        signal.removeEventListener('abort', onAbort)
+        reject(new QueueAbortedError())
+      }
+      signal.addEventListener('abort', onAbort, { once: true })
+      void promise.then(
+        () => {
+          signal.removeEventListener('abort', onAbort)
+          resolve()
+        },
+        (error: unknown) => {
+          signal.removeEventListener('abort', onAbort)
+          reject(error as Error)
+        },
+      )
+    })
+  }
+}

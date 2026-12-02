@@ -1,1 +1,108 @@
-LyoqCiAqIOi/nOerr+aooeWei+ebruW9leeahOWKoOi9vemXuOmXqO+8muW5tuWPkeWOu+mHjSArIOWksei0peWGt+WNtOOAggogKgogKiAjIyDkuLrku4DkuYjpnIDopoHlroPvvIjlrp7mtYvvvIwyMDI2LTEwLTAx77yJCiAqCiAqIERTSCDlrr/kuLvnmoQgYGJ1aWxkTW9kZWxDYXRhbG9nYCDkvJrlr7kqKuavj+S4qioqIHByb3ZpZGVyIGBhd2FpdCBsaXN0TW9kZWxzKClg77yMCiAqIOWGjeWvuSoq5q+P5Liq5qih5Z6LKiogYGF3YWl0IHJlc29sdmVNb2RlbEluZm8oKWDjgILpgILphY3lmajph4znmoQgYHJlc29sdmVNb2RlbGAKICog5ZCM5qC35Lya6Kem5Y+R55uu5b2V5ouJ5Y+W77yM5LqO5piv44CM55uu5b2V5rKh5ou/5Yiw44CN6L+Z5Lu25LqL5Lya6KKr5pS+5aSn5oiQCiAqICoq5LiA5qyh6K+35rGCIMOXIOavj+S4quaooeWeiyoq77yaCiAqCiAqIC0g5ouJ5Y+W5aSx6LSl5pe25Y6f5a6e546w55u05o6lIGBjYXRjaCB7fWAg6L+U5Zue77yMYHJlbW90ZU1vZGVsc2Ag5L+d5oyBIGB1bmRlZmluZWRgCiAqICAg4oeSIOS4i+S4gOasoSBgbGlzdE1vZGVsc2AgLyBgcmVzb2x2ZU1vZGVsYCAqKuWGjeaLieS4gOasoSoq77ybCiAqIC0g6L+U5Zue56m655uu5b2V5pe25ZCM5qC35LiN6JC957yT5a2YIOKHkiDlkIzkuIrjgIIKICoKICog5Y+m5pyJ5bm25Y+R57u05bqm77yaYGxpc3RNb2RlbHNgIOS4jiBgcmVzb2x2ZU1vZGVsYCDkvJrooqsgRFNIICoq5bm25Y+RKirosIPnlKgKICog77yIYFByb21pc2UuYWxsYO+8ie+8jOS4jeWOu+mHjeS8muaJk+WHuuWkmuS7vemHjeWkjeivt+axguOAggogKiBgc3JjL2NsaW5lLWFkYXB0ZXIudHM6MjQzYCDml6nlhYjlt7LljZXni6zlpITnkIbov4fov5nkuIDmnaHvvIzmnKzmqKHlnZfmiorlroPmir3miJDlhbHnlKjku7bjgIIKICoKICogIyMg5LiJ6YGT6K+t5LmJCiAqCiAqIDEuICoq5ZG95Lit57yT5a2YKirvvJrosIPnlKjmlrnoh6rlt7HliKQgYHJlbW90ZU1vZGVscyAhPT0gdW5kZWZpbmVkYCDlkI7nm7TmjqXov5Tlm57vvIwKICogICAg5LiN6L+b5pys6Ze46Zeo77yI5L+d5oyB5pei5pyJ44CM5oiQ5Yqf5Y2z5rC45LmF57yT5a2Y44CN55qE6KGM5Li677yJ44CCCiAqIDIuICoq5bm25Y+R5Y676YeNKirvvJrlkIzkuIDmrKHliqDovb3nmoTlpJrkuKrosIPnlKjlhbHkuqvlkIzkuIDkuKogUHJvbWlzZeOAggogKiAzLiAqKuWksei0pS/nqbrnu5PmnpzlhrfljbQqKu+8mmBydW5gIOi/lOWbniBgZmFsc2VgIOihqOekuui/measoeayoeaLv+WIsOebruW9le+8jAogKiAgICDlnKggYGNvb2xkb3duTXNgIOWGheS4jeWGjemHjeivleOAggogKgogKiDimqAg5Ya35Y205Y+q5b2x5ZONKirmi4nlj5bml7bmnLoqKu+8jOS4jeW9seWTjeWFnOW6leebruW9le+8muiwg+eUqOaWueWcqOWGt+WNtOacn+mXtOeFp+aXp+WbnuiQveWIsAogKiDpnZnmgIHooajvvIznlYzpnaLkuI3kvJrlm6DmraTlsJHmqKHlnovjgIIKICovCgovKiog5aSx6LSlIC8g56m657uT5p6c5ZCO55qE6buY6K6k5Ya35Y205pe26ZW/44CCICovCmV4cG9ydCBjb25zdCBSRU1PVEVfQ0FUQUxPR19DT09MRE9XTl9NUyA9IDMwXzAwMAoKZXhwb3J0IGludGVyZmFjZSBSZW1vdGVDYXRhbG9nR2F0ZU9wdGlvbnMgewogIC8qKiDlhrfljbTmr6vnp5LmlbDvvIzpu5jorqQge0BsaW5rIFJFTU9URV9DQVRBTE9HX0NPT0xET1dOX01TfeOAgiAqLwogIGNvb2xkb3duTXM/OiBudW1iZXIKICAvKiog5pe26ZKf5rOo5YWl77yI5rWL6K+V55So77yJ77yM6buY6K6kIGBEYXRlLm5vd2DjgIIgKi8KICBub3c/OiAoKSA9PiBudW1iZXIKfQoKZXhwb3J0IGNsYXNzIFJlbW90ZUNhdGFsb2dHYXRlIHsKICBwcml2YXRlIGluRmxpZ2h0OiBQcm9taXNlPGJvb2xlYW4+IHwgdW5kZWZpbmVkCiAgcHJpdmF0ZSByZXRyeUF0OiBudW1iZXIgfCB1bmRlZmluZWQKICBwcml2YXRlIHJlYWRvbmx5IGNvb2xkb3duTXM6IG51bWJlcgogIHByaXZhdGUgcmVhZG9ubHkgbm93OiAoKSA9PiBudW1iZXIKCiAgY29uc3RydWN0b3Iob3B0aW9uczogUmVtb3RlQ2F0YWxvZ0dhdGVPcHRpb25zID0ge30pIHsKICAgIHRoaXMuY29vbGRvd25NcyA9IG9wdGlvbnMuY29vbGRvd25NcyA/PyBSRU1PVEVfQ0FUQUxPR19DT09MRE9XTl9NUwogICAgdGhpcy5ub3cgPSBvcHRpb25zLm5vdyA/PyBEYXRlLm5vdwogIH0KCiAgLyoqCiAgICog5piv5ZCm5aSE5LqO44CM5LiK5qyh5rKh5ou/5Yiw55uu5b2V44CN55qE5Ya35Y2056qX5Y+j5YaF44CCCiAgICoKICAgKiDimqAgYHJldHJ5QXRgIOaYr+eUqCoq5aKZ6ZKfKirnrpfnmoTvvIzns7vnu5/ml7bpl7Tooqvlm57mi6jml7YgYG5vdygpIDwgcmV0cnlBdGAg5LyaCiAgICog5oqK5Ya35Y20Kirmi4nplb8qKu+8iOWbnuaLqOS4gOWkqeWwseaYr+S6i+WunuS4iueahOawuOS5heWNoeatu++8ieOAguaVhei/memHjOWPquiupOOAjOWJqeS9memHjwogICAqIOS4jei2hei/h+S4gOS4quWGt+WNtOWRqOacn+OAjeeahOeql+WPoyDigJTigJQg5Zue5ouo6YCg5oiQ55qE6LaF6ZW/56qX5Y+j5LiA5b6L5oyJ5bey5Yiw5pyf5aSE55CG44CCCiAgICovCiAgY29vbGluZygpOiBib29sZWFuIHsKICAgIGlmICh0aGlzLnJldHJ5QXQgPT09IHVuZGVmaW5lZCkgcmV0dXJuIGZhbHNlCiAgICBjb25zdCBub3cgPSB0aGlzLm5vdygpCiAgICByZXR1cm4gbm93IDwgdGhpcy5yZXRyeUF0ICYmIHRoaXMucmV0cnlBdCAtIG5vdyA8PSB0aGlzLmNvb2xkb3duTXMKICB9CgogIC8qKgogICAqIOiHs+WkmuWPkei1t+S4gOasoeWKoOi9veOAggogICAqCiAgICogLSDlhrfljbTkuK3vvJoqKuS4jeiwg+eUqCoqIGBydW5g77yM55u05o6l6L+U5Zue44CCCiAgICogLSDlt7LmnInlnKjpo57nmoTliqDovb3vvJrnrYnlroPvvIzkuI3ph43lpI3osIPnlKggYHJ1bmDjgIIKICAgKiAtIOWQpuWImeiwg+eUqCBgcnVuYO+8m+i/lOWbniBgZmFsc2Vg77yI5oiW5oqb6ZSZ77yJ5Y2z6L+b5YWl5Ya35Y2044CCCiAgICoKICAgKiBAcGFyYW0gcnVuIOaJp+ihjOWunumZheaLieWPlu+8jOW5tuWcqOaIkOWKn+aXtuiHquihjOiQvee8k+WtmO+8m+i/lOWbnuaYr+WQpuaLv+WIsOS6humdnuepuuebruW9leOAggogICAqLwogIGFzeW5jIHJ1bihydW46ICgpID0+IFByb21pc2U8Ym9vbGVhbj4pOiBQcm9taXNlPHZvaWQ+IHsKICAgIGlmICh0aGlzLmluRmxpZ2h0ICE9PSB1bmRlZmluZWQpIHsKICAgICAgYXdhaXQgdGhpcy5pbkZsaWdodAogICAgICByZXR1cm4KICAgIH0KICAgIGlmICh0aGlzLmNvb2xpbmcoKSkgcmV0dXJuCiAgICAvLyDimqAgKirkuI3og70qKuWGmeaIkCBgdGhpcy5pbkZsaWdodCA9IChhc3luYyAoKSA9PiB7IOKApiBmaW5hbGx5IHsgdGhpcy5pbkZsaWdodCA9IHVuZGVmaW5lZCB9IH0pKClg77yaCiAgICAvLyDoi6UgYHJ1bigpYCAqKuWQjOatpeaKm+mUmSoq77yM6YKj5LiqIElJRkUg5Lya5Zyo5Lu75L2VIGBhd2FpdGAg5LmL5YmN5pW05q615ZCM5q2l6LeR5a6MCiAgICAvLyDvvIhjYXRjaCDihpIgZmluYWxseSDmioogYGluRmxpZ2h0YCDnva7lm54gYHVuZGVmaW5lZGDvvInvvIwqKueEtuWQjioq5aSW5bGC6LWL5YC85Y+I5oqKCiAgICAvLyBgdW5kZWZpbmVkYCDopobnm5bmiJDkuIDkuKoqKuW3siBzZXR0bGUqKiDnmoQgUHJvbWlzZeOAguatpOWQjiBgOjczYCDnmoQKICAgIC8vIGBpbkZsaWdodCAhPT0gdW5kZWZpbmVkYCDmsLjov5zlhYjlkb3kuK0g4oeSIOivpSBwcm92aWRlciDmsLjkuYXkuI3lho3ph43mi4nvvIwKICAgIC8vIOWGt+WNtOWIsOacn+S5n+aVkeS4jeWbnuOAggogICAgLy8g4oeSIOWFiOaKiuS7u+WKoeiQveaIkOWxgOmDqOmHj+OAgWF3YWl0IOS5i+WQjuWGjea4he+8jOW5tuWPqua4heOAjOS7jeaYr+iHquW3semCo+S4gOS4quOAjeOAggogICAgY29uc3QgdGFzayA9IChhc3luYyAoKTogUHJvbWlzZTxib29sZWFuPiA9PiB7CiAgICAgIHRyeSB7CiAgICAgICAgcmV0dXJuIGF3YWl0IHJ1bigpCiAgICAgIH0gY2F0Y2ggewogICAgICAgIC8vIOaLieWPluiHqui6q+aKm+mUmeS4juOAjOi/lOWbnuepuuebruW9leOAjeWQjOetieWvueW+he+8mumDveayoeaLv+WIsOebruW9leOAggogICAgICAgIHJldHVybiBmYWxzZQogICAgICB9CiAgICB9KSgpCiAgICB0aGlzLmluRmxpZ2h0ID0gdGFzawogICAgdHJ5IHsKICAgICAgY29uc3QgZ290ID0gYXdhaXQgdGFzawogICAgICB0aGlzLnJldHJ5QXQgPSBnb3QgPyB1bmRlZmluZWQgOiB0aGlzLm5vdygpICsgdGhpcy5jb29sZG93bk1zCiAgICB9IGZpbmFsbHkgewogICAgICBpZiAodGhpcy5pbkZsaWdodCA9PT0gdGFzaykgdGhpcy5pbkZsaWdodCA9IHVuZGVmaW5lZAogICAgfQogIH0KCiAgLyoqIOa4heaOieWGt+WNtOeql+WPo++8iOS+i+WmgueUqOaIt+aYvuW8j+inpuWPkeWIt+aWsO+8ieOAgiAqLwogIHJlc2V0KCk6IHZvaWQgewogICAgdGhpcy5yZXRyeUF0ID0gdW5kZWZpbmVkCiAgfQp9Cg==
+/**
+ * 远端模型目录的加载闸门：并发去重 + 失败冷却。
+ *
+ * ## 为什么需要它（实测，2026-10-01）
+ *
+ * DSH 宿主的 `buildModelCatalog` 会对**每个** provider `await listModels()`，
+ * 再对**每个模型** `await resolveModelInfo()`。适配器里的 `resolveModel`
+ * 同样会触发目录拉取，于是「目录没拿到」这件事会被放大成
+ * **一次请求 × 每个模型**：
+ *
+ * - 拉取失败时原实现直接 `catch {}` 返回，`remoteModels` 保持 `undefined`
+ *   ⇒ 下一次 `listModels` / `resolveModel` **再拉一次**；
+ * - 返回空目录时同样不落缓存 ⇒ 同上。
+ *
+ * 另有并发维度：`listModels` 与 `resolveModel` 会被 DSH **并发**调用
+ * （`Promise.all`），不去重会打出多份重复请求。
+ * `src/cline-adapter.ts:243` 早先已单独处理过这一条，本模块把它抽成共用件。
+ *
+ * ## 三道语义
+ *
+ * 1. **命中缓存**：调用方自己判 `remoteModels !== undefined` 后直接返回，
+ *    不进本闸门（保持既有「成功即永久缓存」的行为）。
+ * 2. **并发去重**：同一次加载的多个调用共享同一个 Promise。
+ * 3. **失败/空结果冷却**：`run` 返回 `false` 表示这次没拿到目录，
+ *    在 `cooldownMs` 内不再重试。
+ *
+ * ⚠ 冷却只影响**拉取时机**，不影响兜底目录：调用方在冷却期间照旧回落到
+ * 静态表，界面不会因此少模型。
+ */
+
+/** 失败 / 空结果后的默认冷却时长。 */
+export const REMOTE_CATALOG_COOLDOWN_MS = 30_000
+
+export interface RemoteCatalogGateOptions {
+  /** 冷却毫秒数，默认 {@link REMOTE_CATALOG_COOLDOWN_MS}。 */
+  cooldownMs?: number
+  /** 时钟注入（测试用），默认 `Date.now`。 */
+  now?: () => number
+}
+
+export class RemoteCatalogGate {
+  private inFlight: Promise<boolean> | undefined
+  private retryAt: number | undefined
+  private readonly cooldownMs: number
+  private readonly now: () => number
+
+  constructor(options: RemoteCatalogGateOptions = {}) {
+    this.cooldownMs = options.cooldownMs ?? REMOTE_CATALOG_COOLDOWN_MS
+    this.now = options.now ?? Date.now
+  }
+
+  /**
+   * 是否处于「上次没拿到目录」的冷却窗口内。
+   *
+   * ⚠ `retryAt` 是用**墙钟**算的，系统时间被回拨时 `now() < retryAt` 会
+   * 把冷却**拉长**（回拨一天就是事实上的永久卡死）。故这里只认「剩余量
+   * 不超过一个冷却周期」的窗口 —— 回拨造成的超长窗口一律按已到期处理。
+   */
+  cooling(): boolean {
+    if (this.retryAt === undefined) return false
+    const now = this.now()
+    return now < this.retryAt && this.retryAt - now <= this.cooldownMs
+  }
+
+  /**
+   * 至多发起一次加载。
+   *
+   * - 冷却中：**不调用** `run`，直接返回。
+   * - 已有在飞的加载：等它，不重复调用 `run`。
+   * - 否则调用 `run`；返回 `false`（或抛错）即进入冷却。
+   *
+   * @param run 执行实际拉取，并在成功时自行落缓存；返回是否拿到了非空目录。
+   */
+  async run(run: () => Promise<boolean>): Promise<void> {
+    if (this.inFlight !== undefined) {
+      await this.inFlight
+      return
+    }
+    if (this.cooling()) return
+    // ⚠ **不能**写成 `this.inFlight = (async () => { … finally { this.inFlight = undefined } })()`：
+    // 若 `run()` **同步抛错**，那个 IIFE 会在任何 `await` 之前整段同步跑完
+    // （catch → finally 把 `inFlight` 置回 `undefined`），**然后**外层赋值又把
+    // `undefined` 覆盖成一个**已 settle** 的 Promise。此后 `:73` 的
+    // `inFlight !== undefined` 永远先命中 ⇒ 该 provider 永久不再重拉，
+    // 冷却到期也救不回。
+    // ⇒ 先把任务落成局部量、await 之后再清，并只清「仍是自己那一个」。
+    const task = (async (): Promise<boolean> => {
+      try {
+        return await run()
+      } catch {
+        // 拉取自身抛错与「返回空目录」同等对待：都没拿到目录。
+        return false
+      }
+    })()
+    this.inFlight = task
+    try {
+      const got = await task
+      this.retryAt = got ? undefined : this.now() + this.cooldownMs
+    } finally {
+      if (this.inFlight === task) this.inFlight = undefined
+    }
+  }
+
+  /** 清掉冷却窗口（例如用户显式触发刷新）。 */
+  reset(): void {
+    this.retryAt = undefined
+  }
+}

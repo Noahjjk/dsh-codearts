@@ -1,1 +1,266 @@
-LyoqCiAqIE9wZW5Db2RlIOWFjei0ueaOqOeQhuS6p+WTgemFjee9ruS4jumUmeivr+WIhuexu+OAggogKgogKiAjIyDmlbDmja7mnaXmupDvvIjorr7orqHmlofmoaMgwqcw77yJCiAqCiAqIDEuIOerr+eCuSAvIOWFjei0ueaooeWei+a4heWNle+8muWumOaWuSBkb2NzIGh0dHBzOi8vb3BlbmNvZGUuYWkvZG9jcy96ZW4vIO+8iDIwMjYtMTAtMDEg6YeH6ZuG77yJCiAqIDIuIOmUmeivr+exu+Wei+WQje+8mm9wZW5jb2RlIOWumOaWuea6kOeggSBgcGFja2FnZXMvb3BlbmNvZGUvc3JjL3Nlc3Npb24vcmV0cnkudHNgCiAqICAgIO+8iGBGcmVlVXNhZ2VMaW1pdEVycm9yYCAvIGBHb1VzYWdlTGltaXRFcnJvcmAgKyBgcmV0cnktYWZ0ZXJgIOWktO+8iQogKgogKiAjIyDimqDvuI8g5Li65LuA5LmI5oyJ44CM6ZSZ6K+v57G75Z6L5ZCN44CN6ICM5LiN5piv44CM54q25oCB56CB44CN5YiG57G7CiAqCiAqIOacrOS7k+W6kyBxb2RlciDmm77lm6DjgIznlKjplJnor6/noIHnmoTpu5jorqTlvZLnsbvku6Pmm7/kuJrliqHor63kuYnliKTmlq3jgI3miornoa7lrprmgKfnmoTpop3luqbogJflsL0KICog5b2T5oiQ5Y+v6YeN6K+V55qEIFNFUlZFUiDogIznmb3ph43or5UgNSDmrKHvvJttaW5pbWF4IOS5n+abvuaKiiA0MDIg5b2SIEFVVEgg6K6p55So5oi3CiAqIOeci+S4jeWIsOOAjOWOu+WFheWAvOOAjei/meS4quWUr+S4gOacieaViOWKqOS9nOOAglplbiDnmoTpop3luqbplJnor6/lj6/og73luKYgNDAwLzQwMS80MDMvNDI5CiAqIOS7u+S4gOeKtuaAgeegge+8jOWUr+S4gOeos+WumueahOS/oeWPt+aYryoq5ZON5bqU5L2T6YeM55qE6ZSZ6K+v57G75Z6L5ZCNKirjgIIKICoKICogIyMg4pqg77iPIOi6q+S7vee7k+iuuu+8iOacrCBwcm92aWRlciDorr7orqHnmoTln7rnn7PvvIkKICoKICogb3BlbmNvZGUgQ0xJIOWPkeW+gCBaZW4g55qE6K+35rGCKirmsqHmnInku7vkvZXmnLrlmajnuqfmjIfnurkqKu+8iDEuMTguMjIg5rqQ56CB6YCQ6KGM5qC45a+577yaCiAqIOaXoCBtYWNoaW5lLWlkIC8gZGV2aWNlSWQgLyDlronoo4UgSUQgLyDpgaXmtYvvvInjgILouqvku73lj6rmnInkuInkuKrnu7TluqbvvJoKICogKirlh7rlj6MgSVDjgIFBUEkga2V577yI6LSm5Y+377yJ44CB6ZqP5py65Lya6K+dIGlkKirjgIIKICog4oeSIOOAjOaNouS4gOWPsCBQQ+OAjeWcqOWNj+iuruWxguetieS7t+S6juOAjOaNouS4gOS4qiBrZXkg5oiW5o2i5LiA5Liq5Ye65Y+jIElQ44CN77yMCiAqIOaMh+e6uea0vueUn+eahOS9nOeUqOaYryoq6Ziy5YWz6IGUKirkuI7mu6HotrPlvaLnirbpl6jnpoHvvIzkuI3mmK/mjaLphY3pop3mobbjgIIKICovCgovLyBgcmV0cnktYWZ0ZXJgIOeahOino+aekOW3suaUtuaVm+WIsCBgc3JjL3JldHJ5LWFmdGVyLnRzYO+8iOWOn+WFiOacrOaWh+S7tuS4jgovLyBgb3BlbmNvZGUtYWRhcHRlci50c2Ag5ZCE5pyJ5LiA5Lu95Yeg5LmO6YCQ5a2X55u45ZCM55qE56eB5pyJ5a6e546w77yJ44CCCmltcG9ydCB7IHJldHJ5QWZ0ZXJNc0Zyb21SZWNvcmQgfSBmcm9tICcuL3JldHJ5LWFmdGVyLmpzJwoKZXhwb3J0IGludGVyZmFjZSBPcGVuY29kZVByb2R1Y3QgewogIHJlYWRvbmx5IGlkOiAnb3BlbmNvZGUnCiAgcmVhZG9ubHkgZGlzcGxheU5hbWU6IHN0cmluZwogIHJlYWRvbmx5IGJhc2VVcmw6IHN0cmluZwogIHJlYWRvbmx5IGNoYXRQYXRoOiBzdHJpbmcKICByZWFkb25seSBtb2RlbHNQYXRoOiBzdHJpbmcKICByZWFkb25seSBjaGF0SGVhZGVyVGltZW91dE1zOiBudW1iZXIKICByZWFkb25seSBjaGF0Q2h1bmtUaW1lb3V0TXM6IG51bWJlcgogIHJlYWRvbmx5IGFub255bW91c0tleTogc3RyaW5nCiAgcmVhZG9ubHkgZGVmYXVsdFVzZXJBZ2VudDogc3RyaW5nCiAgLyoqCiAgICog5qih5Z6L6IO95Yqb5YWD5pWw5o2u5rqQ77yIKirov5znq68qKu+8jOiDveWKm+eahOS4u+adpea6kO+8ieOAggogICAqCiAgICog4pqg77iPIOS4jeaYryBgL3plbi92MS9tb2RlbHNgIOKAlOKAlCDlrp7mtYvlroPlj6rov5Tlm54gYGlkYC9gb2JqZWN0YC9gY3JlYXRlZGAvCiAgICogYG93bmVkX2J5YCDlm5vkuKrlrZfmrrXvvIwqKuS4jeWQq+S7u+S9leiDveWKm+S/oeaBryoq77yIODUg5p2h5YWo5aaC5q2k77yJ44CCCiAgICog6IO95Yqb5ZyoICoqbW9kZWxzLmRldioqIOeahCBgb3BlbmNvZGVgIOadoeebrumHjO+8jOWumOaWuSBDTEkg6Ieq5bex5bCx55So5a6DCiAgICog77yIYHBhY2thZ2VzL2NvcmUvc3JjL21vZGVscy1kZXYudHNg77yJ44CC6KeBIGBvcGVuY29kZS1jYXBhYmlsaXR5LnRzYOOAggogICAqLwogIHJlYWRvbmx5IG1vZGVsc0RldlVybDogc3RyaW5nCiAgLyoqIOiDveWKm+ihqOe8k+WtmCBUVEzvvIjkuI7lrpjmlrkgQ0xJIOeahCA2MCDliIbpkp/lkIzmoaPvvInjgIIgKi8KICByZWFkb25seSBtb2RlbHNEZXZUdGxNczogbnVtYmVyCn0KCmV4cG9ydCBjb25zdCBPUEVOQ09ERTogT3BlbmNvZGVQcm9kdWN0ID0gewogIGlkOiAnb3BlbmNvZGUnLAogIC8vIOKaoO+4jyDlv4XpobvkuI7lrqLmiLfnq68gYFBST1ZJREVSU2Ag6YeM55qEIGxhYmVsIOmAkOWtl+S4gOiHtO+8iHJhaWwg5a695bqm566X5byP5L6d6LWW5a6D77yMCiAgLy8g5LiUIGBvcGVuY29kZS1jbGllbnQtcGFuZWwuc3BlYy50c2Ag5pyJ6Leo5paH5Lu25LiA6Ie05oCn5pat6KiA77yJ44CCCiAgZGlzcGxheU5hbWU6ICdPcGVuQ29kZScsCiAgLy8g5YWN6LS55qih5Z6L55qE5paw5YWl5Y+j57uf5LiA5oyC5ZyoIC9pbmZlcmVuY2UvdjHvvJsvemVuL3YxIOWvueWMv+WQjeWFjei0ueaooeWeiwogIC8vIOS8mui/lOWbniBGcmVlVGllckVycm9y44CC6L+Z6YeM5L+d55WZIHYxIOWQjue8gOaLhuWIhu+8jOS+v+S6juWkjeeUqOS4i+aWuei3r+W+hOWtl+auteOAggogIGJhc2VVcmw6ICdodHRwczovL29wZW5jb2RlLmFpL2luZmVyZW5jZScsCiAgY2hhdFBhdGg6ICcvdjEvY2hhdC9jb21wbGV0aW9ucycsCiAgbW9kZWxzUGF0aDogJy92MS9tb2RlbHMnLAogIC8vIOKaoO+4jyDkuI7mnKzku5PlupPlhbbkvZkgcHJvdmlkZXIg55qE5rWB5byP6LaF5pe25bi46YeP5ZCM5qGj77yI5L+d5a6I5YC877yJ44CCCiAgY2hhdEhlYWRlclRpbWVvdXRNczogNjBfMDAwLAogIGNoYXRDaHVua1RpbWVvdXRNczogMTIwXzAwMCwKICAvLyDimqDvuI8g5Yy/5ZCN5Yet6K+B5pivKirlrZfpnaLph48qKiBgcHVibGljYO+8mm9wZW5jb2RlIOWumOaWuSBDTEkg5Zyo5rKh5pyJIGtleSDml7boh6rlt7HlsLHnlKjlroMKICAvLyDvvIjlhbYgcHJvdmlkZXIudHMg55qEIG9wZW5jb2RlIOWIhuaUr++8mmBvcHRpb25zOiBvayA/IHt9IDogeyBhcGlLZXk6ICdwdWJsaWMnIH1g77yJ44CCCiAgYW5vbnltb3VzS2V5OiAncHVibGljJywKICAvLyDimqDvuI8g5YWc5bqVIFVB44CCKip2MiDlvaLnirYqKu+8iGBvcGVuY29kZS88Y2hhbm5lbD4vPHZlcnNpb24+LzxjbGllbnQ+YO+8jG1ham9yIOKJpSAy77yJ77yaCiAgLy8g5pen55qEIGBvcGVuY29kZS8xLjE4LjIyYCDoh6ogMjAyNi0xMC0xNCDotbfooqvkuIrmuLjmjInlkI3lrZfmi5LmjonvvIg0MDMgRnJlZVRpZXJFcnJvcu+8ieOAggogIC8vIOaOpee6v+WxguS8mueUqOecn+acuiBgb3BlbmNvZGUgLS12ZXJzaW9uYCDnmoTnu5PmnpzmlLnlhpnmiJDlkIzlvaLnirbvvIhgb3BlbmNvZGUudHNgIOeahAogIC8vIGBvcGVuY29kZVVzZXJBZ2VudEZvclZlcnNpb25g77yJ44CCCiAgZGVmYXVsdFVzZXJBZ2VudDogJ29wZW5jb2RlL2xhdGVzdC8yLjAuMjYvY2xpJywKICAvKioKICAgKiDmqKHlnovog73lipvlhYPmlbDmja7mupDvvIgqKui/nOerryoq77yM6IO95Yqb55qE5Li75p2l5rqQ77yJ44CCCiAgICoKICAgKiDimqDvuI8g5LiN5pivIGAvemVuL3YxL21vZGVsc2Ag4oCU4oCUIOWunua1i+Wug+WPqui/lOWbniBgaWRgL2BvYmplY3RgL2BjcmVhdGVkYC8KICAgKiBgb3duZWRfYnlgIOWbm+S4quWtl+aute+8jCoq5LiN5ZCr5Lu75L2V6IO95Yqb5L+h5oGvKirvvIg4NSDmnaHlhajlpoLmraTvvInjgIIKICAgKiDog73lipvlnKggKiptb2RlbHMuZGV2Kiog55qEIGBvcGVuY29kZWAg5p2h55uu6YeM77yM5a6Y5pa5IENMSSDoh6rlt7HlsLHnlKjlroMKICAgKiDvvIhgcGFja2FnZXMvY29yZS9zcmMvbW9kZWxzLWRldi50c2DvvInjgILop4EgYG9wZW5jb2RlLWNhcGFiaWxpdHkudHNg44CCCiAgICovCiAgbW9kZWxzRGV2VXJsOiAnaHR0cHM6Ly9tb2RlbHMuZGV2L2FwaS5qc29uJywKICAvKiog6IO95Yqb6KGo57yT5a2YIFRUTO+8iOS4juWumOaWuSBDTEkg55qEIDYwIOWIhumSn+WQjOaho++8ieOAgiAqLwogIG1vZGVsc0RldlR0bE1zOiA2MCAqIDYwICogMTAwMCwKfQoKZXhwb3J0IGNvbnN0IE9QRU5DT0RFX01PREVMU19ERVZfVVJMID0gT1BFTkNPREUubW9kZWxzRGV2VXJsCmV4cG9ydCBjb25zdCBPUEVOQ09ERV9NT0RFTFNfREVWX1RUTF9NUyA9IE9QRU5DT0RFLm1vZGVsc0RldlR0bE1zCgovKiog5YWc5bqV5qih5Z6L55uu5b2V5p2h55uu44CCICovCmV4cG9ydCBpbnRlcmZhY2UgT3BlbmNvZGVGYWxsYmFja01vZGVsIHsKICBpZDogc3RyaW5nCiAgbmFtZTogc3RyaW5nCiAgLyoqIOaYr+WQpuS4uuWumOaWueWumuS7t+ihqOagh+azqOeahOWFjei0ueaooeWei++8iOWMv+WQjeanveWPquiDvemAiei/meS6m++8ieOAgiAqLwogIGlzRnJlZTogYm9vbGVhbgogIC8qKiDkuIrkuIvmlofnqpflj6PvvIhEU0gg5Lul5a6DIMOXIDAuOCDkvZzljovnvKnpmIjlgLzvvInjgIIgKi8KICBjb250ZXh0V2luZG93OiBudW1iZXIKfQoKLyoqCiAqIOWFnOW6leaooeWei+ihqO+8iCoq5Lul55yf5py65a6e5rWL5Li65YeGKirvvIwyMDI2LTEwLTAxIOW7uueri++8mzIwMjYtMTAtMTYg5aSN5qC477yJ44CCCiAqCiAqIOKaoO+4jyDmr4/mnaHpg73lr7nlupTkuIDmrKHmiJDlip/nmoTnnJ/lrp7or7fmsYLjgIJgaXNGcmVlYCDnmoTlkKvkuYnmmK/jgIwqKuWMv+WQjemAmumBkyoqCiAqIO+8iGBCZWFyZXIgcHVibGljYO+8ieiDveWQpuS9v+eUqOOAje+8jOS4jeaYr+WumOaWueWumuS7t+ihqOeahCBGcmVlIOagh+iusCDigJTigJQg6L+Z5piv5pys5o+S5Lu2CiAqIOWUr+S4gOWFs+W/g+eahOe7tOW6puOAggogKgogKiDimqDvuI8gYGxpbmctMy4wLWZsYXNoLWZpbi1mcmVlYCAqKuW3suenu+mZpCoq77ya5a6Y5pa5IGRvY3Mg6K+05a6D6LWwIGAvdjEvbWVzc2FnZXNgCiAqIO+8iEFudGhyb3BpY++8ie+8jOiAjOivpeerr+eCueW9k+WJjeWvueWMv+WQjeS4juS7mOi0uSBrZXkg6YO96L+U5ZueIDUwMO+8iOS4jiBib2R5IOW9ouaAgeaXoOWFs++8ie+8jAogKiBjaGF0IOerr+eCueWImeaYryA0MDQg6Lev55Sx5LiN5a2Y5ZyoIOKHkiDlroPlnKjkuKTmnaHpgJrpgZPkuIrpg73kuI3lj6/nlKjvvIznlZnlnKjnm67lvZXph4zlj6rkvJoKICog6K6p55So5oi354K55Yiw5LiA5Liq5b+F54S25aSx6LSl55qE5qih5Z6L44CCCiAqCiAqICMjIDIwMjYtMTAtMTYg5aSN5qC477yIYEdFVCAvaW5mZXJlbmNlL3YxL21vZGVsc2DvvIxgQmVhcmVyIHB1YmxpY2DvvIw4OCDmnaHvvIkKICoKICogLSDmlrDlop7kuKTmnaHlhY3otLnmqKHlnovvvJpgZGVlcHNlZWstdjQuMS1mbGFzaC1mcmVlYOOAgWBnbG0tNS4zLWZsYXNoLWZyZWVgCiAqICAg77yI5riF5Y2V5Zyo5YiX77ybbW9kZWxzLmRldiDnmoQgYGNvc3QuaW5wdXRgL2Bjb3N0Lm91dHB1dGAg5Z2H5Li6IDDvvIzljbPlhY3otLnliKTlrpoKICogICDnmoTmnYPlqIHmnaXmupDvvInjgILnqpflj6Plj5YgbW9kZWxzLmRldiDnmoQgYGxpbWl0LmNvbnRleHRgID0gMjAwMDAw44CCCiAqIC0g4pqg77iPIOW9k+asoeWkjeaguCoq5pyq6IO9KirooaXkuIrpgJDmqKHlnovnmoTljL/lkI3lr7nor53lrp7mtYvvvJrmnKzmnLrlh7rlj6PlvZPml7booqsKICogICBgNDI5IEZyZWVVc2FnZUxpbWl0RXJyb3JgIOaMoeS9j++8iHJldHJ5LWFmdGVyIOKJiCAxMmjvvInjgILkuKTooYznmoQgYGlzRnJlZTogdHJ1ZWAKICogICDkvp3mja7mmK/jgIzljL/lkI3muIXljZXlnKjliJcgKyBtb2RlbHMuZGV2IOiuoei0ueS4uiAwICsgaWQg6Ieq5bimIGAtZnJlZWDjgI3kuInmnaHkuIDoh7TvvIwKICogICDkuI7ooajkuK3ml6LmnInlhY3otLnooYznmoTliKTlrprlj6PlvoTnm7jlkIzvvJvnrYnlh7rlj6PmgaLlpI3lkI7lupTooaXkuIDmrKHnm7Tov57lr7nor53pqozor4HjgIIKICogLSBgbWltby12Mi41LWZyZWVgIC8gYG5lbW90cm9uLTMtdWx0cmEtZnJlZWAgLyBgdW5pb24tYWxwaGFgIOW3sioq5LiN5ZyoKirlvZPmrKEKICogICDmuIXljZXph4zvvIhtb2RlbHMuZGV2IOS7jeaKiuWug+S7rOagh+S4uuWFjei0ue+8ieOAguWug+S7rCoq5L+d55WZKirlnKjmnKzooajvvJrmnKzooajmmK/ov5znq68KICogICDnm67lvZXmi4nlj5blpLHotKXml7bnmoTlhZzlupXlkI3lhozvvIzogIzov5znq6/mi4nlj5bmiJDlip/ml7bku6Xov5znq6/muIXljZXkuLrlh4bvvIjkuI3lnKjmuIXljZXph4znmoQKICogICDmnaHnm67oh6rnhLbkuI3kvJrlh7rnjrDvvInjgILliKDmjonlj6rkvJrorqnnprvnur/lkI3lhozmm7Tnn63vvIzkuI3kvJrkv67lpb3ku7vkvZXkuJzopb/jgIIKICovCmV4cG9ydCBjb25zdCBPUEVOQ09ERV9GQUxMQkFDS19NT0RFTFM6IHJlYWRvbmx5IE9wZW5jb2RlRmFsbGJhY2tNb2RlbFtdID0gWwogIC8vIOKUgOKUgCDljL/lkI3lj6/nlKjvvIhjaGF0IOerr+eCue+8jOaXoOmcgCBrZXnvvInilIDilIAKICB7IGlkOiAnYmlnLXBpY2tsZScsIG5hbWU6ICdCaWcgUGlja2xlJywgaXNGcmVlOiB0cnVlLCBjb250ZXh0V2luZG93OiAyNjIxNDQgfSwKICB7IGlkOiAnc3BhY2UtYnVubnktZnJlZScsIG5hbWU6ICdTcGFjZSBCdW5ueSBGcmVlJywgaXNGcmVlOiB0cnVlLCBjb250ZXh0V2luZG93OiAyNjIxNDQgfSwKICB7IGlkOiAnbG9uZ2NhdC0yLjUtcHJldmlldy1mcmVlJywgbmFtZTogJ0xvbmdDYXQgMi41IFByZXZpZXcgRnJlZScsIGlzRnJlZTogdHJ1ZSwgY29udGV4dFdpbmRvdzogMjYyMTQ0IH0sCiAgeyBpZDogJ21pbW8tdjIuNi1mbGFzaC1mcmVlJywgbmFtZTogJ01pTW8tVjIuNi1GbGFzaCBGcmVlJywgaXNGcmVlOiB0cnVlLCBjb250ZXh0V2luZG93OiAyNjIxNDQgfSwKICB7IGlkOiAnbWltby12Mi41LWZyZWUnLCBuYW1lOiAnTWlNby1WMi41IEZyZWUnLCBpc0ZyZWU6IHRydWUsIGNvbnRleHRXaW5kb3c6IDI2MjE0NCB9LAogIHsgaWQ6ICdkZWVwc2Vlay12NC4xLWZsYXNoLWZyZWUnLCBuYW1lOiAnRGVlcFNlZWsgVjQuMSBGbGFzaCBGcmVlJywgaXNGcmVlOiB0cnVlLCBjb250ZXh0V2luZG93OiAyMDAwMDAgfSwKICB7IGlkOiAnZ2xtLTUuMy1mbGFzaC1mcmVlJywgbmFtZTogJ0dMTSA1LjMgRmxhc2ggRnJlZScsIGlzRnJlZTogdHJ1ZSwgY29udGV4dFdpbmRvdzogMjAwMDAwIH0sCiAgLy8g4pqg77iPIOi/meS4pOS4quWumOaWuSBkb2NzIOagh+azqOi1sCBgL3YxL21vZGVscy97aWR9YO+8iEdlbWluaSDpo47moLzvvInvvIzkvYYqKuWunua1iwogIC8vIGNoYXQg56uv54K55Lmf6YCaKiog4oeSIOaMiSBjaGF0IOWkhOeQhuOAgioq5Lul5a6e5rWL5Li65YeG77yM5LiN5LulIGRvY3Mg5Li65YeG44CCKioKICB7IGlkOiAnbmVtb3Ryb24tMy11bHRyYS1mcmVlJywgbmFtZTogJ05lbW90cm9uIDMgVWx0cmEgRnJlZScsIGlzRnJlZTogdHJ1ZSwgY29udGV4dFdpbmRvdzogMjYyMTQ0IH0sCiAgeyBpZDogJ25lbW90cm9uLTMuNS1saWdodG5pbmctZnJlZScsIG5hbWU6ICdOZW1vdHJvbiAzLjUgTGlnaHRuaW5nIEZyZWUnLCBpc0ZyZWU6IHRydWUsIGNvbnRleHRXaW5kb3c6IDI2MjE0NCB9LAogIC8vIOKUgOKUgCDpnIDku5jotLkga2V577yIY2hhdCDnq6/ngrnvvJvlrp7mtYvljL/lkI3kuLogNDAx77yJ4pSA4pSACiAgeyBpZDogJ2RlZXBzZWVrLXY0LWZsYXNoJywgbmFtZTogJ0RlZXBTZWVrIFY0IEZsYXNoJywgaXNGcmVlOiBmYWxzZSwgY29udGV4dFdpbmRvdzogMjYyMTQ0IH0sCiAgeyBpZDogJ2RlZXBzZWVrLXY0LjEtZmxhc2gnLCBuYW1lOiAnRGVlcFNlZWsgVjQuMSBGbGFzaCcsIGlzRnJlZTogZmFsc2UsIGNvbnRleHRXaW5kb3c6IDI2MjE0NCB9LAogIHsgaWQ6ICdnbG0tNS4yJywgbmFtZTogJ0dMTSA1LjInLCBpc0ZyZWU6IGZhbHNlLCBjb250ZXh0V2luZG93OiAyNjIxNDQgfSwKICB7IGlkOiAna2ltaS1rMi41JywgbmFtZTogJ0tpbWkgSzIuNScsIGlzRnJlZTogZmFsc2UsIGNvbnRleHRXaW5kb3c6IDI2MjE0NCB9LAogIHsgaWQ6ICdtaW5pbWF4LW0yLjcnLCBuYW1lOiAnbWluaW1heCBNMi43JywgaXNGcmVlOiBmYWxzZSwgY29udGV4dFdpbmRvdzogMjYyMTQ0IH0sCiAgeyBpZDogJ21pbmltYXgtbTMnLCBuYW1lOiAnbWluaW1heCBNMycsIGlzRnJlZTogZmFsc2UsIGNvbnRleHRXaW5kb3c6IDI2MjE0NCB9LAogIHsgaWQ6ICdxd2VuMy44LW1heCcsIG5hbWU6ICdRd2VuMy44IE1heCcsIGlzRnJlZTogZmFsc2UsIGNvbnRleHRXaW5kb3c6IDI2MjE0NCB9LApdCgpjb25zdCBGUkVFX0lEUyA9IG5ldyBTZXQoT1BFTkNPREVfRkFMTEJBQ0tfTU9ERUxTLmZpbHRlcigobSkgPT4gbS5pc0ZyZWUpLm1hcCgobSkgPT4gbS5pZCkpCmNvbnN0IFJFQUNIQUJMRV9JRFMgPSBuZXcgU2V0KE9QRU5DT0RFX0ZBTExCQUNLX01PREVMUy5tYXAoKG0pID0+IG0uaWQpKQoKLyoqCiAqIOivpeaooeWei+aYr+WQpuWxnuWFjei0ue+8iOWMv+WQjeanveWPquaOpeWPl+WFjei0ueaooeWei++8ieOAggogKgogKiDimqDvuI8gKirmnKrnn6XmqKHlnovov5Tlm54gZmFsc2UqKu+8mui/nOerr+ebruW9leWPr+iDveWQq+ihqOWklueahOaWsOWFjei0ueaooeWei++8jAogKiDkvYblnKjmnKrlrp7mtYvliY3miorlroPku6zmlL7nu5nljL/lkI3mp73lj6rkvJrmjaLmnaUgNDAzLzUwMO+8m+WugeWPr+imgeaxgueUqOaIt+WKoOS4gOS4quS7mOi0uei0puWPt+OAggogKi8KZXhwb3J0IGZ1bmN0aW9uIGlzRnJlZU9wZW5jb2RlTW9kZWwoaWQ6IHN0cmluZyk6IGJvb2xlYW4gewogIHJldHVybiBGUkVFX0lEUy5oYXMoaWQpCn0KCi8qKgogKiDor6XmqKHlnovlnKjmiJHku6wqKuW3suWunueOsOW5tuWunua1i+WPr+i+vioq55qE6YCa6YGT6YeM5piv5ZCm5a2Y5Zyo44CCCiAqCiAqICMjIOS4uuS7gOS5iOi/nOerr+ebruW9leW/hemhu+i/h+i/memBk+mXuO+8iOecn+WunuaKpemanCAyMDI2LTEwLTAx77yJCiAqCiAqIGBHRVQgL3YxL21vZGVsc2Ag6L+U5Zue5YWo6YOoIDg0IOS4quaooeWei++8jOS4lCoq5LiN5ZCr5Lu75L2V5Y2P6K6u5L+h5oGvKioKICog77yI5a2X5q615Y+q5pyJIGlkL29iamVjdC9jcmVhdGVkL293bmVkX2J577yJ44CC6Iul55u05o6l5oqK5a6D5Lus5Lqk57uZIERTSO+8jAogKiDnlKjmiLfkvJrlnKjpgInmi6nlmajph4znnIvliLAgYGxpbmctMy4wLWZsYXNoLWZpbi1mcmVlYOOAgWBjbGF1ZGUtKmDjgIEKICogYGdwdC0qYCDnrYnmqKHlnosg4oCU4oCUIOeCueS4i+WOu+WPquS8muaLv+WIsCA0MDQvNDAxLzUwMOOAggogKgogKiDih5Ig55uu5b2VKirlj6rmmrTpnLLmnKzooajlhoXnmoTmqKHlnosqKu+8m+ihqOWklueahOaWsOaooeWei+imgeetieWunua1i+ehruiupOerr+eCueWQjuWGjeWKoOi/m+adpeOAggogKiDvvIjooajmnKzouqvkuZ/mnaXoh6rlrp7mtYvvvJrop4EgYDIwMjYtMTAtMDItb3BlbmNvZGUtemVuLWVuZHBvaW50LW1hdHJpeC5tZGDjgILvvIkKICovCmV4cG9ydCBmdW5jdGlvbiBpc1JlYWNoYWJsZU9wZW5jb2RlTW9kZWwoaWQ6IHN0cmluZyk6IGJvb2xlYW4gewogIHJldHVybiBSRUFDSEFCTEVfSURTLmhhcyhpZCkKfQoKZXhwb3J0IHR5cGUgT3BlbmNvZGVFcnJvcktpbmQgPQogIHwgJ2ZyZWVfdXNhZ2VfbGltaXQnCiAgfCAnZ29fdXNhZ2VfbGltaXQnCiAgfCAncmF0ZV9saW1pdCcKICB8ICdmcmVlX3RpZXInCiAgfCAncXVvdGEnCiAgfCAnYXV0aCcKICB8ICdzZXJ2ZXInCiAgfCAndHJhbnNwb3J0JwoKZXhwb3J0IGludGVyZmFjZSBPcGVuY29kZUVycm9ySW5mbyB7CiAga2luZDogT3BlbmNvZGVFcnJvcktpbmQKICAvKiog5pyN5Yqh56uv6KaB5rGC55qE562J5b6F5pe26ZW/77yI5q+r56eS77yJ77yb5LuF5Zyo6ZmQ5rWB57G76ZSZ6K+v5LiK5Lqn5Ye644CCICovCiAgcmV0cnlBZnRlck1zPzogbnVtYmVyCiAgLyoqIOmdouWQkeeUqOaIt+eahOWPr+ivu+aPj+i/sO+8iOemgeatouijuCBKU09O77yJ44CCICovCiAgZGV0YWlsOiBzdHJpbmcKfQoKLyoqIOS7jumUmeivr+S9k+mHjOaKveWHuuS6uuWPr+ivu+eJh+aute+8iOemgeatouaKiuaVtOWdqCBKU09OIOaKm+e7meeUqOaIt++8ieOAgiAqLwpmdW5jdGlvbiByZWFkYWJsZURldGFpbChib2R5OiBzdHJpbmcpOiBzdHJpbmcgewogIGNvbnN0IHRleHQgPSBib2R5LnRyaW0oKQogIGlmICh0ZXh0ID09PSAnJykgcmV0dXJuICfvvIjkuIrmuLjmnKrov5Tlm57plJnor6/or6bmg4XvvIknCiAgdHJ5IHsKICAgIGNvbnN0IGRhdGEgPSBKU09OLnBhcnNlKHRleHQpIGFzIHsgZXJyb3I/OiB1bmtub3duOyBtZXNzYWdlPzogdW5rbm93bjsgbXNnPzogdW5rbm93biB9CiAgICBjb25zdCBuZXN0ZWQgPSB0eXBlb2YgZGF0YS5lcnJvciA9PT0gJ29iamVjdCcgJiYgZGF0YS5lcnJvciAhPT0gbnVsbAogICAgICA/IChkYXRhLmVycm9yIGFzIHsgbWVzc2FnZT86IHVua25vd24gfSkubWVzc2FnZQogICAgICA6IGRhdGEuZXJyb3IKICAgIGNvbnN0IHBhcnRzID0gW2RhdGEubWVzc2FnZSwgbmVzdGVkLCBkYXRhLm1zZ10KICAgICAgLmZpbHRlcigodik6IHYgaXMgc3RyaW5nID0+IHR5cGVvZiB2ID09PSAnc3RyaW5nJyAmJiB2Lmxlbmd0aCA+IDApCiAgICBpZiAocGFydHMubGVuZ3RoID4gMCkgcmV0dXJuIHBhcnRzLmpvaW4oJyAnKQogIH0gY2F0Y2ggewogICAgLy8g6Z2eIEpTT07vvJrnm7TmjqXmiKrmlq3ljp/mlocKICB9CiAgcmV0dXJuIHRleHQubGVuZ3RoID4gNTAwID8gYCR7dGV4dC5zbGljZSgwLCA1MDApfeKApmAgOiB0ZXh0Cn0KCi8qKgogKiDmiorkuIDmrKHlpLHotKXnmoQgSFRUUCDlk43lupTlvZLnsbvkuLror63kuYnljJbnmoTplJnor6/jgIIKICoKICogQHBhcmFtIHN0YXR1cyAgSFRUUCDnirbmgIHnoIHvvJvkvKDovpPlsYLlpLHotKXkvKAgMOOAggogKiBAcGFyYW0gYm9keSAgICDlk43lupTkvZPljp/mlofvvIjosIPnlKjmlrkqKuW/hemhu+WFiOivu+S4gOasoeS9kyoq5YaN6LCD5pys5Ye95pWw77yJ44CCCiAqIEBwYXJhbSBoZWFkZXJzIOWTjeW6lOWktOOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIGNsYXNzaWZ5T3BlbmNvZGVFcnJvcigKICBzdGF0dXM6IG51bWJlciwKICBib2R5OiBzdHJpbmcsCiAgaGVhZGVycz86IFJlYWRvbmx5PFJlY29yZDxzdHJpbmcsIHN0cmluZz4+LAopOiBPcGVuY29kZUVycm9ySW5mbyB7CiAgY29uc3QgcmV0cnlBZnRlck1zID0gcmV0cnlBZnRlck1zRnJvbVJlY29yZChoZWFkZXJzKQogIGNvbnN0IGRldGFpbCA9IHJlYWRhYmxlRGV0YWlsKGJvZHkpCiAgY29uc3QgbG93ZXIgPSBib2R5LnRvTG93ZXJDYXNlKCkKCiAgLy8g4pqg77iPICoq6aG65bqP5Y2z5LyY5YWI57qnKirvvJrpmZDmtYHor63kuYnlv4XpobvlnKggYXV0aCDkuYvliY3liKQg4oCU4oCUIOS4iua4uOeahOmineW6pumUmeivrwogIC8vIOe7j+W4uOW4piA0MDEvNDAzIOeKtuaAgeegge+8jOiLpeWFiOWIpOeKtuaAgeeggeS8muaKiuOAjOmineW6pueUqOWwveOAjeivr+aKpeaIkOOAjGtleSDlpLHmlYjjgI3vvIwKICAvLyDnlKjmiLfnmoTllK/kuIDmnInmlYjliqjkvZzvvIjnrYnnqpflj6PmgaLlpI0gLyDliIfkuIvkuIDkuKrotKblj7fvvInkvJrooqvlrozlhajmjqnnm5bjgIIKICBpZiAoYm9keS5pbmNsdWRlcygnRnJlZVVzYWdlTGltaXRFcnJvcicpKSB7CiAgICByZXR1cm4geyBraW5kOiAnZnJlZV91c2FnZV9saW1pdCcsIC4uLnJldHJ5QWZ0ZXJNcyA9PT0gdW5kZWZpbmVkID8ge30gOiB7IHJldHJ5QWZ0ZXJNcyB9LCBkZXRhaWwgfQogIH0KICBpZiAoYm9keS5pbmNsdWRlcygnR29Vc2FnZUxpbWl0RXJyb3InKSkgewogICAgcmV0dXJuIHsga2luZDogJ2dvX3VzYWdlX2xpbWl0JywgLi4ucmV0cnlBZnRlck1zID09PSB1bmRlZmluZWQgPyB7fSA6IHsgcmV0cnlBZnRlck1zIH0sIGRldGFpbCB9CiAgfQogIGlmIChib2R5LmluY2x1ZGVzKCdGcmVlVGllckVycm9yJykpIHsKICAgIC8vIOW9oueKtumXqOemge+8muS8quijheW9ouaAgeiiq+aLkuOAgioq5LiN6YeN6K+V5Lmf5LiN5o2i5qe9KirvvIjmiJHku6zmr4/mp73lj5HnmoTmmK/lkIzkuIDlpZflvaLnirbvvIwKICAgIC8vIOaNouanvemHjeivleaXoOaEj+S5ie+8ie+8jOWmguWunumAj+S8oOiuqeS6uuefpemBk+OAjOS8quijhemcgOi3n+i/m+S4iua4uOabtOaWsOOAjeOAggogICAgcmV0dXJuIHsga2luZDogJ2ZyZWVfdGllcicsIGRldGFpbCB9CiAgfQogIGlmIChzdGF0dXMgPT09IDQyOSB8fCBsb3dlci5pbmNsdWRlcygndG9vIG1hbnkgcmVxdWVzdHMnKSB8fCBsb3dlci5pbmNsdWRlcygncmF0ZSBsaW1pdCcpKSB7CiAgICByZXR1cm4geyBraW5kOiAncmF0ZV9saW1pdCcsIC4uLnJldHJ5QWZ0ZXJNcyA9PT0gdW5kZWZpbmVkID8ge30gOiB7IHJldHJ5QWZ0ZXJNcyB9LCBkZXRhaWwgfQogIH0KICBpZiAoc3RhdHVzID09PSAwIHx8IGxvd2VyLmluY2x1ZGVzKCdmZXRjaCBmYWlsZWQnKSB8fCBsb3dlci5pbmNsdWRlcygndGVybWluYXRlZCcpCiAgICAgIHx8IGxvd2VyLmluY2x1ZGVzKCdlY29ubnJlc2V0JykgfHwgbG93ZXIuaW5jbHVkZXMoJ3NvY2tldCBoYW5nIHVwJykKICAgICAgfHwgbG93ZXIuaW5jbHVkZXMoJ2dldGFkZHJpbmZvJykgfHwgbG93ZXIuaW5jbHVkZXMoJ2Vjb25ucmVmdXNlZCcpKSB7CiAgICByZXR1cm4geyBraW5kOiAndHJhbnNwb3J0JywgZGV0YWlsIH0KICB9CiAgLy8g4pqg77iP4pqg77iPICoqNDAyIOW/hemhu+WNleeLrOW9kuexuyoq77yI55yf5a6e5oql6ZqcIDIwMjYtMTAtMDHvvInvvJoKICAvLyDlrp7mtYvku5jotLkga2V5IOS9memineiAl+WwveaXtuS4iua4uOWbniBgNDAyCiAgLy8geyJlcnJvciI6eyJ0eXBlIjoic2VydmVyX2Vycm9yIiwibWVzc2FnZSI6Ii4uLkluc3VmZmljaWVudCBhY2NvdW50IGZ1bmRzIn19YOOAggogIC8vIOiLpeiQvei/m+S4i+mdoueahCBgc3RhdHVzID49IDUwMGAg5LmL5aSW44CB5Y+I6KKrIGBodHRwRXJyb3JDb2RlYCDlvZLmiJAgYFNFUlZFUmDvvIwKICAvLyDnlKjmiLfnnIvliLDnmoTmmK/jgIzmnI3liqHnq6/mlYXpmpzvvIzor7fph43or5XjgI3igJTigJQg6ICM6YeN6K+V5rC46L+c5LiN5Lya5oiQ5Yqf77yI6KaB5YWF5YC877yJ44CCCiAgLy8g5b+F6aG75pig5bCE5YiwIFFVT1RBX0VYQ0VFREVE77yMVUkg5omN6IO957uZ5Ye644CM5Y675YWF5YC844CN6L+Z5Liq5ZSv5LiA5pyJ5pWI5Yqo5L2c44CCCiAgaWYgKHN0YXR1cyA9PT0gNDAyIHx8IGxvd2VyLmluY2x1ZGVzKCdpbnN1ZmZpY2llbnQgYWNjb3VudCBmdW5kcycpCiAgICB8fCBsb3dlci5pbmNsdWRlcygnaW5zdWZmaWNpZW50IGZ1bmRzJykgfHwgbG93ZXIuaW5jbHVkZXMoJ2luc3VmZmljaWVudCBiYWxhbmNlJykpIHsKICAgIHJldHVybiB7IGtpbmQ6ICdxdW90YScsIGRldGFpbCB9CiAgfQogIGlmIChzdGF0dXMgPT09IDQwMSB8fCBzdGF0dXMgPT09IDQwMykgcmV0dXJuIHsga2luZDogJ2F1dGgnLCBkZXRhaWwgfQogIGlmIChzdGF0dXMgPj0gNTAwKSByZXR1cm4geyBraW5kOiAnc2VydmVyJywgZGV0YWlsIH0KICByZXR1cm4geyBraW5kOiAnYXV0aCcsIGRldGFpbCB9Cn0K
+/**
+ * OpenCode 免费推理产品配置与错误分类。
+ *
+ * ## 数据来源（设计文档 §0）
+ *
+ * 1. 端点 / 免费模型清单：官方 docs https://opencode.ai/docs/zen/ （2026-10-01 采集）
+ * 2. 错误类型名：opencode 官方源码 `packages/opencode/src/session/retry.ts`
+ *    （`FreeUsageLimitError` / `GoUsageLimitError` + `retry-after` 头）
+ *
+ * ## ⚠️ 为什么按「错误类型名」而不是「状态码」分类
+ *
+ * 本仓库 qoder 曾因「用错误码的默认归类代替业务语义判断」把确定性的额度耗尽
+ * 当成可重试的 SERVER 而白重试 5 次；minimax 也曾把 402 归 AUTH 让用户
+ * 看不到「去充值」这个唯一有效动作。Zen 的额度错误可能带 400/401/403/429
+ * 任一状态码，唯一稳定的信号是**响应体里的错误类型名**。
+ *
+ * ## ⚠️ 身份结论（本 provider 设计的基石）
+ *
+ * opencode CLI 发往 Zen 的请求**没有任何机器级指纹**（1.18.22 源码逐行核对：
+ * 无 machine-id / deviceId / 安装 ID / 遥测）。身份只有三个维度：
+ * **出口 IP、API key（账号）、随机会话 id**。
+ * ⇒ 「换一台 PC」在协议层等价于「换一个 key 或换一个出口 IP」，
+ * 指纹派生的作用是**防关联**与满足形状门禁，不是换配额桶。
+ */
+
+// `retry-after` 的解析已收敛到 `src/retry-after.ts`（原先本文件与
+// `opencode-adapter.ts` 各有一份几乎逐字相同的私有实现）。
+import { retryAfterMsFromRecord } from './retry-after.js'
+
+export interface OpencodeProduct {
+  readonly id: 'opencode'
+  readonly displayName: string
+  readonly baseUrl: string
+  readonly chatPath: string
+  readonly modelsPath: string
+  readonly chatHeaderTimeoutMs: number
+  readonly chatChunkTimeoutMs: number
+  readonly anonymousKey: string
+  readonly defaultUserAgent: string
+  /**
+   * 模型能力元数据源（**远端**，能力的主来源）。
+   *
+   * ⚠️ 不是 `/zen/v1/models` —— 实测它只返回 `id`/`object`/`created`/
+   * `owned_by` 四个字段，**不含任何能力信息**（85 条全如此）。
+   * 能力在 **models.dev** 的 `opencode` 条目里，官方 CLI 自己就用它
+   * （`packages/core/src/models-dev.ts`）。见 `opencode-capability.ts`。
+   */
+  readonly modelsDevUrl: string
+  /** 能力表缓存 TTL（与官方 CLI 的 60 分钟同档）。 */
+  readonly modelsDevTtlMs: number
+}
+
+export const OPENCODE: OpencodeProduct = {
+  id: 'opencode',
+  // ⚠️ 必须与客户端 `PROVIDERS` 里的 label 逐字一致（rail 宽度算式依赖它，
+  // 且 `opencode-client-panel.spec.ts` 有跨文件一致性断言）。
+  displayName: 'OpenCode',
+  // 免费模型的新入口统一挂在 /inference/v1；/zen/v1 对匿名免费模型
+  // 会返回 FreeTierError。这里保留 v1 后缀拆分，便于复用下方路径字段。
+  baseUrl: 'https://opencode.ai/inference',
+  chatPath: '/v1/chat/completions',
+  modelsPath: '/v1/models',
+  // ⚠️ 与本仓库其余 provider 的流式超时常量同档（保守值）。
+  chatHeaderTimeoutMs: 60_000,
+  chatChunkTimeoutMs: 120_000,
+  // ⚠️ 匿名凭证是**字面量** `public`：opencode 官方 CLI 在没有 key 时自己就用它
+  // （其 provider.ts 的 opencode 分支：`options: ok ? {} : { apiKey: 'public' }`）。
+  anonymousKey: 'public',
+  // ⚠️ 兜底 UA。**v2 形状**（`opencode/<channel>/<version>/<client>`，major ≥ 2）：
+  // 旧的 `opencode/1.18.22` 自 2026-10-14 起被上游按名字拒掉（403 FreeTierError）。
+  // 接线层会用真机 `opencode --version` 的结果改写成同形状（`opencode.ts` 的
+  // `opencodeUserAgentForVersion`）。
+  defaultUserAgent: 'opencode/latest/2.0.26/cli',
+  /**
+   * 模型能力元数据源（**远端**，能力的主来源）。
+   *
+   * ⚠️ 不是 `/zen/v1/models` —— 实测它只返回 `id`/`object`/`created`/
+   * `owned_by` 四个字段，**不含任何能力信息**（85 条全如此）。
+   * 能力在 **models.dev** 的 `opencode` 条目里，官方 CLI 自己就用它
+   * （`packages/core/src/models-dev.ts`）。见 `opencode-capability.ts`。
+   */
+  modelsDevUrl: 'https://models.dev/api.json',
+  /** 能力表缓存 TTL（与官方 CLI 的 60 分钟同档）。 */
+  modelsDevTtlMs: 60 * 60 * 1000,
+}
+
+export const OPENCODE_MODELS_DEV_URL = OPENCODE.modelsDevUrl
+export const OPENCODE_MODELS_DEV_TTL_MS = OPENCODE.modelsDevTtlMs
+
+/** 兜底模型目录条目。 */
+export interface OpencodeFallbackModel {
+  id: string
+  name: string
+  /** 是否为官方定价表标注的免费模型（匿名槽只能选这些）。 */
+  isFree: boolean
+  /** 上下文窗口（DSH 以它 × 0.8 作压缩阈值）。 */
+  contextWindow: number
+}
+
+/**
+ * 兜底模型表（**以真机实测为准**，2026-10-01 建立；2026-10-16 复核）。
+ *
+ * ⚠️ 每条都对应一次成功的真实请求。`isFree` 的含义是「**匿名通道**
+ * （`Bearer public`）能否使用」，不是官方定价表的 Free 标记 —— 这是本插件
+ * 唯一关心的维度。
+ *
+ * ⚠️ `ling-3.0-flash-fin-free` **已移除**：官方 docs 说它走 `/v1/messages`
+ * （Anthropic），而该端点当前对匿名与付费 key 都返回 500（与 body 形态无关），
+ * chat 端点则是 404 路由不存在 ⇒ 它在两条通道上都不可用，留在目录里只会
+ * 让用户点到一个必然失败的模型。
+ *
+ * ## 2026-10-16 复核（`GET /inference/v1/models`，`Bearer public`，88 条）
+ *
+ * - 新增两条免费模型：`deepseek-v4.1-flash-free`、`glm-5.3-flash-free`
+ *   （清单在列；models.dev 的 `cost.input`/`cost.output` 均为 0，即免费判定
+ *   的权威来源）。窗口取 models.dev 的 `limit.context` = 200000。
+ * - ⚠️ 当次复核**未能**补上逐模型的匿名对话实测：本机出口当时被
+ *   `429 FreeUsageLimitError` 挡住（retry-after ≈ 12h）。两行的 `isFree: true`
+ *   依据是「匿名清单在列 + models.dev 计费为 0 + id 自带 `-free`」三条一致，
+ *   与表中既有免费行的判定口径相同；等出口恢复后应补一次直连对话验证。
+ * - `mimo-v2.5-free` / `nemotron-3-ultra-free` / `union-alpha` 已**不在**当次
+ *   清单里（models.dev 仍把它们标为免费）。它们**保留**在本表：本表是远端
+ *   目录拉取失败时的兜底名册，而远端拉取成功时以远端清单为准（不在清单里的
+ *   条目自然不会出现）。删掉只会让离线名册更短，不会修好任何东西。
+ */
+export const OPENCODE_FALLBACK_MODELS: readonly OpencodeFallbackModel[] = [
+  // ── 匿名可用（chat 端点，无需 key）──
+  { id: 'big-pickle', name: 'Big Pickle', isFree: true, contextWindow: 262144 },
+  { id: 'space-bunny-free', name: 'Space Bunny Free', isFree: true, contextWindow: 262144 },
+  { id: 'longcat-2.5-preview-free', name: 'LongCat 2.5 Preview Free', isFree: true, contextWindow: 262144 },
+  { id: 'mimo-v2.6-flash-free', name: 'MiMo-V2.6-Flash Free', isFree: true, contextWindow: 262144 },
+  { id: 'mimo-v2.5-free', name: 'MiMo-V2.5 Free', isFree: true, contextWindow: 262144 },
+  { id: 'deepseek-v4.1-flash-free', name: 'DeepSeek V4.1 Flash Free', isFree: true, contextWindow: 200000 },
+  { id: 'glm-5.3-flash-free', name: 'GLM 5.3 Flash Free', isFree: true, contextWindow: 200000 },
+  // ⚠️ 这两个官方 docs 标注走 `/v1/models/{id}`（Gemini 风格），但**实测
+  // chat 端点也通** ⇒ 按 chat 处理。**以实测为准，不以 docs 为准。**
+  { id: 'nemotron-3-ultra-free', name: 'Nemotron 3 Ultra Free', isFree: true, contextWindow: 262144 },
+  { id: 'nemotron-3.5-lightning-free', name: 'Nemotron 3.5 Lightning Free', isFree: true, contextWindow: 262144 },
+  // ── 需付费 key（chat 端点；实测匿名为 401）──
+  { id: 'deepseek-v4-flash', name: 'DeepSeek V4 Flash', isFree: false, contextWindow: 262144 },
+  { id: 'deepseek-v4.1-flash', name: 'DeepSeek V4.1 Flash', isFree: false, contextWindow: 262144 },
+  { id: 'glm-5.2', name: 'GLM 5.2', isFree: false, contextWindow: 262144 },
+  { id: 'kimi-k2.5', name: 'Kimi K2.5', isFree: false, contextWindow: 262144 },
+  { id: 'minimax-m2.7', name: 'minimax M2.7', isFree: false, contextWindow: 262144 },
+  { id: 'minimax-m3', name: 'minimax M3', isFree: false, contextWindow: 262144 },
+  { id: 'qwen3.8-max', name: 'Qwen3.8 Max', isFree: false, contextWindow: 262144 },
+]
+
+const FREE_IDS = new Set(OPENCODE_FALLBACK_MODELS.filter((m) => m.isFree).map((m) => m.id))
+const REACHABLE_IDS = new Set(OPENCODE_FALLBACK_MODELS.map((m) => m.id))
+
+/**
+ * 该模型是否属免费（匿名槽只接受免费模型）。
+ *
+ * ⚠️ **未知模型返回 false**：远端目录可能含表外的新免费模型，
+ * 但在未实测前把它们放给匿名槽只会换来 403/500；宁可要求用户加一个付费账号。
+ */
+export function isFreeOpencodeModel(id: string): boolean {
+  return FREE_IDS.has(id)
+}
+
+/**
+ * 该模型在我们**已实现并实测可达**的通道里是否存在。
+ *
+ * ## 为什么远端目录必须过这道闸（真实报障 2026-10-01）
+ *
+ * `GET /v1/models` 返回全部 84 个模型，且**不含任何协议信息**
+ * （字段只有 id/object/created/owned_by）。若直接把它们交给 DSH，
+ * 用户会在选择器里看到 `ling-3.0-flash-fin-free`、`claude-*`、
+ * `gpt-*` 等模型 —— 点下去只会拿到 404/401/500。
+ *
+ * ⇒ 目录**只暴露本表内的模型**；表外的新模型要等实测确认端点后再加进来。
+ * （表本身也来自实测：见 `2026-10-02-opencode-zen-endpoint-matrix.md`。）
+ */
+export function isReachableOpencodeModel(id: string): boolean {
+  return REACHABLE_IDS.has(id)
+}
+
+export type OpencodeErrorKind =
+  | 'free_usage_limit'
+  | 'go_usage_limit'
+  | 'rate_limit'
+  | 'free_tier'
+  | 'quota'
+  | 'auth'
+  | 'server'
+  | 'transport'
+
+export interface OpencodeErrorInfo {
+  kind: OpencodeErrorKind
+  /** 服务端要求的等待时长（毫秒）；仅在限流类错误上产出。 */
+  retryAfterMs?: number
+  /** 面向用户的可读描述（禁止裸 JSON）。 */
+  detail: string
+}
+
+/** 从错误体里抽出人可读片段（禁止把整坨 JSON 抛给用户）。 */
+function readableDetail(body: string): string {
+  const text = body.trim()
+  if (text === '') return '（上游未返回错误详情）'
+  try {
+    const data = JSON.parse(text) as { error?: unknown; message?: unknown; msg?: unknown }
+    const nested = typeof data.error === 'object' && data.error !== null
+      ? (data.error as { message?: unknown }).message
+      : data.error
+    const parts = [data.message, nested, data.msg]
+      .filter((v): v is string => typeof v === 'string' && v.length > 0)
+    if (parts.length > 0) return parts.join(' ')
+  } catch {
+    // 非 JSON：直接截断原文
+  }
+  return text.length > 500 ? `${text.slice(0, 500)}…` : text
+}
+
+/**
+ * 把一次失败的 HTTP 响应归类为语义化的错误。
+ *
+ * @param status  HTTP 状态码；传输层失败传 0。
+ * @param body    响应体原文（调用方**必须先读一次体**再调本函数）。
+ * @param headers 响应头。
+ */
+export function classifyOpencodeError(
+  status: number,
+  body: string,
+  headers?: Readonly<Record<string, string>>,
+): OpencodeErrorInfo {
+  const retryAfterMs = retryAfterMsFromRecord(headers)
+  const detail = readableDetail(body)
+  const lower = body.toLowerCase()
+
+  // ⚠️ **顺序即优先级**：限流语义必须在 auth 之前判 —— 上游的额度错误
+  // 经常带 401/403 状态码，若先判状态码会把「额度用尽」误报成「key 失效」，
+  // 用户的唯一有效动作（等窗口恢复 / 切下一个账号）会被完全掩盖。
+  if (body.includes('FreeUsageLimitError')) {
+    return { kind: 'free_usage_limit', ...retryAfterMs === undefined ? {} : { retryAfterMs }, detail }
+  }
+  if (body.includes('GoUsageLimitError')) {
+    return { kind: 'go_usage_limit', ...retryAfterMs === undefined ? {} : { retryAfterMs }, detail }
+  }
+  if (body.includes('FreeTierError')) {
+    // 形状门禁：伪装形态被拒。**不重试也不换槽**（我们每槽发的是同一套形状，
+    // 换槽重试无意义），如实透传让人知道「伪装需跟进上游更新」。
+    return { kind: 'free_tier', detail }
+  }
+  if (status === 429 || lower.includes('too many requests') || lower.includes('rate limit')) {
+    return { kind: 'rate_limit', ...retryAfterMs === undefined ? {} : { retryAfterMs }, detail }
+  }
+  if (status === 0 || lower.includes('fetch failed') || lower.includes('terminated')
+      || lower.includes('econnreset') || lower.includes('socket hang up')
+      || lower.includes('getaddrinfo') || lower.includes('econnrefused')) {
+    return { kind: 'transport', detail }
+  }
+  // ⚠️⚠️ **402 必须单独归类**（真实报障 2026-10-01）：
+  // 实测付费 key 余额耗尽时上游回 `402
+  // {"error":{"type":"server_error","message":"...Insufficient account funds"}}`。
+  // 若落进下面的 `status >= 500` 之外、又被 `httpErrorCode` 归成 `SERVER`，
+  // 用户看到的是「服务端故障，请重试」—— 而重试永远不会成功（要充值）。
+  // 必须映射到 QUOTA_EXCEEDED，UI 才能给出「去充值」这个唯一有效动作。
+  if (status === 402 || lower.includes('insufficient account funds')
+    || lower.includes('insufficient funds') || lower.includes('insufficient balance')) {
+    return { kind: 'quota', detail }
+  }
+  if (status === 401 || status === 403) return { kind: 'auth', detail }
+  if (status >= 500) return { kind: 'server', detail }
+  return { kind: 'auth', detail }
+}

@@ -1,1 +1,457 @@
-aW1wb3J0IHsgY3JlYXRlU2VydmVyIH0gZnJvbSAnbm9kZTpodHRwJwppbXBvcnQgeyBzcGF3biB9IGZyb20gJ25vZGU6Y2hpbGRfcHJvY2VzcycKaW1wb3J0IHsgZ2V0UmFuZG9tVmFsdWVzLCByYW5kb21VVUlELCByYW5kb21CeXRlcyB9IGZyb20gJ25vZGU6Y3J5cHRvJwppbXBvcnQgdHlwZSB7IENvZGVBcnRzQ3JlZGVudGlhbCwgQ29kZUFydHNDcmVkZW50aWFsUmVzcG9uc2UsIExvZ2luRmxvd09wdGlvbnMsIExvZ2luRmxvd1Jlc3VsdCB9IGZyb20gJy4vdHlwZXMuanMnCmltcG9ydCB7CiAgQ0xJRU5UX0lELCBSRURJUkVDVF9QQVRILCBjcmVkZW50aWFsRnJvbVRva2VuUmVzcG9uc2UsIGV4Y2hhbmdlQXV0aG9yaXphdGlvbkNvZGUsCiAgZ2VuZXJhdGVEcG9wS2V5UGFpciwgZ2VuZXJhdGVQa2NlUGFpciwKfSBmcm9tICcuL29hdXRoLmpzJwppbXBvcnQgdHlwZSB7IERwb3BLZXlQYWlyLCBQa2NlUGFpciB9IGZyb20gJy4vb2F1dGguanMnCgpleHBvcnQgY29uc3QgQ09ERUFSVFNfTE9HSU5fQkFTRSA9ICdodHRwczovL2RldmNsb3VkLmNuLW5vcnRoLTQuaHVhd2VpY2xvdWQuY29tL2RvZXIvcmVkaXJlY3QnCmV4cG9ydCBjb25zdCBIVUFXRUlfQVVUSF9CQVNFID0gJ2h0dHBzOi8vYXV0aC5odWF3ZWljbG91ZC5jb20vYXV0aHVpL2xvZ2luLmh0bWwnCmV4cG9ydCBjb25zdCBDUkVERU5USUFMX0VORFBPSU5UID0gJ2h0dHBzOi8vc25hcC1hY2Nlc3MuY24tbm9ydGgtNC5teWh1YXdlaWNsb3VkLmNvbS9zbmFwLW1hbmFnZXIvdjEvbG9naW4vdGlja2V0JwoKY29uc3QgUExVR0lOX05BTUUgPSAnc25hcF9qZXRicmFpbnMnCmNvbnN0IFBMVUdJTl9WRVJTSU9OID0gJzI2LjMuMycKCi8qKiDkuI7ph43lrprlkJHmtYHnqIvlhbHkuqvnmoTpmo/mnLogNjQg5a2X56ym5bCP5YaZ5Y2B5YWt6L+b5Yi25a+G6ZKl44CCICovCmV4cG9ydCBmdW5jdGlvbiBnZW5lcmF0ZVJhbmRvbVNlY3JldCgpOiBzdHJpbmcgewogIGNvbnN0IGJ5dGVzID0gZ2V0UmFuZG9tVmFsdWVzKG5ldyBVaW50OEFycmF5KDMyKSkKICByZXR1cm4gQXJyYXkuZnJvbShieXRlcykubWFwKChiKSA9PiBiLnRvU3RyaW5nKDE2KS5wYWRTdGFydCgyLCAnMCcpKS5qb2luKCcnKQp9CgovKiog5p6E5bu6IGRvZXIvcmVkaXJlY3QgVVJMIOWPiuWMheijueWug+eahOWNjuS4uuiupOivgemhtemdoiBVUkzjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGJ1aWxkTG9naW5VcmwocG9ydDogbnVtYmVyLCB0aWNrZXRJZDogc3RyaW5nKTogeyByZWRpcmVjdFVybDogc3RyaW5nOyBsb2dpblVybDogc3RyaW5nIH0gewogIGNvbnN0IGNhbGxiYWNrVXJsID0gYGh0dHA6Ly8xMjcuMC4wLjE6JHtwb3J0fS9hdXRoZW50aWNhdGlvbmAKICBjb25zdCByZWRpcmVjdFVybCA9IGAke0NPREVBUlRTX0xPR0lOX0JBU0V9P0lkZWFUeXBlPWpldGJyYWlucyZhdXRoX2NhbGxiYWNrX3VybD0ke2VuY29kZVVSSUNvbXBvbmVudChjYWxsYmFja1VybCl9JnBsdWdpbi1uYW1lPSR7UExVR0lOX05BTUV9JnBsdWdpbi12ZXJzaW9uPSR7UExVR0lOX1ZFUlNJT059JnRpY2tldF9pZD0ke2VuY29kZVVSSUNvbXBvbmVudCh0aWNrZXRJZCl9YAogIGNvbnN0IGxvZ2luVXJsID0gYCR7SFVBV0VJX0FVVEhfQkFTRX0/c2VydmljZT0ke2VuY29kZVVSSUNvbXBvbmVudChyZWRpcmVjdFVybCl9YAogIHJldHVybiB7IHJlZGlyZWN0VXJsLCBsb2dpblVybCB9Cn0KCi8qKiDlsIbkuIDmrKEgdGlja2V0IOWTjeW6lOW9kuS4gOWMluS4uuWHreaNru+8jOacquWujOaIkOaXtui/lOWbniBudWxs44CCICovCmV4cG9ydCBmdW5jdGlvbiBwYXJzZUNyZWRlbnRpYWxSZXNwb25zZShkYXRhOiBDb2RlQXJ0c0NyZWRlbnRpYWxSZXNwb25zZSk6IENvZGVBcnRzQ3JlZGVudGlhbCB8IG51bGwgewogIGlmIChkYXRhLmNyZWRlbnRpYWwpIHsKICAgIGNvbnN0IGFjY2VzcyA9IGRhdGEuY3JlZGVudGlhbC5hY2Nlc3MgPz8gJycKICAgIGNvbnN0IHN0ID0gZGF0YS5jcmVkZW50aWFsLnNlY3VyaXR5dG9rZW4gPz8gZGF0YS5jcmVkZW50aWFsLnNlY3VyaXR5VG9rZW4gPz8gJycKICAgIGlmIChhY2Nlc3MgJiYgc3QpIHsKICAgICAgcmV0dXJuIHsKICAgICAgICBhY2Nlc3Nfa2V5X2lkOiBhY2Nlc3MsCiAgICAgICAgc2VjcmV0X2FjY2Vzc19rZXk6IGRhdGEuY3JlZGVudGlhbC5zZWNyZXQgPz8gJycsCiAgICAgICAgc2VjdXJpdHlfdG9rZW46IHN0LAogICAgICAgIGV4cGlyZXNfYXQ6IGRhdGEuY3JlZGVudGlhbC5leHBpcmVzX2F0ID8/IGRhdGEuY3JlZGVudGlhbC5leHBpcmVzQXQgPz8gJycsCiAgICAgICAgZG9tYWluX2lkOiBkYXRhLmRvbWFpbl9pZCA/PyAnJywKICAgICAgICB1c2VyX2lkOiBkYXRhLnVzZXJfaWQgPz8gJycsCiAgICAgICAgdXNlcl9uYW1lOiBkYXRhLnVzZXJfbmFtZSA/PyAnJywKICAgICAgfQogICAgfQogIH0KICBpZiAoZGF0YS5yZXN1bHQpIHsKICAgIGNvbnN0IGFrID0gZGF0YS5yZXN1bHQuYWNjZXNzS2V5SWQgPz8gJycKICAgIGNvbnN0IHN0ID0gZGF0YS5yZXN1bHQuc2VjdXJpdHlUb2tlbiA/PyAnJwogICAgaWYgKGFrICYmIHN0KSB7CiAgICAgIHJldHVybiB7CiAgICAgICAgYWNjZXNzX2tleV9pZDogYWssCiAgICAgICAgc2VjcmV0X2FjY2Vzc19rZXk6IGRhdGEucmVzdWx0LnNlY3JldEFjY2Vzc0tleSA/PyAnJywKICAgICAgICBzZWN1cml0eV90b2tlbjogc3QsCiAgICAgICAgZXhwaXJlc19hdDogZGF0YS5yZXN1bHQuZXhwaXJhdGlvbiA/PyBkYXRhLnJlc3VsdC5leHBpcmVzQXQgPz8gJycsCiAgICAgIH0KICAgIH0KICB9CiAgcmV0dXJuIG51bGwKfQoKLyoqIOWHreaNrueahOi/h+acn+aXtumXtOaIs++8iOavq+enku+8ie+8m+aXtumXtOaIs+aXoOazleino+aekOaXtuWbnumAgOS4uiArMjQg5bCP5pe244CCICovCmV4cG9ydCBmdW5jdGlvbiBleHBpcmVzRnJvbUNyZWRlbnRpYWwoY3JlZGVudGlhbDogQ29kZUFydHNDcmVkZW50aWFsKTogbnVtYmVyIHsKICBpZiAoY3JlZGVudGlhbC5leHBpcmVzX2F0KSB7CiAgICBjb25zdCBwYXJzZWQgPSBEYXRlLnBhcnNlKGNyZWRlbnRpYWwuZXhwaXJlc19hdCkKICAgIGlmICghTnVtYmVyLmlzTmFOKHBhcnNlZCkpIHJldHVybiBwYXJzZWQKICB9CiAgcmV0dXJuIERhdGUubm93KCkgKyA4Nl80MDBfMDAwCn0KCi8qKgogKiDova7or6IgdGlja2V0IOerr+eCue+8jOebtOWIsOaUtuWIsOWujOaVtOWHreaNruaIluWwneivlQogKiDmrKHmlbDogJflsL3jgILnnqzml7blpLHotKXkvJrooqvot7Pov4fvvIzkuI3kvJrop4bkuLroh7Tlkb3plJnor6/jgIIKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBwb2xsRm9yQ3JlZGVudGlhbCgKICB0aWNrZXRJZDogc3RyaW5nLAogIHNlY3JldDogc3RyaW5nLAogIG9wdGlvbnM6IHsgZmV0Y2hlcj86IHR5cGVvZiBmZXRjaDsgbWF4QXR0ZW1wdHM/OiBudW1iZXI7IHBsdWdpbk5hbWU/OiBzdHJpbmc7IHBsdWdpblZlcnNpb24/OiBzdHJpbmcgfSA9IHt9LAopOiBQcm9taXNlPENvZGVBcnRzQ3JlZGVudGlhbD4gewogIGNvbnN0IGZldGNoZXIgPSBvcHRpb25zLmZldGNoZXIgPz8gZmV0Y2gKICBjb25zdCBtYXhBdHRlbXB0cyA9IG9wdGlvbnMubWF4QXR0ZW1wdHMgPz8gMTIwCiAgY29uc3QgcGx1Z2luTmFtZSA9IG9wdGlvbnMucGx1Z2luTmFtZSA/PyBQTFVHSU5fTkFNRQogIGNvbnN0IHBsdWdpblZlcnNpb24gPSBvcHRpb25zLnBsdWdpblZlcnNpb24gPz8gUExVR0lOX1ZFUlNJT04KICBjb25zdCB1cmwgPSBgJHtDUkVERU5USUFMX0VORFBPSU5UfT90aWNrZXRfaWQ9JHtlbmNvZGVVUklDb21wb25lbnQodGlja2V0SWQpfSZzZWNyZXQ9JHtlbmNvZGVVUklDb21wb25lbnQoc2VjcmV0KX1gCiAgZm9yIChsZXQgaSA9IDA7IGkgPCBtYXhBdHRlbXB0czsgaSsrKSB7CiAgICBpZiAoaSA+IDApIGF3YWl0IG5ldyBQcm9taXNlKChyZXNvbHZlKSA9PiBzZXRUaW1lb3V0KHJlc29sdmUsIDEwMDApKQogICAgbGV0IHJlc3BvbnNlOiBSZXNwb25zZQogICAgdHJ5IHsKICAgICAgcmVzcG9uc2UgPSBhd2FpdCBmZXRjaGVyKHVybCwgewogICAgICAgIG1ldGhvZDogJ0dFVCcsCiAgICAgICAgaGVhZGVyczogewogICAgICAgICAgJ0NvbnRlbnQtVHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uO2NoYXJzZXQ9VVRGLTgnLAogICAgICAgICAgJ3BsdWdpbi1uYW1lJzogcGx1Z2luTmFtZSwKICAgICAgICAgICdwbHVnaW4tdmVyc2lvbic6IHBsdWdpblZlcnNpb24sCiAgICAgICAgfSwKICAgICAgfSkKICAgIH0gY2F0Y2ggewogICAgICBjb250aW51ZQogICAgfQogICAgaWYgKCFyZXNwb25zZS5vaykgY29udGludWUKICAgIGxldCBkYXRhOiBDb2RlQXJ0c0NyZWRlbnRpYWxSZXNwb25zZSB8IG51bGwKICAgIHRyeSB7CiAgICAgIGRhdGEgPSAoYXdhaXQgcmVzcG9uc2UuanNvbigpKSBhcyBDb2RlQXJ0c0NyZWRlbnRpYWxSZXNwb25zZQogICAgfSBjYXRjaCB7CiAgICAgIGNvbnRpbnVlCiAgICB9CiAgICBjb25zdCBjcmVkZW50aWFsID0gZGF0YSA/IHBhcnNlQ3JlZGVudGlhbFJlc3BvbnNlKGRhdGEpIDogbnVsbAogICAgaWYgKGNyZWRlbnRpYWwpIHJldHVybiBjcmVkZW50aWFsCiAgfQogIHRocm93IG5ldyBFcnJvcignQ29kZUFydHMgbG9naW4gdGltZWQgb3V0JykKfQoKLyoqCiAqIOS9v+eUqOW5s+WPsOm7mOiupOaJk+W8gOWZqOaJk+W8gCBVUkzvvJvmsLjkuI3mipvlh7rlvILluLjjgIIKICoKICog4pqg77iPICoq44CM5rC45LiN5oqb5Ye644CN5b+F6aG76Z2gIGAnZXJyb3InYCDnm5HlkKzlmajlhZHnjrAqKu+8iOecn+Wunue8uumZt++8jDIwMjYtMTAtMDPvvInjgIIKICoKICogYHNwYXduYCDnmoTlpLHotKXvvIhgRU5PRU5UYCAvIGBFQUNDRVNg77yJ5piv5LulKirlvILmraUgYCdlcnJvcidgIOS6i+S7tioq5LiK5oql55qE77yMCiAqIOWkluWxgiBgdHJ5L2NhdGNoYCAqKuaOpeS4jeS9jyoq5a6D44CC6ICMIGBDaGlsZFByb2Nlc3NgIOaYryBFdmVudEVtaXR0ZXIg4oCU4oCUCiAqIGAnZXJyb3InYCDmsqHmnInnm5HlkKzlmajml7bkvJrooqsgYHRocm93YCDmiJAqKuacquaNleiOt+W8guW4uCoq44CCCiAqCiAqIFBPU0lYIOS4iui/meW+iOWuueaYk+i4qe+8muaXoOahjOmdoueOr+Wig+eahCBgb3BlbmDvvIhtYWNPU++8iS8gYHhkZy1vcGVuYO+8iExpbnV477yJCiAqIOW4uOW4uOS4jeWtmOWcqCDih5IgYEVOT0VOVGAg4oeSICoq55u05o6l5oqK5a6/5Li76L+b56iL5bim6LWwKirjgIIKICog77yIV2luZG93cyDnmoQgYGNtZGAg5oGS5a2Y5Zyo77yM5omA5Lul5Y+q5ZyoIFBPU0lYIOS4iuaatOmcsiDigJTigJQg5YW45Z6L55qE44CM5pys5Zyw5rWL5LiN5Ye65p2l44CN44CC77yJCiAqCiAqIOKaoO+4jyDnlKggYGNoaWxkLnVucmVmKClgICsg55uR5ZCs5Zmo77yM5LiN6IO95Y+qIGB1bnJlZmAg5bCx5a6M5LqL77ya5YmN6ICF6K6p54i26L+b56iLCiAqIOS4jeWboOWug+aMgui1t++8jOWQjuiAheihpeS4iue8uuWkseeahOebkeWQrOWZqO+8jOS6jOiAhee8uuS4gOS4jeWPr+OAggogKi8KZXhwb3J0IGZ1bmN0aW9uIG9wZW5Ccm93c2VyKHVybDogc3RyaW5nKTogdm9pZCB7CiAgY29uc3Qgd2FybiA9IChlcnJvcjogdW5rbm93bik6IHZvaWQgPT4gewogICAgY29uc29sZS5lcnJvcignW2NvZGVhcnRzLWF1dGhdIGZhaWxlZCB0byBvcGVuIGJyb3dzZXI7IG9wZW4gbWFudWFsbHk6JywgdXJsLCBlcnJvcikKICB9CiAgY29uc3Qgd2luID0gcHJvY2Vzcy5wbGF0Zm9ybSA9PT0gJ3dpbjMyJwogIGlmICh3aW4pIHsKICAgIC8vIFdpbmRvd3Mg5LiLIGNtZCAvYyBzdGFydCDkvJrmioogVVJMIOS4reavj+S4qiAnJicg5b2T5L2c5ZG95Luk5YiG6ZqU56ym77yM5a+86Ie05Y+C5pWw6KKr5oiq5patCiAgICAvLyDvvIjmtY/op4jlmajlj6rmlLbliLAgJz90aGVtZT0yJ++8ieOAguW/hemhu+aKiuaVtOS4qiBVUkwg5Yqg5byV5Y+35L2c5Li65Y2V5Liq5Y+C5pWw5Lyg57uZIGNtZO+8jAogICAgLy8g5bm255SoIHdpbmRvd3NWZXJiYXRpbUFyZ3VtZW50cyDlhbPpl60gTm9kZSDnmoTkuozmrKHovazkuYnjgIJzdGFydCDnmoTnqpflj6PmoIfpopjlj4LmlbAKICAgIC8vIOW/hemhu+aYvuW8j+S8oCAnIiIn4oCU4oCU56m65a2X56ym5Liy5Y+C5pWw5Lya6KKrIE5vZGUg5Lii5byD77yMc3RhcnQg5Lya5oqKIFVSTCDlvZPmiJDmoIfpopjjgIIKICAgIGNvbnN0IGFyZ3MgPSBbJy9jJywgJ3N0YXJ0JywgJyIiJywgYCIke3VybH0iYF0KICAgIHRyeSB7CiAgICAgIGNvbnN0IGNoaWxkID0gc3Bhd24oJ2NtZCcsIGFyZ3MsIHsgZGV0YWNoZWQ6IHRydWUsIHN0ZGlvOiAnaWdub3JlJywgd2luZG93c1ZlcmJhdGltQXJndW1lbnRzOiB0cnVlIH0pCiAgICAgIGNoaWxkLm9uKCdlcnJvcicsIHdhcm4pCiAgICAgIGNoaWxkLnVucmVmKCkKICAgICAgcmV0dXJuCiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICB3YXJuKGVycm9yKQogICAgICByZXR1cm4KICAgIH0KICB9CiAgY29uc3QgY21kID0gcHJvY2Vzcy5wbGF0Zm9ybSA9PT0gJ2RhcndpbicgPyAnb3BlbicgOiAneGRnLW9wZW4nCiAgdHJ5IHsKICAgIGNvbnN0IGNoaWxkID0gc3Bhd24oY21kLCBbdXJsXSwgeyBkZXRhY2hlZDogdHJ1ZSwgc3RkaW86ICdpZ25vcmUnIH0pCiAgICBjaGlsZC5vbignZXJyb3InLCB3YXJuKQogICAgY2hpbGQudW5yZWYoKQogIH0gY2F0Y2ggKGVycm9yKSB7CiAgICB3YXJuKGVycm9yKQogIH0KfQoKY29uc3QgQ09SU19IRUFERVJTID0gewogICdBY2Nlc3MtQ29udHJvbC1BbGxvdy1PcmlnaW4nOiAnKicsCiAgJ0FjY2Vzcy1Db250cm9sLUFsbG93LU1ldGhvZHMnOiAnR0VULCBQT1NULCBPUFRJT05TJywKICAnQWNjZXNzLUNvbnRyb2wtQWxsb3ctSGVhZGVycyc6ICdDb250ZW50LVR5cGUsIEF1dGhvcml6YXRpb24sIFgtUmVxdWVzdGVkLVdpdGgnLAogICdBY2Nlc3MtQ29udHJvbC1NYXgtQWdlJzogJzg2NDAwJywKfQoKZnVuY3Rpb24gcGlja1Rva2VuKHBhcmFtczogVVJMU2VhcmNoUGFyYW1zKTogc3RyaW5nIHsKICByZXR1cm4gcGFyYW1zLmdldCgndG9rZW4nKQogICAgPz8gcGFyYW1zLmdldCgnYWNjZXNzX3Rva2VuJykKICAgID8/IHBhcmFtcy5nZXQoJ2FjY2Vzc1Rva2VuJykKICAgID8/IHBhcmFtcy5nZXQoJ2F1dGhDb2RlJykKICAgID8/ICcnCn0KCi8qKiDmtY/op4jlmajph43lrprlkJHnmoTmnKzlnLDlm57osIPmnI3liqHlmajvvJvlvZPmn5DkuKrliIbmlK/lrozmiJDml7YgcmVzb2x2ZSBgcmVzdWx0YOOAgiAqLwpleHBvcnQgZnVuY3Rpb24gc3RhcnRDYWxsYmFja1NlcnZlcigKICB0aWNrZXRJZDogc3RyaW5nLAogIHNlY3JldDogc3RyaW5nLAogIG9wdGlvbnM6IExvZ2luRmxvd09wdGlvbnMsCik6IFByb21pc2U8eyBwb3J0OiBudW1iZXI7IHNlcnZlcjogUmV0dXJuVHlwZTx0eXBlb2YgY3JlYXRlU2VydmVyPjsgcmVzdWx0OiBQcm9taXNlPExvZ2luRmxvd1Jlc3VsdD4gfT4gewogIGxldCByZXNvbHZlUmVzdWx0ITogKHZhbHVlOiBMb2dpbkZsb3dSZXN1bHQpID0+IHZvaWQKICBsZXQgcmVqZWN0UmVzdWx0ITogKHJlYXNvbjogdW5rbm93bikgPT4gdm9pZAogIGNvbnN0IHJlc3VsdCA9IG5ldyBQcm9taXNlPExvZ2luRmxvd1Jlc3VsdD4oKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgcmVzb2x2ZVJlc3VsdCA9IHJlc29sdmUKICAgIHJlamVjdFJlc3VsdCA9IHJlamVjdAogIH0pCgogIGNvbnN0IHNlcnZlciA9IGNyZWF0ZVNlcnZlcigocmVxdWVzdCwgcmVzcG9uc2UpID0+IHsKICAgIGNvbnN0IHVybCA9IG5ldyBVUkwocmVxdWVzdC51cmwgPz8gJy8nLCBgaHR0cDovLzEyNy4wLjAuMToke3JlcXVlc3Quc29ja2V0LmxvY2FsUG9ydH1gKQogICAgaWYgKHVybC5wYXRobmFtZSAhPT0gJy9hdXRoZW50aWNhdGlvbicgJiYgIXVybC5wYXRobmFtZS5zdGFydHNXaXRoKCcvYXV0aGVudGljYXRpb24nKSkgewogICAgICByZXNwb25zZS53cml0ZUhlYWQoNDA0KS5lbmQoJ05vdCBmb3VuZCcpCiAgICAgIHJldHVybgogICAgfQogICAgaWYgKHJlcXVlc3QubWV0aG9kID09PSAnT1BUSU9OUycpIHsKICAgICAgcmVzcG9uc2Uud3JpdGVIZWFkKDIwNCwgQ09SU19IRUFERVJTKS5lbmQoKQogICAgICByZXR1cm4KICAgIH0KICAgIGNvbnN0IHBhcmFtcyA9IHVybC5zZWFyY2hQYXJhbXMKICAgIGNvbnN0IGRpcmVjdFRva2VuID0gcGlja1Rva2VuKHBhcmFtcykKICAgIGlmIChkaXJlY3RUb2tlbikgewogICAgICByZXNwb25zZS53cml0ZUhlYWQoMjAwLCBDT1JTX0hFQURFUlMpLmVuZCgpCiAgICAgIHJlc29sdmVSZXN1bHQoeyBhY2Nlc3M6IGRpcmVjdFRva2VuLCBleHBpcmVzOiBEYXRlLm5vdygpICsgODZfNDAwXzAwMCwgbG9naW5Vcmw6ICcnIH0pCiAgICAgIHJldHVybgogICAgfQogICAgY29uc3QgZmluZ2VycHJpbnQgPSBwYXJhbXMuZ2V0KCdmaW5nZXJwcmludCcpCiAgICBpZiAoZmluZ2VycHJpbnQpIHsKICAgICAgdHJ5IHsKICAgICAgICBjb25zdCBkZWNvZGVkID0gQnVmZmVyLmZyb20oZmluZ2VycHJpbnQsICdiYXNlNjQnKS50b1N0cmluZygpCiAgICAgICAgY29uc3QgZnBUb2tlbiA9IHBpY2tUb2tlbihuZXcgVVJMKGRlY29kZWQpLnNlYXJjaFBhcmFtcykKICAgICAgICBpZiAoZnBUb2tlbikgewogICAgICAgICAgcmVzcG9uc2Uud3JpdGVIZWFkKDIwMCwgQ09SU19IRUFERVJTKS5lbmQoKQogICAgICAgICAgcmVzb2x2ZVJlc3VsdCh7IGFjY2VzczogZnBUb2tlbiwgZXhwaXJlczogRGF0ZS5ub3coKSArIDg2XzQwMF8wMDAsIGxvZ2luVXJsOiAnJyB9KQogICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICB9IGNhdGNoIHsKICAgICAgICAvKiBmaW5nZXJwcmludCDmoLzlvI/plJnor6/vvJrnu6fnu63liLAgNDAwICovCiAgICAgIH0KICAgIH0KICAgIGNvbnN0IGNhbGxiYWNrU2VjcmV0ID0gcGFyYW1zLmdldCgnc2VjcmV0JykKICAgIGlmIChjYWxsYmFja1NlY3JldCkgewogICAgICByZXNwb25zZS53cml0ZUhlYWQoMjAwLCBDT1JTX0hFQURFUlMpLmVuZCgpCiAgICAgIHZvaWQgcG9sbEZvckNyZWRlbnRpYWwodGlja2V0SWQsIGNhbGxiYWNrU2VjcmV0LCBvcHRpb25zKS50aGVuKAogICAgICAgIChjcmVkZW50aWFsKSA9PiByZXNvbHZlUmVzdWx0KHsKICAgICAgICAgIGFjY2VzczogSlNPTi5zdHJpbmdpZnkoY3JlZGVudGlhbCksCiAgICAgICAgICBleHBpcmVzOiBleHBpcmVzRnJvbUNyZWRlbnRpYWwoY3JlZGVudGlhbCksCiAgICAgICAgICBsb2dpblVybDogJycsCiAgICAgICAgfSksCiAgICAgICAgKGVycm9yKSA9PiByZWplY3RSZXN1bHQoZXJyb3IpLAogICAgICApCiAgICAgIHJldHVybgogICAgfQogICAgcmVzcG9uc2Uud3JpdGVIZWFkKDQwMCkuZW5kKCdNaXNzaW5nIHRva2VuIG9yIHNlY3JldCcpCiAgfSkKCiAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlU3RhcnQsIHJlamVjdFN0YXJ0KSA9PiB7CiAgICBzZXJ2ZXIub24oJ2Vycm9yJywgKGVycm9yKSA9PiByZWplY3RTdGFydChlcnJvcikpCiAgICBzZXJ2ZXIubGlzdGVuKDAsICcxMjcuMC4wLjEnLCAoKSA9PiB7CiAgICAgIGNvbnN0IGFkZHJlc3MgPSBzZXJ2ZXIuYWRkcmVzcygpCiAgICAgIGNvbnN0IHBvcnQgPSB0eXBlb2YgYWRkcmVzcyA9PT0gJ29iamVjdCcgJiYgYWRkcmVzcyA/IGFkZHJlc3MucG9ydCA6IDAKICAgICAgcmVzb2x2ZVN0YXJ0KHsgcG9ydCwgc2VydmVyLCByZXN1bHQgfSkKICAgIH0pCiAgfSkKfQoKLyoqIOi/kOihjOWujOaVtOeahOa1j+iniOWZqOeZu+W9lea1geeoi++8jOi/lOWbnuW3suWtmOWCqOeahOWHreaNruWAvOOAgiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gcnVuTG9naW5GbG93KG9wdGlvbnM6IExvZ2luRmxvd09wdGlvbnMgPSB7fSk6IFByb21pc2U8TG9naW5GbG93UmVzdWx0PiB7CiAgY29uc3QgdGlja2V0SWQgPSByYW5kb21VVUlEKCkKICBjb25zdCBzZWNyZXQgPSBnZW5lcmF0ZVJhbmRvbVNlY3JldCgpCiAgY29uc3QgeyBwb3J0LCBzZXJ2ZXIsIHJlc3VsdCB9ID0gYXdhaXQgc3RhcnRDYWxsYmFja1NlcnZlcih0aWNrZXRJZCwgc2VjcmV0LCBvcHRpb25zKQogIGNvbnN0IHsgbG9naW5VcmwgfSA9IGJ1aWxkTG9naW5VcmwocG9ydCwgdGlja2V0SWQpCiAgdHJ5IHsKICAgIGNvbnN0IG9wZW5lciA9IG9wdGlvbnMub3BlbkJyb3dzZXIgPz8gb3BlbkJyb3dzZXIKICAgIGF3YWl0IG9wZW5lcihsb2dpblVybCkKICAgIGNvbnN0IG91dGNvbWUgPSBhd2FpdCByZXN1bHQKICAgIHJldHVybiB7IC4uLm91dGNvbWUsIGxvZ2luVXJsIH0KICB9IGZpbmFsbHkgewogICAgYXdhaXQgbmV3IFByb21pc2UoKHJlc29sdmUpID0+IHNlcnZlci5jbG9zZShyZXNvbHZlKSkKICB9Cn0KCi8qKiDmlrDlvI8gSUFNIE9BdXRoIOeahCBwb3J0YWwg5o6I5p2D56uv54K577yI5a+56b2Q55yf5a6e5o+S5Lu255qEIGdldFBvcnRhbEhvc3QgKyAvYXV0aG9yaXpl77yJ44CCICovCmV4cG9ydCBjb25zdCBQT1JUQUxfQVVUSE9SSVpFX0JBU0UgPSAnaHR0cHM6Ly9jb2RlYXJ0cy5odWF3ZWljbG91ZC5jb20vcG9ydGFsL2F1dGhvcml6ZScKLyoqIHBvcnRhbCDnmbvlvZXnu5PmnpzpobXvvIjnmbvlvZXlrozmiJDlkI7ph43lrprlkJHnm67moIfvvIzlr7npvZDnnJ/lrp7mj5Lku7blm57osIPlpITnkIblmajnmoQgbG9naW5fc3VjY2VlZCDpobXvvInjgIIgKi8KZXhwb3J0IGNvbnN0IFBPUlRBTF9MT0dJTl9CQVNFID0gJ2h0dHBzOi8vY29kZWFydHMuaHVhd2VpY2xvdWQuY29tL3BvcnRhbC9sb2dpbicKCi8qKiDmnoTlu7ogcG9ydGFsIOeZu+W9lee7k+aenOmhtSBVUkzvvIjnnJ/lrp7mj5Lku7blnKjlm57osIPmiJDlip/lkI4gMzA3IOmHjeWumuWQkeWIsOatpOmhte+8ieOAgiAqLwpleHBvcnQgZnVuY3Rpb24gYnVpbGRQb3J0YWxMb2dpblJlc3VsdFVybChzdWNjZWVkZWQ6IGJvb2xlYW4pOiBzdHJpbmcgewogIHJldHVybiBgJHtQT1JUQUxfTE9HSU5fQkFTRX0/bG9naW5fc3VjY2VlZD0ke3N1Y2NlZWRlZH0mdXJpX3NjaGVtZT0ke0NMSUVOVF9JRH0mbG9jYWxlPSR7T0FVVEhfTE9DQUxFfWAKfQovKiogcG9ydGFsIOacn+acm+eahOaPkuS7tuWQje+8iOmAhuWQkeW4uOmHj++8jOehrOe8luegge+8ieOAgiAqLwpleHBvcnQgY29uc3QgTE9HSU5fUExVR0lOX05BTUUgPSAnc25hcF9BSUlERScKLyoqIHBvcnRhbCDmnJ/mnJvnmoTmj5Lku7bniYjmnKzvvIjpgIblkJHluLjph4/vvIznoaznvJbnoIHkuLrnnJ/lrp7mianlsZXniYjmnKzvvIzli7/nlKjmnKzljIXniYjmnKzvvInjgIIgKi8KZXhwb3J0IGNvbnN0IExPR0lOX1BMVUdJTl9WRVJTSU9OID0gJzUuMi4wJwovKiog5Li76aKY6ImyIGtpbmTvvIjlr7npvZAgSURFIOeahCBhY3RpdmVDb2xvclRoZW1lLmtpbmTvvJoyID0gRGFya++8ieOAgiAqLwpleHBvcnQgY29uc3QgT0FVVEhfVEhFTUUgPSAnMicKLyoqIOeVjOmdouivreiogO+8iOWvuem9kCBlbnYubGFuZ3VhZ2XvvInjgIIgKi8KZXhwb3J0IGNvbnN0IE9BVVRIX0xPQ0FMRSA9ICd6aC1jbicKCi8qKiDmnoTlu7rmlrDlvI8gSUFNIE9BdXRoIOeahCBwb3J0YWwg5o6I5p2DIFVSTO+8iOWPguaVsOWujOWFqOWvuem9kOecn+WunuaPkuS7tiBidWlsZExvZ2luVXJs77yJ44CCICovCmV4cG9ydCBmdW5jdGlvbiBidWlsZE9BdXRoTG9naW5VcmwocG9ydDogbnVtYmVyLCBwa2NlOiBQa2NlUGFpciwgdGlja2V0SWQ6IHN0cmluZyk6IHN0cmluZyB7CiAgcmV0dXJuIGAke1BPUlRBTF9BVVRIT1JJWkVfQkFTRX0/dGhlbWU9JHtPQVVUSF9USEVNRX0mbG9jYWxlPSR7T0FVVEhfTE9DQUxFfWAKICAgICsgYCZ1cmlfc2NoZW1lPSR7Q0xJRU5UX0lEfSZjbGllbnRfaWQ9JHtDTElFTlRfSUR9JnBvcnQ9JHtwb3J0fWAKICAgIC8vIGNvZGVfY2hhbGxlbmdlX21ldGhvZCDlr7npvZDnnJ/lrp7mj5Lku7YgUEtDRUdlbmVyYXRvci5DT0RFX0NIQUxMRU5HRV9NRVRIT0QgPSAiU0hBLTI1NiIKICAgIC8vIO+8iOmdniBSRkMg5qCH5YeG57yp5YaZIFMyNTbvvJtwb3J0YWwg5Lul5q2k6K+G5YirIE9BdXRoIOaOiOadg++8jOmUmeWAvOS8muWbnumAgOaXpyB0aWNrZXQg5rWB56iL77yJ44CCCiAgICArIGAmY29kZV9jaGFsbGVuZ2U9JHtwa2NlLmNvZGVDaGFsbGVuZ2V9JmNvZGVfY2hhbGxlbmdlX21ldGhvZD1TSEEtMjU2YAogICAgLy8g5rOo5oSP77ya55yf5a6e5o+S5Lu2IFVSTCDkuI3lkKsgYXV0aF9jYWxsYmFja191cmzigJTigJRwb3J0YWwg5LuF5YetIHBvcnQg5Y+C5pWw5p6E6YCg5Zue6LCD44CCCiAgICAvLyDlpJrkvZnnmoQgYXV0aF9jYWxsYmFja191cmwg5Lya6KKrIHBvcnRhbCDop4bkuLrlvILluLjlubblm57pgIDml6fmtYHnqIvvvIzliIfli7/mt7vliqDjgIIKICAgICsgYCZ0aWNrZXRfaWQ9JHt0aWNrZXRJZH0mcGx1Z2luLW5hbWU9JHtMT0dJTl9QTFVHSU5fTkFNRX0mcGx1Z2luLXZlcnNpb249JHtMT0dJTl9QTFVHSU5fVkVSU0lPTn1gCn0KCi8qKiDmlrDlvI8gT0F1dGgg55qE5pys5Zyw5Zue6LCD5pyN5Yqh5Zmo77ya5pS25YiwIGNvZGXvvIjmlrDmtYHnqIvvvInmiJYgc2VjcmV077yI5pen5rWB56iL5Zue6YCA77yJ5ZCO5o2i5Y+W5Yet5o2u5bm2IHJlc29sdmXjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIHN0YXJ0T0F1dGhDYWxsYmFja1NlcnZlcigKICB0aWNrZXRJZDogc3RyaW5nLAogIHBrY2U6IFBrY2VQYWlyLAogIGtleVBhaXI6IERwb3BLZXlQYWlyLAogIG9wdGlvbnM6IExvZ2luRmxvd09wdGlvbnMsCik6IFByb21pc2U8eyBwb3J0OiBudW1iZXI7IHNlcnZlcjogUmV0dXJuVHlwZTx0eXBlb2YgY3JlYXRlU2VydmVyPjsgcmVzdWx0OiBQcm9taXNlPExvZ2luRmxvd1Jlc3VsdD4gfT4gewogIGxldCByZXNvbHZlUmVzdWx0ITogKHZhbHVlOiBMb2dpbkZsb3dSZXN1bHQpID0+IHZvaWQKICBsZXQgcmVqZWN0UmVzdWx0ITogKHJlYXNvbjogdW5rbm93bikgPT4gdm9pZAogIGNvbnN0IHJlc3VsdCA9IG5ldyBQcm9taXNlPExvZ2luRmxvd1Jlc3VsdD4oKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgcmVzb2x2ZVJlc3VsdCA9IHJlc29sdmUKICAgIHJlamVjdFJlc3VsdCA9IHJlamVjdAogIH0pCgogIGNvbnN0IHNlcnZlciA9IGNyZWF0ZVNlcnZlcigocmVxdWVzdCwgcmVzcG9uc2UpID0+IHsKICAgIGNvbnN0IHVybCA9IG5ldyBVUkwocmVxdWVzdC51cmwgPz8gJy8nLCBgaHR0cDovLzEyNy4wLjAuMToke3JlcXVlc3Quc29ja2V0LmxvY2FsUG9ydH1gKQogICAgaWYgKHVybC5wYXRobmFtZSAhPT0gUkVESVJFQ1RfUEFUSCAmJiAhdXJsLnBhdGhuYW1lLnN0YXJ0c1dpdGgoUkVESVJFQ1RfUEFUSCkpIHsKICAgICAgcmVzcG9uc2Uud3JpdGVIZWFkKDQwNCkuZW5kKCdOb3QgZm91bmQnKQogICAgICByZXR1cm4KICAgIH0KICAgIGlmIChyZXF1ZXN0Lm1ldGhvZCA9PT0gJ09QVElPTlMnKSB7CiAgICAgIHJlc3BvbnNlLndyaXRlSGVhZCgyMDQsIENPUlNfSEVBREVSUykuZW5kKCkKICAgICAgcmV0dXJuCiAgICB9CiAgICAvLyDml6fmtYHnqIvlm57pgIDvvJpwb3J0YWwg5Yik5a6aIE9BdXRoIOaOiOadg+S4jeWPr+eUqOaXtuS7pSBzZWNyZXQrcmVkaXJlY3Qg5Zue6LCD44CCCiAgICAvLyDlr7npvZDnnJ/lrp7mj5Lku7bvvJrnq4vljbMgMzA3IOmHjeWumuWQkeWIsCByZWRpcmVjdCDlj4LmlbDvvIzlkI7lj7Dova7or6IgdGlja2V0IOerr+eCueaNouWPluWHreaNruOAggogICAgY29uc3QgY2FsbGJhY2tTZWNyZXQgPSB1cmwuc2VhcmNoUGFyYW1zLmdldCgnc2VjcmV0JykKICAgIGlmIChjYWxsYmFja1NlY3JldCkgewogICAgICBjb25zdCByZWRpcmVjdFRvID0gdXJsLnNlYXJjaFBhcmFtcy5nZXQoJ3JlZGlyZWN0JykgPz8gYnVpbGRQb3J0YWxMb2dpblJlc3VsdFVybCh0cnVlKQogICAgICByZXNwb25zZS53cml0ZUhlYWQoMzA3LCB7IC4uLkNPUlNfSEVBREVSUywgTG9jYXRpb246IHJlZGlyZWN0VG8gfSkuZW5kKCkKICAgICAgdm9pZCBwb2xsRm9yQ3JlZGVudGlhbCh0aWNrZXRJZCwgY2FsbGJhY2tTZWNyZXQsIHsKICAgICAgICAuLi5vcHRpb25zLAogICAgICAgIHBsdWdpbk5hbWU6IExPR0lOX1BMVUdJTl9OQU1FLAogICAgICAgIHBsdWdpblZlcnNpb246IExPR0lOX1BMVUdJTl9WRVJTSU9OLAogICAgICB9KS50aGVuKAogICAgICAgIChjcmVkZW50aWFsKSA9PiByZXNvbHZlUmVzdWx0KHsgYWNjZXNzOiBKU09OLnN0cmluZ2lmeShjcmVkZW50aWFsKSwgZXhwaXJlczogZXhwaXJlc0Zyb21DcmVkZW50aWFsKGNyZWRlbnRpYWwpLCBsb2dpblVybDogJycgfSksCiAgICAgICAgKGVycm9yKSA9PiByZWplY3RSZXN1bHQoZXJyb3IpLAogICAgICApCiAgICAgIHJldHVybgogICAgfQogICAgY29uc3QgY29kZSA9IHVybC5zZWFyY2hQYXJhbXMuZ2V0KCdjb2RlJykKICAgIGlmIChjb2RlKSB7CiAgICAgIC8vIGxvY2FsUG9ydCDlnKjnm5HlkKzkuK3nmoTmnI3liqHlmajkuIrlv4XnhLblrZjlnKjvvJs/PyAwIOS7heeUqOS6juexu+Wei+aUtueqhOOAggogICAgICB2b2lkIGV4Y2hhbmdlQXV0aG9yaXphdGlvbkNvZGUoY29kZSwgcGtjZS5jb2RlVmVyaWZpZXIsIHJlcXVlc3Quc29ja2V0LmxvY2FsUG9ydCA/PyAwLCBrZXlQYWlyLCBvcHRpb25zLmZldGNoZXIpLnRoZW4oCiAgICAgICAgKHRva2VuKSA9PiB7CiAgICAgICAgICBjb25zdCBjcmVkZW50aWFsID0gY3JlZGVudGlhbEZyb21Ub2tlblJlc3BvbnNlKHRva2VuLCBwa2NlLCBrZXlQYWlyKQogICAgICAgICAgLy8g5a+56b2Q55yf5a6e5o+S5Lu277ya5o2i5Y+W5oiQ5Yqf5ZCOIDMwNyDph43lrprlkJHmtY/op4jlmajliLAgcG9ydGFsIOeZu+W9lee7k+aenOmhteOAggogICAgICAgICAgcmVzcG9uc2Uud3JpdGVIZWFkKDMwNywgeyAuLi5DT1JTX0hFQURFUlMsIExvY2F0aW9uOiBidWlsZFBvcnRhbExvZ2luUmVzdWx0VXJsKHRydWUpIH0pLmVuZCgpCiAgICAgICAgICByZXNvbHZlUmVzdWx0KHsgYWNjZXNzOiBKU09OLnN0cmluZ2lmeShjcmVkZW50aWFsKSwgZXhwaXJlczogZXhwaXJlc0Zyb21DcmVkZW50aWFsKGNyZWRlbnRpYWwpLCBsb2dpblVybDogJycgfSkKICAgICAgICB9LAogICAgICAgIChlcnJvcikgPT4gewogICAgICAgICAgcmVzcG9uc2Uud3JpdGVIZWFkKDMwNywgeyAuLi5DT1JTX0hFQURFUlMsIExvY2F0aW9uOiBidWlsZFBvcnRhbExvZ2luUmVzdWx0VXJsKGZhbHNlKSB9KS5lbmQoKQogICAgICAgICAgcmVqZWN0UmVzdWx0KGVycm9yKQogICAgICAgIH0sCiAgICAgICkKICAgICAgcmV0dXJuCiAgICB9CiAgICByZXNwb25zZS53cml0ZUhlYWQoNDAwKS5lbmQoJ01pc3NpbmcgYXV0aG9yaXphdGlvbiBjb2RlIG9yIHNlY3JldCcpCiAgfSkKCiAgcmV0dXJuIGxpc3Rlbk9uQ2FsbGJhY2tQb3J0KHNlcnZlcikudGhlbigocG9ydCkgPT4gKHsgcG9ydCwgc2VydmVyLCByZXN1bHQgfSkpCn0KCi8qKiDmlrDlvI8gT0F1dGgg5Zue6LCD562J5b6F6aKE566X77yI5rWP6KeI5Zmo5omT5byAICsg55So5oi35pON5L2c77yMMTgwIOenku+8ieOAgiAqLwpjb25zdCBPQVVUSF9DQUxMQkFDS19USU1FT1VUX01TID0gMTgwXzAwMAovKiog5Zue6LCD56uv5Y+j5LiL6ZmQ77yI5a+56b2Q55yf5a6e5o+S5Lu25a+55Zue6LCD56uv5Y+j55qEIOKJpTEwMDAwIOimgeaxgu+8ieOAgiAqLwpjb25zdCBNSU5fQ0FMTEJBQ0tfUE9SVCA9IDEwXzAwMAoKLyoqIOWQr+WKqOWbnuiwg+acjeWKoeWZqOW5tuehruS/neebkeWQrOerr+WPoyDiiaUxMDAwMO+8iOecn+WunuaPkuS7tuimgeaxgu+8jOS9juerr+WPo+S8muiiqyBwb3J0YWwg5ouS57ud77yJ44CCICovCmZ1bmN0aW9uIGxpc3Rlbk9uQ2FsbGJhY2tQb3J0KAogIHNlcnZlcjogUmV0dXJuVHlwZTx0eXBlb2YgY3JlYXRlU2VydmVyPiwKKTogUHJvbWlzZTxudW1iZXI+IHsKICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgY29uc3QgdHJ5TGlzdGVuID0gKHBvcnQ6IG51bWJlcikgPT4gewogICAgICBzZXJ2ZXIub25jZSgnZXJyb3InLCByZWplY3QpCiAgICAgIHNlcnZlci5saXN0ZW4ocG9ydCwgJzEyNy4wLjAuMScsICgpID0+IHsKICAgICAgICBjb25zdCBhZGRyZXNzID0gc2VydmVyLmFkZHJlc3MoKQogICAgICAgIGNvbnN0IGFzc2lnbmVkID0gdHlwZW9mIGFkZHJlc3MgPT09ICdvYmplY3QnICYmIGFkZHJlc3MgPyBhZGRyZXNzLnBvcnQgOiAwCiAgICAgICAgaWYgKGFzc2lnbmVkID49IE1JTl9DQUxMQkFDS19QT1JUKSB7CiAgICAgICAgICByZXNvbHZlKGFzc2lnbmVkKQogICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIC8vIOerr+WPoyA8IDEwMDAw77ya5YWz6Zet5ZCO55So6ZqP5py6IFsxMDAwMCwgNjU1MzVdIOerr+WPo+mHjeivle+8iOWvuem9kOecn+WunuaPkuS7tu+8ieOAggogICAgICAgIHNlcnZlci5jbG9zZSgoKSA9PiB7CiAgICAgICAgICBjb25zdCByZXRyeSA9IE1hdGguZmxvb3IoTWF0aC5yYW5kb20oKSAqICg2NV81MzYgLSBNSU5fQ0FMTEJBQ0tfUE9SVCkpICsgTUlOX0NBTExCQUNLX1BPUlQKICAgICAgICAgIHRyeUxpc3RlbihyZXRyeSkKICAgICAgICB9KQogICAgICB9KQogICAgfQogICAgdHJ5TGlzdGVuKDApCiAgfSkKfQoKLyoqCiAqIOW3suWQr+WKqOS9huWwmuacquWujOaIkOeahCBPQXV0aCDnmbvlvZXmtYHnqIvjgIIKICoKICog5ouG5Ye66L+Z5LiA5bGC5piv5Li65LqG5pSv5oyBKirkuKTmraXlvI/nmbvlvZUqKu+8iENoYW5uZWwgUGFjayDnmoTjgIwrIOaWsOW7uui0puWPt+OAje+8ie+8mgogKiDosIPnlKjmlrnlhYjmi7/liLAgYGxvZ2luVXJsYCDnq4vliLvmiZPlvIDnqpflj6PvvIzlho3oh6rooYwgYXdhaXQgYHJlc3VsdGDjgIIKICoKICog5Li65LuA5LmI5b+F6aG75ouG77ya5rWP6KeI5Zmo5Y+q5Zyo55So5oi354K55Ye75ZCO55qE55+t5pqC56qX5Y+j77yIdHJhbnNpZW50IGFjdGl2YXRpb27vvIwKICog57qmIDUg56eS77yJ5YaF5YWB6K64IGB3aW5kb3cub3BlbmDjgILoi6XmiorjgIzotbfmnI3liqHlmagg4oaSIOaJk+W8gOa1j+iniOWZqCDihpIg562J55So5oi35o6I5p2D44CNCiAqIOaVtOS4qua1geeoi+WBmuaIkOS4gOasoemYu+Whnuiwg+eUqO+8jOiwg+eUqOaWueaLv+WIsCBVUkwg5pe25omL5Yq/5pep5bey6L+H5pyf77yMYHdpbmRvdy5vcGVuYAogKiDkvJrooqvlvLnnqpfmi6bmiKrlmajmi5Lnu53jgIIKICovCmV4cG9ydCBpbnRlcmZhY2UgU3RhcnRlZE9BdXRoRmxvdyB7CiAgLyoqIOWxleekuue7meeUqOaIt+eahOeZu+W9lSBVUkzjgIIgKi8KICBsb2dpblVybDogc3RyaW5nCiAgLyoqIOeUqOaIt+WujOaIkOaOiOadg++8iOaIlui2heaXti/lpLHotKXvvInlkI7okL3lrprnmoTnu5PmnpzjgIIgKi8KICByZXN1bHQ6IFByb21pc2U8TG9naW5GbG93UmVzdWx0PgogIC8qKiDlhbPpl63lm57osIPmnI3liqHlmajvvJsqKuW5guetiSoq77yM5Y+v6YeN5aSN6LCD55So44CCICovCiAgY2xvc2U6ICgpID0+IFByb21pc2U8dm9pZD4KfQoKLyoqCiAqIOWQr+WKqCBPQXV0aCDnmbvlvZXmtYHnqIvlubYqKueri+WNs+i/lOWbnioq55m75b2VIFVSTO+8iOS4jeaJk+W8gOa1j+iniOWZqOOAgeS4jeetieeUqOaIt++8ieOAggogKgogKiBgcmVzdWx0YCDlt7LlhoXnva7otoXml7bvvJrkuKTmraXlvI/ot6/lvoTmsqHmnInlpJblsYIgdHJ5L2ZpbmFsbHkg5YWc5bqV77yMCiAqIOiLpei2heaXtuS4jeWcqOatpOWkhOeUn+aViO+8jOWbnuiwg+acjeWKoeWZqOS8muS4gOebtOaMguedgOOAggogKiDnu5PmnpzkuIDml6bokL3lrprlsLHoh6rliqjlhbPpl63mnI3liqHlmajvvIzpgb/lhY3kuKTmraXlvI/ot6/lvoTms4TmvI/nm5HlkKznq6/lj6PjgIIKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzdGFydE9BdXRoRmxvdyhvcHRpb25zOiBMb2dpbkZsb3dPcHRpb25zID0ge30pOiBQcm9taXNlPFN0YXJ0ZWRPQXV0aEZsb3c+IHsKICBjb25zdCB0aWNrZXRJZCA9IHJhbmRvbUJ5dGVzKDMyKS50b1N0cmluZygnaGV4JykKICBjb25zdCBwa2NlID0gZ2VuZXJhdGVQa2NlUGFpcigpCiAgY29uc3Qga2V5UGFpciA9IGF3YWl0IGdlbmVyYXRlRHBvcEtleVBhaXIoKQogIGNvbnN0IHsgcG9ydCwgc2VydmVyLCByZXN1bHQgfSA9IGF3YWl0IHN0YXJ0T0F1dGhDYWxsYmFja1NlcnZlcih0aWNrZXRJZCwgcGtjZSwga2V5UGFpciwgb3B0aW9ucykKICBjb25zdCBsb2dpblVybCA9IGJ1aWxkT0F1dGhMb2dpblVybChwb3J0LCBwa2NlLCB0aWNrZXRJZCkKCiAgbGV0IGNsb3NlZCA9IGZhbHNlCiAgY29uc3QgY2xvc2UgPSBhc3luYyAoKTogUHJvbWlzZTx2b2lkPiA9PiB7CiAgICBpZiAoY2xvc2VkKSByZXR1cm4KICAgIGNsb3NlZCA9IHRydWUKICAgIGF3YWl0IG5ldyBQcm9taXNlPHZvaWQ+KChyZXNvbHZlKSA9PiBzZXJ2ZXIuY2xvc2UoKCkgPT4gcmVzb2x2ZSgpKSkKICB9CgogIGNvbnN0IHJlc3VsdFdpdGhVcmwgPSBQcm9taXNlLnJhY2UoWwogICAgcmVzdWx0LAogICAgbmV3IFByb21pc2U8bmV2ZXI+KChfLCByZWplY3QpID0+IHsKICAgICAgY29uc3QgdGltZXIgPSBzZXRUaW1lb3V0KCgpID0+IHJlamVjdChuZXcgRXJyb3IoJ0NvZGVBcnRzIE9BdXRoIGxvZ2luIHRpbWVkIG91dCcpKSwgT0FVVEhfQ0FMTEJBQ0tfVElNRU9VVF9NUykKICAgICAgdGltZXIudW5yZWY/LigpCiAgICB9KSwKICBdKS50aGVuKChvdXRjb21lKSA9PiAoeyAuLi5vdXRjb21lLCBsb2dpblVybCB9KSkKCiAgLy8g5YWI5oyC5LiA5Liq56m65aSE55CG5Zmo77ya57uT5p6c5Y+v6IO95Zyo6LCD55So5pa5IGF3YWl0IOS5i+WJjeWwseiQveWumu+8iOeUqOaIt+aOiOadg+aegeW/q+OAgQogIC8vIOaIlueri+WIu+i2heaXtu+8ie+8jOmCo+S4gOauteeql+WPo+mHjCBOb2RlIOS8muaKiuWug+W9k+aIkOacquWkhOeQhuaLkue7neW5tuaJk+WNsOWRiuitpuOAggogIHJlc3VsdFdpdGhVcmwuY2F0Y2goKCkgPT4ge30pLmZpbmFsbHkoKCkgPT4geyB2b2lkIGNsb3NlKCkgfSkKCiAgcmV0dXJuIHsgbG9naW5VcmwsIHJlc3VsdDogcmVzdWx0V2l0aFVybCwgY2xvc2UgfQp9CgovKioKICog6L+Q6KGM5a6M5pW055qE5paw5byPIElBTSBPQXV0aCDnmbvlvZXmtYHnqIvvvIjpu5jorqTnmbvlvZXmlrnlvI/vvInjgIIKICoKICog6Zi75aGe6K+t5LmJ77ya5omT5byA5rWP6KeI5Zmo5bm2562J5b6F55So5oi35a6M5oiQ5o6I5p2D5ZCO5omN6L+U5Zue44CCCiAqIOmcgOimgeOAjOeri+WNs+aLv+WIsCBVUkzjgI3nmoTlnLrmma/vvIhDaGFubmVsIFBhY2sg5Lik5q2l5byP55m75b2V77yJ6K+355SoIHtAbGluayBzdGFydE9BdXRoRmxvd33jgIIKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBydW5PQXV0aEZsb3cob3B0aW9uczogTG9naW5GbG93T3B0aW9ucyA9IHt9KTogUHJvbWlzZTxMb2dpbkZsb3dSZXN1bHQ+IHsKICBjb25zdCBzdGFydGVkID0gYXdhaXQgc3RhcnRPQXV0aEZsb3cob3B0aW9ucykKICB0cnkgewogICAgY29uc3Qgb3BlbmVyID0gb3B0aW9ucy5vcGVuQnJvd3NlciA/PyBvcGVuQnJvd3NlcgogICAgYXdhaXQgb3BlbmVyKHN0YXJ0ZWQubG9naW5VcmwpCiAgICByZXR1cm4gYXdhaXQgc3RhcnRlZC5yZXN1bHQKICB9IGZpbmFsbHkgewogICAgYXdhaXQgc3RhcnRlZC5jbG9zZSgpCiAgfQp9Cg==
+import { createServer } from 'node:http'
+import { spawn } from 'node:child_process'
+import { getRandomValues, randomUUID, randomBytes } from 'node:crypto'
+import type { CodeArtsCredential, CodeArtsCredentialResponse, LoginFlowOptions, LoginFlowResult } from './types.js'
+import {
+  CLIENT_ID, REDIRECT_PATH, credentialFromTokenResponse, exchangeAuthorizationCode,
+  generateDpopKeyPair, generatePkcePair,
+} from './oauth.js'
+import type { DpopKeyPair, PkcePair } from './oauth.js'
+
+export const CODEARTS_LOGIN_BASE = 'https://devcloud.cn-north-4.huaweicloud.com/doer/redirect'
+export const HUAWEI_AUTH_BASE = 'https://auth.huaweicloud.com/authui/login.html'
+export const CREDENTIAL_ENDPOINT = 'https://snap-access.cn-north-4.myhuaweicloud.com/snap-manager/v1/login/ticket'
+
+const PLUGIN_NAME = 'snap_jetbrains'
+const PLUGIN_VERSION = '26.3.3'
+
+/** 与重定向流程共享的随机 64 字符小写十六进制密钥。 */
+export function generateRandomSecret(): string {
+  const bytes = getRandomValues(new Uint8Array(32))
+  return Array.from(bytes).map((b) => b.toString(16).padStart(2, '0')).join('')
+}
+
+/** 构建 doer/redirect URL 及包裹它的华为认证页面 URL。 */
+export function buildLoginUrl(port: number, ticketId: string): { redirectUrl: string; loginUrl: string } {
+  const callbackUrl = `http://127.0.0.1:${port}/authentication`
+  const redirectUrl = `${CODEARTS_LOGIN_BASE}?IdeaType=jetbrains&auth_callback_url=${encodeURIComponent(callbackUrl)}&plugin-name=${PLUGIN_NAME}&plugin-version=${PLUGIN_VERSION}&ticket_id=${encodeURIComponent(ticketId)}`
+  const loginUrl = `${HUAWEI_AUTH_BASE}?service=${encodeURIComponent(redirectUrl)}`
+  return { redirectUrl, loginUrl }
+}
+
+/** 将一次 ticket 响应归一化为凭据，未完成时返回 null。 */
+export function parseCredentialResponse(data: CodeArtsCredentialResponse): CodeArtsCredential | null {
+  if (data.credential) {
+    const access = data.credential.access ?? ''
+    const st = data.credential.securitytoken ?? data.credential.securityToken ?? ''
+    if (access && st) {
+      return {
+        access_key_id: access,
+        secret_access_key: data.credential.secret ?? '',
+        security_token: st,
+        expires_at: data.credential.expires_at ?? data.credential.expiresAt ?? '',
+        domain_id: data.domain_id ?? '',
+        user_id: data.user_id ?? '',
+        user_name: data.user_name ?? '',
+      }
+    }
+  }
+  if (data.result) {
+    const ak = data.result.accessKeyId ?? ''
+    const st = data.result.securityToken ?? ''
+    if (ak && st) {
+      return {
+        access_key_id: ak,
+        secret_access_key: data.result.secretAccessKey ?? '',
+        security_token: st,
+        expires_at: data.result.expiration ?? data.result.expiresAt ?? '',
+      }
+    }
+  }
+  return null
+}
+
+/** 凭据的过期时间戳（毫秒）；时间戳无法解析时回退为 +24 小时。 */
+export function expiresFromCredential(credential: CodeArtsCredential): number {
+  if (credential.expires_at) {
+    const parsed = Date.parse(credential.expires_at)
+    if (!Number.isNaN(parsed)) return parsed
+  }
+  return Date.now() + 86_400_000
+}
+
+/**
+ * 轮询 ticket 端点，直到收到完整凭据或尝试
+ * 次数耗尽。瞬时失败会被跳过，不会视为致命错误。
+ */
+export async function pollForCredential(
+  ticketId: string,
+  secret: string,
+  options: { fetcher?: typeof fetch; maxAttempts?: number; pluginName?: string; pluginVersion?: string } = {},
+): Promise<CodeArtsCredential> {
+  const fetcher = options.fetcher ?? fetch
+  const maxAttempts = options.maxAttempts ?? 120
+  const pluginName = options.pluginName ?? PLUGIN_NAME
+  const pluginVersion = options.pluginVersion ?? PLUGIN_VERSION
+  const url = `${CREDENTIAL_ENDPOINT}?ticket_id=${encodeURIComponent(ticketId)}&secret=${encodeURIComponent(secret)}`
+  for (let i = 0; i < maxAttempts; i++) {
+    if (i > 0) await new Promise((resolve) => setTimeout(resolve, 1000))
+    let response: Response
+    try {
+      response = await fetcher(url, {
+        method: 'GET',
+        headers: {
+          'Content-Type': 'application/json;charset=UTF-8',
+          'plugin-name': pluginName,
+          'plugin-version': pluginVersion,
+        },
+      })
+    } catch {
+      continue
+    }
+    if (!response.ok) continue
+    let data: CodeArtsCredentialResponse | null
+    try {
+      data = (await response.json()) as CodeArtsCredentialResponse
+    } catch {
+      continue
+    }
+    const credential = data ? parseCredentialResponse(data) : null
+    if (credential) return credential
+  }
+  throw new Error('CodeArts login timed out')
+}
+
+/**
+ * 使用平台默认打开器打开 URL；永不抛出异常。
+ *
+ * ⚠️ **「永不抛出」必须靠 `'error'` 监听器兑现**（真实缺陷，2026-10-03）。
+ *
+ * `spawn` 的失败（`ENOENT` / `EACCES`）是以**异步 `'error'` 事件**上报的，
+ * 外层 `try/catch` **接不住**它。而 `ChildProcess` 是 EventEmitter ——
+ * `'error'` 没有监听器时会被 `throw` 成**未捕获异常**。
+ *
+ * POSIX 上这很容易踩：无桌面环境的 `open`（macOS）/ `xdg-open`（Linux）
+ * 常常不存在 ⇒ `ENOENT` ⇒ **直接把宿主进程带走**。
+ * （Windows 的 `cmd` 恒存在，所以只在 POSIX 上暴露 —— 典型的「本地测不出来」。）
+ *
+ * ⚠️ 用 `child.unref()` + 监听器，不能只 `unref` 就完事：前者让父进程
+ * 不因它挂起，后者补上缺失的监听器，二者缺一不可。
+ */
+export function openBrowser(url: string): void {
+  const warn = (error: unknown): void => {
+    console.error('[codearts-auth] failed to open browser; open manually:', url, error)
+  }
+  const win = process.platform === 'win32'
+  if (win) {
+    // Windows 下 cmd /c start 会把 URL 中每个 '&' 当作命令分隔符，导致参数被截断
+    // （浏览器只收到 '?theme=2'）。必须把整个 URL 加引号作为单个参数传给 cmd，
+    // 并用 windowsVerbatimArguments 关闭 Node 的二次转义。start 的窗口标题参数
+    // 必须显式传 '""'——空字符串参数会被 Node 丢弃，start 会把 URL 当成标题。
+    const args = ['/c', 'start', '""', `"${url}"`]
+    try {
+      const child = spawn('cmd', args, { detached: true, stdio: 'ignore', windowsVerbatimArguments: true })
+      child.on('error', warn)
+      child.unref()
+      return
+    } catch (error) {
+      warn(error)
+      return
+    }
+  }
+  const cmd = process.platform === 'darwin' ? 'open' : 'xdg-open'
+  try {
+    const child = spawn(cmd, [url], { detached: true, stdio: 'ignore' })
+    child.on('error', warn)
+    child.unref()
+  } catch (error) {
+    warn(error)
+  }
+}
+
+const CORS_HEADERS = {
+  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
+  'Access-Control-Allow-Headers': 'Content-Type, Authorization, X-Requested-With',
+  'Access-Control-Max-Age': '86400',
+}
+
+function pickToken(params: URLSearchParams): string {
+  return params.get('token')
+    ?? params.get('access_token')
+    ?? params.get('accessToken')
+    ?? params.get('authCode')
+    ?? ''
+}
+
+/** 浏览器重定向的本地回调服务器；当某个分支完成时 resolve `result`。 */
+export function startCallbackServer(
+  ticketId: string,
+  secret: string,
+  options: LoginFlowOptions,
+): Promise<{ port: number; server: ReturnType<typeof createServer>; result: Promise<LoginFlowResult> }> {
+  let resolveResult!: (value: LoginFlowResult) => void
+  let rejectResult!: (reason: unknown) => void
+  const result = new Promise<LoginFlowResult>((resolve, reject) => {
+    resolveResult = resolve
+    rejectResult = reject
+  })
+
+  const server = createServer((request, response) => {
+    const url = new URL(request.url ?? '/', `http://127.0.0.1:${request.socket.localPort}`)
+    if (url.pathname !== '/authentication' && !url.pathname.startsWith('/authentication')) {
+      response.writeHead(404).end('Not found')
+      return
+    }
+    if (request.method === 'OPTIONS') {
+      response.writeHead(204, CORS_HEADERS).end()
+      return
+    }
+    const params = url.searchParams
+    const directToken = pickToken(params)
+    if (directToken) {
+      response.writeHead(200, CORS_HEADERS).end()
+      resolveResult({ access: directToken, expires: Date.now() + 86_400_000, loginUrl: '' })
+      return
+    }
+    const fingerprint = params.get('fingerprint')
+    if (fingerprint) {
+      try {
+        const decoded = Buffer.from(fingerprint, 'base64').toString()
+        const fpToken = pickToken(new URL(decoded).searchParams)
+        if (fpToken) {
+          response.writeHead(200, CORS_HEADERS).end()
+          resolveResult({ access: fpToken, expires: Date.now() + 86_400_000, loginUrl: '' })
+          return
+        }
+      } catch {
+        /* fingerprint 格式错误：继续到 400 */
+      }
+    }
+    const callbackSecret = params.get('secret')
+    if (callbackSecret) {
+      response.writeHead(200, CORS_HEADERS).end()
+      void pollForCredential(ticketId, callbackSecret, options).then(
+        (credential) => resolveResult({
+          access: JSON.stringify(credential),
+          expires: expiresFromCredential(credential),
+          loginUrl: '',
+        }),
+        (error) => rejectResult(error),
+      )
+      return
+    }
+    response.writeHead(400).end('Missing token or secret')
+  })
+
+  return new Promise((resolveStart, rejectStart) => {
+    server.on('error', (error) => rejectStart(error))
+    server.listen(0, '127.0.0.1', () => {
+      const address = server.address()
+      const port = typeof address === 'object' && address ? address.port : 0
+      resolveStart({ port, server, result })
+    })
+  })
+}
+
+/** 运行完整的浏览器登录流程，返回已存储的凭据值。 */
+export async function runLoginFlow(options: LoginFlowOptions = {}): Promise<LoginFlowResult> {
+  const ticketId = randomUUID()
+  const secret = generateRandomSecret()
+  const { port, server, result } = await startCallbackServer(ticketId, secret, options)
+  const { loginUrl } = buildLoginUrl(port, ticketId)
+  try {
+    const opener = options.openBrowser ?? openBrowser
+    await opener(loginUrl)
+    const outcome = await result
+    return { ...outcome, loginUrl }
+  } finally {
+    await new Promise((resolve) => server.close(resolve))
+  }
+}
+
+/** 新式 IAM OAuth 的 portal 授权端点（对齐真实插件的 getPortalHost + /authorize）。 */
+export const PORTAL_AUTHORIZE_BASE = 'https://codearts.huaweicloud.com/portal/authorize'
+/** portal 登录结果页（登录完成后重定向目标，对齐真实插件回调处理器的 login_succeed 页）。 */
+export const PORTAL_LOGIN_BASE = 'https://codearts.huaweicloud.com/portal/login'
+
+/** 构建 portal 登录结果页 URL（真实插件在回调成功后 307 重定向到此页）。 */
+export function buildPortalLoginResultUrl(succeeded: boolean): string {
+  return `${PORTAL_LOGIN_BASE}?login_succeed=${succeeded}&uri_scheme=${CLIENT_ID}&locale=${OAUTH_LOCALE}`
+}
+/** portal 期望的插件名（逆向常量，硬编码）。 */
+export const LOGIN_PLUGIN_NAME = 'snap_AIIDE'
+/** portal 期望的插件版本（逆向常量，硬编码为真实扩展版本，勿用本包版本）。 */
+export const LOGIN_PLUGIN_VERSION = '5.2.0'
+/** 主题色 kind（对齐 IDE 的 activeColorTheme.kind：2 = Dark）。 */
+export const OAUTH_THEME = '2'
+/** 界面语言（对齐 env.language）。 */
+export const OAUTH_LOCALE = 'zh-cn'
+
+/** 构建新式 IAM OAuth 的 portal 授权 URL（参数完全对齐真实插件 buildLoginUrl）。 */
+export function buildOAuthLoginUrl(port: number, pkce: PkcePair, ticketId: string): string {
+  return `${PORTAL_AUTHORIZE_BASE}?theme=${OAUTH_THEME}&locale=${OAUTH_LOCALE}`
+    + `&uri_scheme=${CLIENT_ID}&client_id=${CLIENT_ID}&port=${port}`
+    // code_challenge_method 对齐真实插件 PKCEGenerator.CODE_CHALLENGE_METHOD = "SHA-256"
+    // （非 RFC 标准缩写 S256；portal 以此识别 OAuth 授权，错值会回退旧 ticket 流程）。
+    + `&code_challenge=${pkce.codeChallenge}&code_challenge_method=SHA-256`
+    // 注意：真实插件 URL 不含 auth_callback_url——portal 仅凭 port 参数构造回调。
+    // 多余的 auth_callback_url 会被 portal 视为异常并回退旧流程，切勿添加。
+    + `&ticket_id=${ticketId}&plugin-name=${LOGIN_PLUGIN_NAME}&plugin-version=${LOGIN_PLUGIN_VERSION}`
+}
+
+/** 新式 OAuth 的本地回调服务器：收到 code（新流程）或 secret（旧流程回退）后换取凭据并 resolve。 */
+export function startOAuthCallbackServer(
+  ticketId: string,
+  pkce: PkcePair,
+  keyPair: DpopKeyPair,
+  options: LoginFlowOptions,
+): Promise<{ port: number; server: ReturnType<typeof createServer>; result: Promise<LoginFlowResult> }> {
+  let resolveResult!: (value: LoginFlowResult) => void
+  let rejectResult!: (reason: unknown) => void
+  const result = new Promise<LoginFlowResult>((resolve, reject) => {
+    resolveResult = resolve
+    rejectResult = reject
+  })
+
+  const server = createServer((request, response) => {
+    const url = new URL(request.url ?? '/', `http://127.0.0.1:${request.socket.localPort}`)
+    if (url.pathname !== REDIRECT_PATH && !url.pathname.startsWith(REDIRECT_PATH)) {
+      response.writeHead(404).end('Not found')
+      return
+    }
+    if (request.method === 'OPTIONS') {
+      response.writeHead(204, CORS_HEADERS).end()
+      return
+    }
+    // 旧流程回退：portal 判定 OAuth 授权不可用时以 secret+redirect 回调。
+    // 对齐真实插件：立即 307 重定向到 redirect 参数，后台轮询 ticket 端点换取凭据。
+    const callbackSecret = url.searchParams.get('secret')
+    if (callbackSecret) {
+      const redirectTo = url.searchParams.get('redirect') ?? buildPortalLoginResultUrl(true)
+      response.writeHead(307, { ...CORS_HEADERS, Location: redirectTo }).end()
+      void pollForCredential(ticketId, callbackSecret, {
+        ...options,
+        pluginName: LOGIN_PLUGIN_NAME,
+        pluginVersion: LOGIN_PLUGIN_VERSION,
+      }).then(
+        (credential) => resolveResult({ access: JSON.stringify(credential), expires: expiresFromCredential(credential), loginUrl: '' }),
+        (error) => rejectResult(error),
+      )
+      return
+    }
+    const code = url.searchParams.get('code')
+    if (code) {
+      // localPort 在监听中的服务器上必然存在；?? 0 仅用于类型收窄。
+      void exchangeAuthorizationCode(code, pkce.codeVerifier, request.socket.localPort ?? 0, keyPair, options.fetcher).then(
+        (token) => {
+          const credential = credentialFromTokenResponse(token, pkce, keyPair)
+          // 对齐真实插件：换取成功后 307 重定向浏览器到 portal 登录结果页。
+          response.writeHead(307, { ...CORS_HEADERS, Location: buildPortalLoginResultUrl(true) }).end()
+          resolveResult({ access: JSON.stringify(credential), expires: expiresFromCredential(credential), loginUrl: '' })
+        },
+        (error) => {
+          response.writeHead(307, { ...CORS_HEADERS, Location: buildPortalLoginResultUrl(false) }).end()
+          rejectResult(error)
+        },
+      )
+      return
+    }
+    response.writeHead(400).end('Missing authorization code or secret')
+  })
+
+  return listenOnCallbackPort(server).then((port) => ({ port, server, result }))
+}
+
+/** 新式 OAuth 回调等待预算（浏览器打开 + 用户操作，180 秒）。 */
+const OAUTH_CALLBACK_TIMEOUT_MS = 180_000
+/** 回调端口下限（对齐真实插件对回调端口的 ≥10000 要求）。 */
+const MIN_CALLBACK_PORT = 10_000
+
+/** 启动回调服务器并确保监听端口 ≥10000（真实插件要求，低端口会被 portal 拒绝）。 */
+function listenOnCallbackPort(
+  server: ReturnType<typeof createServer>,
+): Promise<number> {
+  return new Promise((resolve, reject) => {
+    const tryListen = (port: number) => {
+      server.once('error', reject)
+      server.listen(port, '127.0.0.1', () => {
+        const address = server.address()
+        const assigned = typeof address === 'object' && address ? address.port : 0
+        if (assigned >= MIN_CALLBACK_PORT) {
+          resolve(assigned)
+          return
+        }
+        // 端口 < 10000：关闭后用随机 [10000, 65535] 端口重试（对齐真实插件）。
+        server.close(() => {
+          const retry = Math.floor(Math.random() * (65_536 - MIN_CALLBACK_PORT)) + MIN_CALLBACK_PORT
+          tryListen(retry)
+        })
+      })
+    }
+    tryListen(0)
+  })
+}
+
+/**
+ * 已启动但尚未完成的 OAuth 登录流程。
+ *
+ * 拆出这一层是为了支持**两步式登录**（Channel Pack 的「+ 新建账号」）：
+ * 调用方先拿到 `loginUrl` 立刻打开窗口，再自行 await `result`。
+ *
+ * 为什么必须拆：浏览器只在用户点击后的短暂窗口（transient activation，
+ * 约 5 秒）内允许 `window.open`。若把「起服务器 → 打开浏览器 → 等用户授权」
+ * 整个流程做成一次阻塞调用，调用方拿到 URL 时手势早已过期，`window.open`
+ * 会被弹窗拦截器拒绝。
+ */
+export interface StartedOAuthFlow {
+  /** 展示给用户的登录 URL。 */
+  loginUrl: string
+  /** 用户完成授权（或超时/失败）后落定的结果。 */
+  result: Promise<LoginFlowResult>
+  /** 关闭回调服务器；**幂等**，可重复调用。 */
+  close: () => Promise<void>
+}
+
+/**
+ * 启动 OAuth 登录流程并**立即返回**登录 URL（不打开浏览器、不等用户）。
+ *
+ * `result` 已内置超时：两步式路径没有外层 try/finally 兜底，
+ * 若超时不在此处生效，回调服务器会一直挂着。
+ * 结果一旦落定就自动关闭服务器，避免两步式路径泄漏监听端口。
+ */
+export async function startOAuthFlow(options: LoginFlowOptions = {}): Promise<StartedOAuthFlow> {
+  const ticketId = randomBytes(32).toString('hex')
+  const pkce = generatePkcePair()
+  const keyPair = await generateDpopKeyPair()
+  const { port, server, result } = await startOAuthCallbackServer(ticketId, pkce, keyPair, options)
+  const loginUrl = buildOAuthLoginUrl(port, pkce, ticketId)
+
+  let closed = false
+  const close = async (): Promise<void> => {
+    if (closed) return
+    closed = true
+    await new Promise<void>((resolve) => server.close(() => resolve()))
+  }
+
+  const resultWithUrl = Promise.race([
+    result,
+    new Promise<never>((_, reject) => {
+      const timer = setTimeout(() => reject(new Error('CodeArts OAuth login timed out')), OAUTH_CALLBACK_TIMEOUT_MS)
+      timer.unref?.()
+    }),
+  ]).then((outcome) => ({ ...outcome, loginUrl }))
+
+  // 先挂一个空处理器：结果可能在调用方 await 之前就落定（用户授权极快、
+  // 或立刻超时），那一段窗口里 Node 会把它当成未处理拒绝并打印告警。
+  resultWithUrl.catch(() => {}).finally(() => { void close() })
+
+  return { loginUrl, result: resultWithUrl, close }
+}
+
+/**
+ * 运行完整的新式 IAM OAuth 登录流程（默认登录方式）。
+ *
+ * 阻塞语义：打开浏览器并等待用户完成授权后才返回。
+ * 需要「立即拿到 URL」的场景（Channel Pack 两步式登录）请用 {@link startOAuthFlow}。
+ */
+export async function runOAuthFlow(options: LoginFlowOptions = {}): Promise<LoginFlowResult> {
+  const started = await startOAuthFlow(options)
+  try {
+    const opener = options.openBrowser ?? openBrowser
+    await opener(started.loginUrl)
+    return await started.result
+  } finally {
+    await started.close()
+  }
+}

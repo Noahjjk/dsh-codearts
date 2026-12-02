@@ -1,1 +1,225 @@
-aW1wb3J0IHsgY3JlZGVudGlhbFJlZiwgdHlwZSBDcmVkZW50aWFsUmVmIH0gZnJvbSAnQGRlZXBzZWVrLWFpL2RzaC1jcmVkZW50aWFscycKaW1wb3J0IHsgc2FuaXRpemVQZXJtYW5lbnRMb2NrcyB9IGZyb20gJy4vY2hhbm5lbC1wYWNrLXN0b3JlLmpzJwppbXBvcnQgdHlwZSB7IENoYW5uZWxQYWNrU3RhdGUsIE1vZGVsRGlzYWJsZU1hcCwgUGVybWFuZW50TG9ja01hcCB9IGZyb20gJy4vY2hhbm5lbC1wYWNrLXN0b3JlLmpzJwppbXBvcnQgdHlwZSB7IFByb3ZpZGVyQWNjb3VudEVudHJ5IH0gZnJvbSAnLi90eXBlcy5qcycKaW1wb3J0IHsgQkFDS1VQX0ZPUk1BVCwgQkFDS1VQX1ZFUlNJT04sIHR5cGUgQmFja3VwUGF5bG9hZCB9IGZyb20gJy4vdHlwZXMuanMnCgovKioKICog5aSH5Lu95pON5L2c5omA6ZyA55qE6LSm5Y+35rGg5pyA5bCP5o6l5Y+j44CCCiAqCiAqIOWPquWjsOaYjuWunumZheeUqOWIsOeahOaWueazle+8iOe7k+aehOWMluexu+Wei++8ie+8jOS9v+acrOaooeWdl+WPr+iEseemuyBDb3JkaXMg5LiK5LiL5paH5Y2V5rWL77ybCiAqIOecn+WunueahCB7QGxpbmsgQWNjb3VudFBvb2x9IOe7k+aehOS4iuWNs+a7oei2s+atpOaOpeWPo+OAggogKi8KZXhwb3J0IGludGVyZmFjZSBCYWNrdXBQb29sIHsKICAvKiog6K+75Y+W5a6M5pW054q25oCB5b+r54Wn77yI6LSm5Y+35YiX6KGoICsg5qih5Z6L6buR5ZCN5Y2VICsgTG9vbXkg6ZWc5YOP5a2X5q6177yJ44CCICovCiAgZ2V0U3RhdGVTbmFwc2hvdCgpOiBDaGFubmVsUGFja1N0YXRlCiAgLyoqCiAgICog6K+75Y+W44CM6ZSB5a6a5rC45LmF56ev5YiG44CN6KGo77yI5p2D5aiB5YC877yJ44CCCiAgICoKICAgKiDimqDvuI8g5a6DKirkuI3lnKgqKueKtuaAgeW/q+eFp+mHjO+8mumCo+S7veaWh+aho+aYr+WQjOacuuWkmiBwcm9maWxlIOWFseS6q+eahO+8jOaXp+eJiOacrOS7o+eggQogICAqIOWFqOmHj+mHjeWGmeaXtuS4jeS8muaQuuW4puiHquW3seS4jeiupOivhueahOmUru+8jOaJgOS7pemUgeWumuihqOS9j+WcqOeLrOeri+aWh+ahowogICAqIO+8iGAkRFNIX0hPTUUvY2hhbm5lbC1wYWNrL3Blcm1hbmVudC1sb2Nrcy5qc29uYO+8ie+8jOWkh+S7veaXtuWNleeLrOWPluOAggogICAqLwogIHBlcm1hbmVudExvY2tzU25hcHNob3QoKTogUGVybWFuZW50TG9ja01hcAogIC8qKiDmlbTkvZPmm7/mjaLotKblj7fliJfooajjgIHmqKHlnovpu5HlkI3ljZXkuI7lkIQgcHJvdmlkZXIg55qE5rC45LmF56ev5YiG6ZSB5a6a6KGo44CCICovCiAgcmVwbGFjZUFsbCgKICAgIGFjY291bnRzOiByZWFkb25seSBQcm92aWRlckFjY291bnRFbnRyeVtdLAogICAgZGlzYWJsZWRNb2RlbHM6IE1vZGVsRGlzYWJsZU1hcCwKICAgIHBlcm1hbmVudExvY2tzPzogUGVybWFuZW50TG9ja01hcCwKICApOiBQcm9taXNlPHZvaWQ+Cn0KCi8qKiDlpIfku73mk43kvZzmiYDpnIDnmoTlh63mja7mnI3liqHmnIDlsI/mjqXlj6PvvIhgY3R4LmNyZWRlbnRpYWxzYCDnu5PmnoTkuIrmu6HotrPvvInjgIIgKi8KZXhwb3J0IGludGVyZmFjZSBCYWNrdXBDcmVkZW50aWFscyB7CiAgcmVzb2x2ZShyZWY6IENyZWRlbnRpYWxSZWYpOiBQcm9taXNlPHsgdmFsdWU6IHN0cmluZyB9IHwgdW5kZWZpbmVkPgogIHNldChyZWY6IENyZWRlbnRpYWxSZWYsIHZhbHVlOiBzdHJpbmcpOiBQcm9taXNlPHZvaWQ+Cn0KCi8qKiDlr7zlh7rnu5PmnpzjgIIgKi8KZXhwb3J0IGludGVyZmFjZSBCYWNrdXBFeHBvcnRSZXN1bHQgewogIHBheWxvYWQ6IEJhY2t1cFBheWxvYWQKICAvKiog5pyq6IO96K+75Y+W5Yet5o2u55qE6LSm5Y+3IGlk77yI5Yet5o2u57y65aSxL+aNn+Wdj++8jOS4jeS4reaWreWvvOWHuu+8ieOAgiAqLwogIHdhcm5pbmdzOiBzdHJpbmdbXQp9CgovKiog5a+85YWl57uT5p6c44CCICovCmV4cG9ydCBpbnRlcmZhY2UgQmFja3VwSW1wb3J0UmVzdWx0IHsKICAvKiog5YaZ5YWl55qE5Yet5o2u5p2h5pWw44CCICovCiAgY3JlZGVudGlhbHNJbXBvcnRlZDogbnVtYmVyCiAgLyoqIOWGmeWFpeeahOi0puWPt+aVsOOAgiAqLwogIGFjY291bnRzSW1wb3J0ZWQ6IG51bWJlcgogIC8qKiDot7Pov4fnmoTlh63mja4gcmVm77yI6Z2e5rOVIHJlZuOAgeWAvOmdnuWtl+espuS4suetie+8ieOAgiAqLwogIHNraXBwZWQ6IHN0cmluZ1tdCiAgLyoqCiAgICog5a+85YWl55qE6LSm5Y+35Lit44CM5Yet5o2u5bey6L+H5pyf44CN55qE5p2h5pWw77yI6LSm5Y+35p2h55uuIGBleHBpcmVzQXQgPD0g5b2T5YmN5pe25Yi7YO+8ieOAggogICAqIOS+m+WJjeerr+aPkOekuu+8mui/h+acn+WHreaNruiLpSByZWZyZXNoX3Rva2VuIOS7jeacieaViOS8muWcqOivt+axguaXtumdmem7mOe7reacn++8mwogICAqIOiLpSByZWZyZXNoX3Rva2VuIOS5n+W3suWkseaViOWImemcgOmHjeaWsOeZu+W9leOAggogICAqLwogIGV4cGlyZWRBY2NvdW50czogbnVtYmVyCiAgLyoqCiAgICog5a+85YWl55qE6LSm5Y+35Lit44CM5Yet5o2u57y65aSx44CN55qE5p2h5pWw77ya6LSm5Y+35p2h55uu55qEIGNyZWRlbnRpYWxSZWYg5LiN5Zyo5aSH5Lu955qECiAgICogY3JlZGVudGlhbHMg5a2X5YW46YeM44CC6L+Z57G76LSm5Y+35a+85YWl5ZCO5peg5Yet5o2u77yM5a+55bqUIHByb3ZpZGVyIOebruW9leS8muiiq+mXqOaOpwogICAqIOmakOiXj++8iOWDj+acqueZu+W9leS4gOagt++8ie+8jOS+m+WJjeerr+aPkOekuumHjeaWsOeZu+W9leOAggogICAqLwogIG1pc3NpbmdDcmVkZW50aWFsczogbnVtYmVyCn0KCi8qKiDlpIfku73mlofku7bmoLzlvI/moKHpqozlpLHotKXjgIIgKi8KZXhwb3J0IGNsYXNzIEJhY2t1cEZvcm1hdEVycm9yIGV4dGVuZHMgRXJyb3Ige30KCi8qKgogKiDlr7zlh7rlhajpg6jotKblj7cgKyDlh63mja4gKyDmqKHlnovpu5HlkI3ljZXjgIIKICoKICog6YCQ6LSm5Y+36K+75Y+W5Yet5o2u77yb5Y2V5Liq6LSm5Y+35Yet5o2u57y65aSxL+aNn+Wdj+WPquiusOWFpSB7QGxpbmsgQmFja3VwRXhwb3J0UmVzdWx0Lndhcm5pbmdzfe+8jAogKiDkuI3kuK3mlq3mlbTkvZPlr7zlh7og4oCU4oCUIOaNoueJiOacrOi/geenu+WcuuaZr+S4i+WugeWPr+WFiOWvvOWHuuiDveWvvOWHuueahO+8jOS5n+S4jeimgeiuqeS4gOS4quWdj+i0puWPtwogKiDmjKHkvY/mlbTku73lpIfku73jgIIKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBleHBvcnRCYWNrdXAoCiAgcG9vbDogQmFja3VwUG9vbCwKICBjcmVkZW50aWFsczogQmFja3VwQ3JlZGVudGlhbHMsCik6IFByb21pc2U8QmFja3VwRXhwb3J0UmVzdWx0PiB7CiAgY29uc3Qgc3RhdGUgPSBwb29sLmdldFN0YXRlU25hcHNob3QoKQogIGNvbnN0IGV4cG9ydGVkOiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+ID0ge30KICBjb25zdCB3YXJuaW5nczogc3RyaW5nW10gPSBbXQogIGZvciAoY29uc3QgZW50cnkgb2Ygc3RhdGUuYWNjb3VudHMpIHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHJlc29sdmVkID0gYXdhaXQgY3JlZGVudGlhbHMucmVzb2x2ZShjcmVkZW50aWFsUmVmKGVudHJ5LmNyZWRlbnRpYWxSZWYpKQogICAgICBpZiAocmVzb2x2ZWQgPT09IHVuZGVmaW5lZCkgewogICAgICAgIHdhcm5pbmdzLnB1c2goYCR7ZW50cnkuaWR9OiDlh63mja7mnKrphY3nva5gKQogICAgICB9IGVsc2UgewogICAgICAgIGV4cG9ydGVkW2VudHJ5LmNyZWRlbnRpYWxSZWZdID0gcmVzb2x2ZWQudmFsdWUKICAgICAgfQogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgd2FybmluZ3MucHVzaChgJHtlbnRyeS5pZH06ICR7ZXJyb3IgaW5zdGFuY2VvZiBFcnJvciA/IGVycm9yLm1lc3NhZ2UgOiBTdHJpbmcoZXJyb3IpfWApCiAgICB9CiAgfQogIC8vIOmUgeWumuihqOS7jueLrOeri+aWh+aho+WPlu+8iOeKtuaAgeW/q+eFp+mHjOayoeacieWug++8ieOAggogIGNvbnN0IGxvY2tzID0gc2FuaXRpemVQZXJtYW5lbnRMb2Nrcyhwb29sLnBlcm1hbmVudExvY2tzU25hcHNob3QoKSkKICByZXR1cm4gewogICAgcGF5bG9hZDogewogICAgICBmb3JtYXQ6IEJBQ0tVUF9GT1JNQVQsCiAgICAgIHZlcnNpb246IEJBQ0tVUF9WRVJTSU9OLAogICAgICBleHBvcnRlZEF0OiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCksCiAgICAgIGNyZWRlbnRpYWxzOiBleHBvcnRlZCwKICAgICAgYWNjb3VudHM6IHN0YXRlLmFjY291bnRzLAogICAgICBkaXNhYmxlZE1vZGVsczogc3RhdGUuZGlzYWJsZWRNb2RlbHMsCiAgICAgIC8vIOadg+WogeihqCArIExvb215IOWFvOWuueWtl+autSoq5ZCM5rqQKirvvIjogIHniYjmnKzlj6ror7vlkI7ogIXvvIznvLrkuobkvJrnnIvliLAKICAgICAgLy8g44CM6ZSB5a6a5oKE5oKE5aSx5pWI44CN77yM6ICM5aSx5pWI55qE5ZCO5p6c5piv55yf5oqK5rC45LmF56ev5YiG54On5o6J5LqG77yJ44CCCiAgICAgIHBlcm1hbmVudExvY2tzOiBsb2NrcywKICAgICAgbG9vbXlQZXJtYW5lbnRMb2NrZWQ6IGxvY2tzLmxvb215ID09PSB0cnVlLAogICAgfSwKICAgIHdhcm5pbmdzLAogIH0KfQoKLyoqCiAqIOagoemqjOWkh+S7vei9veiNt+eahOagvOW8j+S4jueJiOacrO+8m+S4jeWQiOazleaXtuaKmyB7QGxpbmsgQmFja3VwRm9ybWF0RXJyb3J944CCCiAqCiAqIOagoemqjOWcqOWJjeOAgeWGmeWFpeWcqOWQju+8muWHreaNruS4jui0puWPt+axoOmDveS4jeWPr+iiq+mUmeivr+agvOW8j+eahOWkh+S7veaWh+S7tuimhuebluOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIGFzc2VydEJhY2t1cFBheWxvYWQodmFsdWU6IHVua25vd24pOiBhc3NlcnRzIHZhbHVlIGlzIEJhY2t1cFBheWxvYWQgewogIGlmICh0eXBlb2YgdmFsdWUgIT09ICdvYmplY3QnIHx8IHZhbHVlID09PSBudWxsIHx8IEFycmF5LmlzQXJyYXkodmFsdWUpKSB7CiAgICB0aHJvdyBuZXcgQmFja3VwRm9ybWF0RXJyb3IoJ+Wkh+S7veWGheWuueS4jeaYr+WvueixoScpCiAgfQogIGNvbnN0IHJlY29yZCA9IHZhbHVlIGFzIFJlY29yZDxzdHJpbmcsIHVua25vd24+CiAgaWYgKHR5cGVvZiByZWNvcmQuZm9ybWF0ICE9PSAnc3RyaW5nJyB8fCAhL15bYS16XVthLXowLTktXSpcL2JhY2t1cCQvaS50ZXN0KHJlY29yZC5mb3JtYXQpKSB7CiAgICB0aHJvdyBuZXcgQmFja3VwRm9ybWF0RXJyb3IoYOS4jeaYryAke0JBQ0tVUF9GT1JNQVR9IOWkh+S7veaWh+S7tu+8iGZvcm1hdD0ke1N0cmluZyhyZWNvcmQuZm9ybWF0KX3vvIlgKQogIH0KICBpZiAocmVjb3JkLnZlcnNpb24gIT09IEJBQ0tVUF9WRVJTSU9OKSB7CiAgICB0aHJvdyBuZXcgQmFja3VwRm9ybWF0RXJyb3IoYOS4jeaUr+aMgeeahOWkh+S7veeJiOacrO+8miR7U3RyaW5nKHJlY29yZC52ZXJzaW9uKX3vvIjlvZPliY3mlK/mjIEgdiR7QkFDS1VQX1ZFUlNJT05977yJYCkKICB9CiAgaWYgKHR5cGVvZiByZWNvcmQuZXhwb3J0ZWRBdCAhPT0gJ3N0cmluZycpIHsKICAgIHRocm93IG5ldyBCYWNrdXBGb3JtYXRFcnJvcign5aSH5Lu957y65bCRIGV4cG9ydGVkQXQg5a2X5q61JykKICB9CiAgaWYgKHR5cGVvZiByZWNvcmQuY3JlZGVudGlhbHMgIT09ICdvYmplY3QnIHx8IHJlY29yZC5jcmVkZW50aWFscyA9PT0gbnVsbCB8fCBBcnJheS5pc0FycmF5KHJlY29yZC5jcmVkZW50aWFscykpIHsKICAgIHRocm93IG5ldyBCYWNrdXBGb3JtYXRFcnJvcign5aSH5Lu9IGNyZWRlbnRpYWxzIOWtl+auteaXoOaViCcpCiAgfQogIGlmICghQXJyYXkuaXNBcnJheShyZWNvcmQuYWNjb3VudHMpKSB7CiAgICB0aHJvdyBuZXcgQmFja3VwRm9ybWF0RXJyb3IoJ+Wkh+S7vSBhY2NvdW50cyDlrZfmrrXml6DmlYgnKQogIH0KICBpZiAodHlwZW9mIHJlY29yZC5kaXNhYmxlZE1vZGVscyAhPT0gJ29iamVjdCcgfHwgcmVjb3JkLmRpc2FibGVkTW9kZWxzID09PSBudWxsIHx8IEFycmF5LmlzQXJyYXkocmVjb3JkLmRpc2FibGVkTW9kZWxzKSkgewogICAgdGhyb3cgbmV3IEJhY2t1cEZvcm1hdEVycm9yKCflpIfku70gZGlzYWJsZWRNb2RlbHMg5a2X5q615peg5pWIJykKICB9CiAgLy8g5Y+v6YCJ5a2X5q6177ya5a2Y5Zyo5pe25b+F6aG75piv5a+56LGh77yI6ICB5aSH5Lu95rKh5pyJ5a6D77yJ44CC5pWw57uE6KaB5Y2V54us5YikIOKAlOKAlAogIC8vIGB0eXBlb2YgW10gPT09ICdvYmplY3QnYO+8jOWPquWIpCBvYmplY3Qg5Lya5pS+6L+H5LiA5Lu95b2i54q26ZSZ6K+v55qE6ZSB5a6a6KGo44CCCiAgaWYgKHJlY29yZC5wZXJtYW5lbnRMb2NrcyAhPT0gdW5kZWZpbmVkCiAgICAmJiAodHlwZW9mIHJlY29yZC5wZXJtYW5lbnRMb2NrcyAhPT0gJ29iamVjdCcgfHwgQXJyYXkuaXNBcnJheShyZWNvcmQucGVybWFuZW50TG9ja3MpKSkgewogICAgdGhyb3cgbmV3IEJhY2t1cEZvcm1hdEVycm9yKCflpIfku70gcGVybWFuZW50TG9ja3Mg5a2X5q615peg5pWIJykKICB9Cn0KCi8qKgogKiDku47lpIfku73ovb3ojbfph4zlj5blh7rplIHlrprooajvvIzlubblhbzlrrkqKuWPquacieiAgeWtl+autSoq55qE5aSH5Lu944CCCiAqCiAqIOS4ieenjeaDheW9ouW/hemhu+WMuuWIhua4healmu+8iOWIpOmUmeS8muiuqeeUqOaIt+OAjOS7peS4uumUgeedgOOAgeWFtuWunuayoemUgeOAje+8ie+8mgogKgogKiDimqDvuI8g6ICB5a2X5q615Li6IGBmYWxzZWAg5pe2KirkuZ8qKui/lOWbniBge31g77yI6ICM5LiN5pivIGB1bmRlZmluZWRg77yJ77ya5pei54S26L+Z5Lu95aSH5Lu9CiAqIOaYjuehruihqOi+vuS6huOAjExvb215IOacqumUgeWumuOAje+8jOWvvOWFpeWQjuWwseivpeino+mUgSDigJTigJQg5LiO44CM5peg5LuO5b6X55+l44CN5LiN5ZCM44CCCiAqLwpmdW5jdGlvbiBsb2Nrc0Zyb21QYXlsb2FkKHBheWxvYWQ6IEJhY2t1cFBheWxvYWQpOiBQZXJtYW5lbnRMb2NrTWFwIHwgdW5kZWZpbmVkIHsKICBpZiAocGF5bG9hZC5wZXJtYW5lbnRMb2NrcyAhPT0gdW5kZWZpbmVkKSB7CiAgICBjb25zdCBsb2NrcyA9IHNhbml0aXplUGVybWFuZW50TG9ja3MocGF5bG9hZC5wZXJtYW5lbnRMb2NrcykKICAgIC8vIOiAgeWtl+auteaYr+WUr+S4gOadg+WogeaXtuS5n+imgeW5tui/m+ihqO+8muWtmOWcqOS4gOS7veOAjOWPquWGmeS6hiBsb29teVBlcm1hbmVudExvY2tlZAogICAgLy8g5Y205ryP5LqG6KGo44CN55qE5Y6G5Y+y5a+85Ye677yI5pys5qyh5pS55Yqo5LiK57q/5YmN55qE54mI5pys77yJ77yM5LiN6IO95Zug5Li66KGo5Li656m65bCx5Lii5o6J5a6D44CCCiAgICBpZiAobG9ja3MubG9vbXkgPT09IHVuZGVmaW5lZCAmJiBwYXlsb2FkLmxvb215UGVybWFuZW50TG9ja2VkID09PSB0cnVlKSBsb2Nrcy5sb29teSA9IHRydWUKICAgIHJldHVybiBsb2NrcwogIH0KICBpZiAodHlwZW9mIHBheWxvYWQubG9vbXlQZXJtYW5lbnRMb2NrZWQgPT09ICdib29sZWFuJykgewogICAgcmV0dXJuIHBheWxvYWQubG9vbXlQZXJtYW5lbnRMb2NrZWQgPyB7IGxvb215OiB0cnVlIH0gOiB7fQogIH0KICByZXR1cm4gdW5kZWZpbmVkCn0KCi8qKgogKiDlr7zlhaXlpIfku73vvJrlhYjlhpnlh63mja7vvIzlho3mlbTkvZPmm7/mjaLotKblj7fmsaDjgIIKICoKICogLSDpnZ7ms5Uv5YC857G75Z6L6ZSZ6K+v55qE5Yet5o2uIHJlZiDkvJrooqvot7Pov4flubborrDlvZUg4oCU4oCUIGBjcmVkZW50aWFsUmVmKClgIOWvuemdnuazlQogKiAgIFBPU0lYIOagh+ivhuespuaKm+mUme+8jGBzZXRgIOS5n+WPr+iDveWboOWtmOWCqOWQjuerr+aLkue7neiAjOWksei0pe+8jOmDveS4jeW6lOS4reaWreaVtOS9k+WvvOWFpe+8mwogKiAtIOi0puWPt+axoOaVtOS9k+abv+aNoueUsSBgcmVwbGFjZUFsbGAg5YaF6YOo5b2S5LiA5YyW77yI5Lii5byD5Z2P5p2h55uu77yJ77yM5L+d6K+B5Z2P5pWw5o2uCiAqICAg5LiN5Lya6L+b5rGg77ybCiAqIC0g4pqg77iPIOS4jeaMiei0puWPt+adoeebruWPjeafpeWHreaNru+8jOiAjOaYr+ebtOaOpeaMiSBgY3JlZGVudGlhbHNgIOWtl+WFuOmAkOadoeWGmeWFpSDigJTigJQKICogICDlpIfku73mlofku7bph4zlj6/og73lkKvotKblj7fmsaDkuYvlpJbnmoTni6znq4vlh63mja4gcmVm77yI5aaC5ZCEIHByb3ZpZGVyIOeahOm7mOiupOWNleWHreaNrgogKiAgIHJlZu+8ie+8jOWvvOWHuuaXtuS4gOW5tue6s+WFpe+8jOWvvOWFpeaXtuWQjOagt+i/mOWOn+OAggogKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGltcG9ydEJhY2t1cCgKICBjcmVkZW50aWFsczogQmFja3VwQ3JlZGVudGlhbHMsCiAgcG9vbDogQmFja3VwUG9vbCwKICByYXc6IHVua25vd24sCik6IFByb21pc2U8QmFja3VwSW1wb3J0UmVzdWx0PiB7CiAgYXNzZXJ0QmFja3VwUGF5bG9hZChyYXcpCiAgY29uc3QgcGF5bG9hZCA9IHJhdwogIGNvbnN0IHNraXBwZWQ6IHN0cmluZ1tdID0gW10KICBsZXQgY3JlZGVudGlhbHNJbXBvcnRlZCA9IDAKICBmb3IgKGNvbnN0IFtyZWZOYW1lLCB2YWx1ZV0gb2YgT2JqZWN0LmVudHJpZXMocGF5bG9hZC5jcmVkZW50aWFscykpIHsKICAgIGlmICh0eXBlb2YgdmFsdWUgIT09ICdzdHJpbmcnKSB7CiAgICAgIHNraXBwZWQucHVzaChyZWZOYW1lKQogICAgICBjb250aW51ZQogICAgfQogICAgdHJ5IHsKICAgICAgYXdhaXQgY3JlZGVudGlhbHMuc2V0KGNyZWRlbnRpYWxSZWYocmVmTmFtZSksIHZhbHVlKQogICAgICBjcmVkZW50aWFsc0ltcG9ydGVkKysKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIHNraXBwZWQucHVzaChyZWZOYW1lKQogICAgfQogIH0KICBhd2FpdCBwb29sLnJlcGxhY2VBbGwocGF5bG9hZC5hY2NvdW50cywgcGF5bG9hZC5kaXNhYmxlZE1vZGVscywgbG9ja3NGcm9tUGF5bG9hZChwYXlsb2FkKSkKICAvLyDnu5/orqHlt7Lov4fmnJ/otKblj7fvvJpleHBpcmVzQXQg5piv5q+r56eS5pe26Ze05oiz77yM57y65aSx5oiWIE5hTiDop4bkuLrjgIzmnKrnn6XjgI3kuI3nrpfov4fmnJ8KICBjb25zdCBub3cgPSBEYXRlLm5vdygpCiAgY29uc3QgZXhwaXJlZEFjY291bnRzID0gcGF5bG9hZC5hY2NvdW50cy5maWx0ZXIoKGVudHJ5KSA9PgogICAgdHlwZW9mIGVudHJ5LmV4cGlyZXNBdCA9PT0gJ251bWJlcicgJiYgTnVtYmVyLmlzRmluaXRlKGVudHJ5LmV4cGlyZXNBdCkgJiYgZW50cnkuZXhwaXJlc0F0IDw9IG5vdywKICApLmxlbmd0aAogIC8vIOe7n+iuoeWHreaNrue8uuWksei0puWPt++8mui0puWPt+adoeebruWtmOWcqOS9huWFtiBjcmVkZW50aWFsUmVmIOS4jeWcqCBjcmVkZW50aWFscyDlrZflhbjjgIIKICAvLyDms6jmhI/lr7zlhaXml7booqsgc2tpcHBlZCDnmoQgcmVmIOS5n+eul+OAjOe8uuWkseOAjeKAlOKAlOWug+S7rOehruWunuayoeWGmei/m+WHreaNruWtmOWCqOOAggogIGNvbnN0IHNraXBwZWRTZXQgPSBuZXcgU2V0KHNraXBwZWQpCiAgY29uc3QgbWlzc2luZ0NyZWRlbnRpYWxzID0gcGF5bG9hZC5hY2NvdW50cy5maWx0ZXIoKGVudHJ5KSA9PgogICAgIU9iamVjdC5wcm90b3R5cGUuaGFzT3duUHJvcGVydHkuY2FsbChwYXlsb2FkLmNyZWRlbnRpYWxzLCBlbnRyeS5jcmVkZW50aWFsUmVmKQogICAgfHwgc2tpcHBlZFNldC5oYXMoZW50cnkuY3JlZGVudGlhbFJlZiksCiAgKS5sZW5ndGgKICByZXR1cm4gewogICAgY3JlZGVudGlhbHNJbXBvcnRlZCwKICAgIGFjY291bnRzSW1wb3J0ZWQ6IHBheWxvYWQuYWNjb3VudHMubGVuZ3RoLAogICAgc2tpcHBlZCwKICAgIGV4cGlyZWRBY2NvdW50cywKICAgIG1pc3NpbmdDcmVkZW50aWFscywKICB9Cn0K
+import { credentialRef, type CredentialRef } from '@deepseek-ai/dsh-credentials'
+import { sanitizePermanentLocks } from './channel-pack-store.js'
+import type { ChannelPackState, ModelDisableMap, PermanentLockMap } from './channel-pack-store.js'
+import type { ProviderAccountEntry } from './types.js'
+import { BACKUP_FORMAT, BACKUP_VERSION, type BackupPayload } from './types.js'
+
+/**
+ * 备份操作所需的账号池最小接口。
+ *
+ * 只声明实际用到的方法（结构化类型），使本模块可脱离 Cordis 上下文单测；
+ * 真实的 {@link AccountPool} 结构上即满足此接口。
+ */
+export interface BackupPool {
+  /** 读取完整状态快照（账号列表 + 模型黑名单 + Loomy 镜像字段）。 */
+  getStateSnapshot(): ChannelPackState
+  /**
+   * 读取「锁定永久积分」表（权威值）。
+   *
+   * ⚠️ 它**不在**状态快照里：那份文档是同机多 profile 共享的，旧版本代码
+   * 全量重写时不会携带自己不认识的键，所以锁定表住在独立文档
+   * （`$DSH_HOME/channel-pack/permanent-locks.json`），备份时单独取。
+   */
+  permanentLocksSnapshot(): PermanentLockMap
+  /** 整体替换账号列表、模型黑名单与各 provider 的永久积分锁定表。 */
+  replaceAll(
+    accounts: readonly ProviderAccountEntry[],
+    disabledModels: ModelDisableMap,
+    permanentLocks?: PermanentLockMap,
+  ): Promise<void>
+}
+
+/** 备份操作所需的凭据服务最小接口（`ctx.credentials` 结构上满足）。 */
+export interface BackupCredentials {
+  resolve(ref: CredentialRef): Promise<{ value: string } | undefined>
+  set(ref: CredentialRef, value: string): Promise<void>
+}
+
+/** 导出结果。 */
+export interface BackupExportResult {
+  payload: BackupPayload
+  /** 未能读取凭据的账号 id（凭据缺失/损坏，不中断导出）。 */
+  warnings: string[]
+}
+
+/** 导入结果。 */
+export interface BackupImportResult {
+  /** 写入的凭据条数。 */
+  credentialsImported: number
+  /** 写入的账号数。 */
+  accountsImported: number
+  /** 跳过的凭据 ref（非法 ref、值非字符串等）。 */
+  skipped: string[]
+  /**
+   * 导入的账号中「凭据已过期」的条数（账号条目 `expiresAt <= 当前时刻`）。
+   * 供前端提示：过期凭据若 refresh_token 仍有效会在请求时静默续期；
+   * 若 refresh_token 也已失效则需重新登录。
+   */
+  expiredAccounts: number
+  /**
+   * 导入的账号中「凭据缺失」的条数：账号条目的 credentialRef 不在备份的
+   * credentials 字典里。这类账号导入后无凭据，对应 provider 目录会被门控
+   * 隐藏（像未登录一样），供前端提示重新登录。
+   */
+  missingCredentials: number
+}
+
+/** 备份文件格式校验失败。 */
+export class BackupFormatError extends Error {}
+
+/**
+ * 导出全部账号 + 凭据 + 模型黑名单。
+ *
+ * 逐账号读取凭据；单个账号凭据缺失/损坏只记入 {@link BackupExportResult.warnings}，
+ * 不中断整体导出 —— 换版本迁移场景下宁可先导出能导出的，也不要让一个坏账号
+ * 挡住整份备份。
+ */
+export async function exportBackup(
+  pool: BackupPool,
+  credentials: BackupCredentials,
+): Promise<BackupExportResult> {
+  const state = pool.getStateSnapshot()
+  const exported: Record<string, string> = {}
+  const warnings: string[] = []
+  for (const entry of state.accounts) {
+    try {
+      const resolved = await credentials.resolve(credentialRef(entry.credentialRef))
+      if (resolved === undefined) {
+        warnings.push(`${entry.id}: 凭据未配置`)
+      } else {
+        exported[entry.credentialRef] = resolved.value
+      }
+    } catch (error) {
+      warnings.push(`${entry.id}: ${error instanceof Error ? error.message : String(error)}`)
+    }
+  }
+  // 锁定表从独立文档取（状态快照里没有它）。
+  const locks = sanitizePermanentLocks(pool.permanentLocksSnapshot())
+  return {
+    payload: {
+      format: BACKUP_FORMAT,
+      version: BACKUP_VERSION,
+      exportedAt: new Date().toISOString(),
+      credentials: exported,
+      accounts: state.accounts,
+      disabledModels: state.disabledModels,
+      // 权威表 + Loomy 兼容字段**同源**（老版本只读后者，缺了会看到
+      // 「锁定悄悄失效」，而失效的后果是真把永久积分烧掉了）。
+      permanentLocks: locks,
+      loomyPermanentLocked: locks.loomy === true,
+    },
+    warnings,
+  }
+}
+
+/**
+ * 校验备份载荷的格式与版本；不合法时抛 {@link BackupFormatError}。
+ *
+ * 校验在前、写入在后：凭据与账号池都不可被错误格式的备份文件覆盖。
+ */
+export function assertBackupPayload(value: unknown): asserts value is BackupPayload {
+  if (typeof value !== 'object' || value === null || Array.isArray(value)) {
+    throw new BackupFormatError('备份内容不是对象')
+  }
+  const record = value as Record<string, unknown>
+  if (typeof record.format !== 'string' || !/^[a-z][a-z0-9-]*\/backup$/i.test(record.format)) {
+    throw new BackupFormatError(`不是 ${BACKUP_FORMAT} 备份文件（format=${String(record.format)}）`)
+  }
+  if (record.version !== BACKUP_VERSION) {
+    throw new BackupFormatError(`不支持的备份版本：${String(record.version)}（当前支持 v${BACKUP_VERSION}）`)
+  }
+  if (typeof record.exportedAt !== 'string') {
+    throw new BackupFormatError('备份缺少 exportedAt 字段')
+  }
+  if (typeof record.credentials !== 'object' || record.credentials === null || Array.isArray(record.credentials)) {
+    throw new BackupFormatError('备份 credentials 字段无效')
+  }
+  if (!Array.isArray(record.accounts)) {
+    throw new BackupFormatError('备份 accounts 字段无效')
+  }
+  if (typeof record.disabledModels !== 'object' || record.disabledModels === null || Array.isArray(record.disabledModels)) {
+    throw new BackupFormatError('备份 disabledModels 字段无效')
+  }
+  // 可选字段：存在时必须是对象（老备份没有它）。数组要单独判 ——
+  // `typeof [] === 'object'`，只判 object 会放过一份形状错误的锁定表。
+  if (record.permanentLocks !== undefined
+    && (typeof record.permanentLocks !== 'object' || Array.isArray(record.permanentLocks))) {
+    throw new BackupFormatError('备份 permanentLocks 字段无效')
+  }
+}
+
+/**
+ * 从备份载荷里取出锁定表，并兼容**只有老字段**的备份。
+ *
+ * 三种情形必须区分清楚（判错会让用户「以为锁着、其实没锁」）：
+ *
+ * ⚠️ 老字段为 `false` 时**也**返回 `{}`（而不是 `undefined`）：既然这份备份
+ * 明确表达了「Loomy 未锁定」，导入后就该解锁 —— 与「无从得知」不同。
+ */
+function locksFromPayload(payload: BackupPayload): PermanentLockMap | undefined {
+  if (payload.permanentLocks !== undefined) {
+    const locks = sanitizePermanentLocks(payload.permanentLocks)
+    // 老字段是唯一权威时也要并进表：存在一份「只写了 loomyPermanentLocked
+    // 却漏了表」的历史导出（本次改动上线前的版本），不能因为表为空就丢掉它。
+    if (locks.loomy === undefined && payload.loomyPermanentLocked === true) locks.loomy = true
+    return locks
+  }
+  if (typeof payload.loomyPermanentLocked === 'boolean') {
+    return payload.loomyPermanentLocked ? { loomy: true } : {}
+  }
+  return undefined
+}
+
+/**
+ * 导入备份：先写凭据，再整体替换账号池。
+ *
+ * - 非法/值类型错误的凭据 ref 会被跳过并记录 —— `credentialRef()` 对非法
+ *   POSIX 标识符抛错，`set` 也可能因存储后端拒绝而失败，都不应中断整体导入；
+ * - 账号池整体替换由 `replaceAll` 内部归一化（丢弃坏条目），保证坏数据
+ *   不会进池；
+ * - ⚠️ 不按账号条目反查凭据，而是直接按 `credentials` 字典逐条写入 ——
+ *   备份文件里可能含账号池之外的独立凭据 ref（如各 provider 的默认单凭据
+ *   ref），导出时一并纳入，导入时同样还原。
+ */
+export async function importBackup(
+  credentials: BackupCredentials,
+  pool: BackupPool,
+  raw: unknown,
+): Promise<BackupImportResult> {
+  assertBackupPayload(raw)
+  const payload = raw
+  const skipped: string[] = []
+  let credentialsImported = 0
+  for (const [refName, value] of Object.entries(payload.credentials)) {
+    if (typeof value !== 'string') {
+      skipped.push(refName)
+      continue
+    }
+    try {
+      await credentials.set(credentialRef(refName), value)
+      credentialsImported++
+    } catch (error) {
+      skipped.push(refName)
+    }
+  }
+  await pool.replaceAll(payload.accounts, payload.disabledModels, locksFromPayload(payload))
+  // 统计已过期账号：expiresAt 是毫秒时间戳，缺失或 NaN 视为「未知」不算过期
+  const now = Date.now()
+  const expiredAccounts = payload.accounts.filter((entry) =>
+    typeof entry.expiresAt === 'number' && Number.isFinite(entry.expiresAt) && entry.expiresAt <= now,
+  ).length
+  // 统计凭据缺失账号：账号条目存在但其 credentialRef 不在 credentials 字典。
+  // 注意导入时被 skipped 的 ref 也算「缺失」——它们确实没写进凭据存储。
+  const skippedSet = new Set(skipped)
+  const missingCredentials = payload.accounts.filter((entry) =>
+    !Object.prototype.hasOwnProperty.call(payload.credentials, entry.credentialRef)
+    || skippedSet.has(entry.credentialRef),
+  ).length
+  return {
+    credentialsImported,
+    accountsImported: payload.accounts.length,
+    skipped,
+    expiredAccounts,
+    missingCredentials,
+  }
+}

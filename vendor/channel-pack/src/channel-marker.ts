@@ -1,1 +1,31 @@
-LyoqCiAqIOe9keWFs+a4oOmBk+eahCoq5YWl5Y+j5omT5qCHKirvvJrorqnorrDotKblsYLljLrliIbjgIznm7Tov57jgI3kuI7jgIznvZHlhbPjgI3kuKTot6/mtYHph4/jgIIKICoKICog5pys5o+S5Lu25bey6KOB5Yiw5Y+q5YmpIENvZGVBcnRzIOS4gOadoea4oOmBk++8jOacrOacuiBPcGVuQUkg572R5YWz5pW05L2T56e76Zmk77yMCiAqIOWboOatpOeOsOWcqCoq5rKh5pyJ5Lu75L2V6LCD55So5pa5KirkvJrmiZPmoIcg4oCU4oCUIOS/neeVmeWug+WPquaYr+S4uuS6huiuqQogKiBgbGxtLXJlZ2lzdGVyLWNvbXBhdC50c2Ag55qE6K6w6LSm5Y+j5b6E77yIY2hhbm5lbCDlrZfmrrXvvInkuI3lh7rnjrDliIbmlK/lt67lvILvvJoKICog5YWo6YOo6K+35rGC5LiA5b6L5Yik5Li6IGBkaXJlY3Rg77yM5LiO56e76Zmk5YmN55qE6KGM5Li66YCQ5a2X5LiA6Ie044CCCiAqLwoKLyoqIOaJk+WcqCBgR2VuZXJhdGVPcHRpb25zYCDkuIrnmoTnvZHlhbPmoIforrDvvIjmqKHlnZfnuqfllK/kuIDvvInjgIIgKi8KZXhwb3J0IGNvbnN0IEdBVEVXQVlfQ0hBTk5FTF9NQVJLOiB1bmlxdWUgc3ltYm9sID0gU3ltYm9sKCdkc2gub3BlbmFpLWdhdGV3YXkuY2hhbm5lbCcpCgovKiog57uZ572R5YWz5Y2z5bCG5Y+R5Ye655qEIGBHZW5lcmF0ZU9wdGlvbnNgIOaJk+S4iua4oOmBk+agh+iusO+8iOWOn+WcsOaJk+agh++8jOS4jeWkjeWItuWvueixoe+8ieOAgiAqLwpleHBvcnQgZnVuY3Rpb24gbWFya0dhdGV3YXlDaGFubmVsPFQ+KG9wdGlvbnM6IFQpOiBUIHsKICB0cnkgewogICAgaWYgKHR5cGVvZiBvcHRpb25zID09PSAnb2JqZWN0JyAmJiBvcHRpb25zICE9PSBudWxsKSB7CiAgICAgIChvcHRpb25zIGFzIHsgW0dBVEVXQVlfQ0hBTk5FTF9NQVJLXT86IHRydWUgfSlbR0FURVdBWV9DSEFOTkVMX01BUktdID0gdHJ1ZQogICAgfQogIH0gY2F0Y2ggewogICAgLy8g5p6B56uv5YWl5Y+C77yIc2VhbGVkIE9iamVjdCDnrYnvvInmiZPkuI3kuIrlsLHkuI3miZPvvJrorrDotKblsYLkvJrkv53lrojorrDmiJAgZGlyZWN044CCCiAgfQogIHJldHVybiBvcHRpb25zCn0KCi8qKiDorrDotKblsYLor7vmuKDpgZPvvJrluKbmoIforrAgPSBgZ2F0ZXdheWDvvIzlkKbliJkgYGRpcmVjdGDjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGNoYW5uZWxPZk9wdGlvbnMob3B0aW9uczogdW5rbm93bik6ICdkaXJlY3QnIHwgJ2dhdGV3YXknIHsKICByZXR1cm4gdHlwZW9mIG9wdGlvbnMgPT09ICdvYmplY3QnICYmIG9wdGlvbnMgIT09IG51bGwKICAgICYmIChvcHRpb25zIGFzIHsgW0dBVEVXQVlfQ0hBTk5FTF9NQVJLXT86IHVua25vd24gfSlbR0FURVdBWV9DSEFOTkVMX01BUktdID09PSB0cnVlCiAgICA/ICdnYXRld2F5JwogICAgOiAnZGlyZWN0Jwp9Cg==
+/**
+ * 网关渠道的**入口打标**：让记账层区分「直连」与「网关」两路流量。
+ *
+ * 本插件已裁到只剩 CodeArts 一条渠道，本机 OpenAI 网关整体移除，
+ * 因此现在**没有任何调用方**会打标 —— 保留它只是为了让
+ * `llm-register-compat.ts` 的记账口径（channel 字段）不出现分支差异：
+ * 全部请求一律判为 `direct`，与移除前的行为逐字一致。
+ */
+
+/** 打在 `GenerateOptions` 上的网关标记（模块级唯一）。 */
+export const GATEWAY_CHANNEL_MARK: unique symbol = Symbol('dsh.openai-gateway.channel')
+
+/** 给网关即将发出的 `GenerateOptions` 打上渠道标记（原地打标，不复制对象）。 */
+export function markGatewayChannel<T>(options: T): T {
+  try {
+    if (typeof options === 'object' && options !== null) {
+      (options as { [GATEWAY_CHANNEL_MARK]?: true })[GATEWAY_CHANNEL_MARK] = true
+    }
+  } catch {
+    // 极端入参（sealed Object 等）打不上就不打：记账层会保守记成 direct。
+  }
+  return options
+}
+
+/** 记账层读渠道：带标记 = `gateway`，否则 `direct`。 */
+export function channelOfOptions(options: unknown): 'direct' | 'gateway' {
+  return typeof options === 'object' && options !== null
+    && (options as { [GATEWAY_CHANNEL_MARK]?: unknown })[GATEWAY_CHANNEL_MARK] === true
+    ? 'gateway'
+    : 'direct'
+}

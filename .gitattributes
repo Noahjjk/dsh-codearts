@@ -1,1 +1,18 @@
-KiB0ZXh0PWF1dG8gZW9sPWxmCgoqLnN2ZyAgIHRleHQKKi5qc29uICB0ZXh0CiouanMgICAgdGV4dAoqLm1qcyAgIHRleHQKKi5janMgICB0ZXh0CioueW1sICAgdGV4dAoqLm1kICAgIHRleHQKKi5jc3MgICB0ZXh0CgoqLnBuZyBiaW5hcnkKKi5qcGcgYmluYXJ5CiouZ2lmIGJpbmFyeQoqLmljbyBiaW5hcnkKKi53YXNtIGJpbmFyeQoqLmV4ZSBiaW5hcnkKKi5wYXJ0IGJpbmFyeQo=
+* text=auto eol=lf
+
+*.svg   text
+*.json  text
+*.js    text
+*.mjs   text
+*.cjs   text
+*.yml   text
+*.md    text
+*.css   text
+
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.wasm binary
+*.exe binary
+*.part binary

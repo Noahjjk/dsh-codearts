@@ -1,1 +1,68 @@
-LyoqIOWNjuS4uuS6kSBTREstSE1BQy1TSEEyNTYg6K+35rGC562+5ZCNIGV4dHJhSGVhZGVycyAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gc2hhMjU2SGV4KGRhdGE6IFVpbnQ4QXJyYXkpOiBQcm9taXNlPHN0cmluZz4gewogIGNvbnN0IGhhc2ggPSBhd2FpdCBjcnlwdG8uc3VidGxlLmRpZ2VzdCgnU0hBLTI1NicsIGRhdGEuc2xpY2UoKS5idWZmZXIgYXMgQXJyYXlCdWZmZXIpCiAgcmV0dXJuIEFycmF5LmZyb20obmV3IFVpbnQ4QXJyYXkoaGFzaCkpLm1hcCgoYikgPT4gYi50b1N0cmluZygxNikucGFkU3RhcnQoMiwgJzAnKSkuam9pbignJykKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGhtYWNTaGEyNTZIZXgoa2V5OiBVaW50OEFycmF5LCBkYXRhOiBVaW50OEFycmF5KTogUHJvbWlzZTxzdHJpbmc+IHsKICBjb25zdCBjcnlwdG9LZXkgPSBhd2FpdCBjcnlwdG8uc3VidGxlLmltcG9ydEtleSgncmF3Jywga2V5LnNsaWNlKCkuYnVmZmVyIGFzIEFycmF5QnVmZmVyLCB7IG5hbWU6ICdITUFDJywgaGFzaDogJ1NIQS0yNTYnIH0sIGZhbHNlLCBbJ3NpZ24nXSkKICBjb25zdCBzaWcgPSBhd2FpdCBjcnlwdG8uc3VidGxlLnNpZ24oJ0hNQUMnLCBjcnlwdG9LZXksIGRhdGEuc2xpY2UoKS5idWZmZXIgYXMgQXJyYXlCdWZmZXIpCiAgcmV0dXJuIEFycmF5LmZyb20obmV3IFVpbnQ4QXJyYXkoc2lnKSkubWFwKChiKSA9PiBiLnRvU3RyaW5nKDE2KS5wYWRTdGFydCgyLCAnMCcpKS5qb2luKCcnKQp9CgpleHBvcnQgZnVuY3Rpb24gYnVpbGRDYW5vbmljYWxSZXF1ZXN0KAogIG1ldGhvZDogc3RyaW5nLAogIHVyaTogc3RyaW5nLAogIHF1ZXJ5OiBzdHJpbmcsCiAgaGVhZGVyczogTWFwPHN0cmluZywgc3RyaW5nPiwKICBwYXlsb2FkSGFzaDogc3RyaW5nLAopOiBzdHJpbmcgewogIGNvbnN0IHNpZ25lZEhlYWRlcnM6IHN0cmluZ1tdID0gW10KICBoZWFkZXJzLmZvckVhY2goKF8sIGspID0+IHNpZ25lZEhlYWRlcnMucHVzaChrKSkKICBzaWduZWRIZWFkZXJzLnNvcnQoKQogIGNvbnN0IGhlYWRlckxpbmVzID0gc2lnbmVkSGVhZGVycy5tYXAoKGspID0+IGAke2t9OiR7aGVhZGVycy5nZXQoaykgPz8gJyd9YCkKICByZXR1cm4gW21ldGhvZCwgdXJpLCBxdWVyeSwgaGVhZGVyTGluZXMuam9pbignXG4nKSwgJycsIHNpZ25lZEhlYWRlcnMuam9pbignOycpLCBwYXlsb2FkSGFzaF0uam9pbignXG4nKQp9CgovKiog562+5ZCN5LiA5Liq5Y2O5Li66K+35rGC77yb6L+U5Zue6ZyA5ZCI5bm25Yiw6K+35rGC5Lit55qE5aS05pig5bCE44CCICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzaWduUmVxdWVzdEh1YXdlaSgKICBhazogc3RyaW5nLAogIHNrOiBzdHJpbmcsCiAgc2VjdXJpdHlUb2tlbjogc3RyaW5nLAogIG1ldGhvZDogc3RyaW5nLAogIHVybFN0cjogc3RyaW5nLAogIGJvZHk6IFVpbnQ4QXJyYXksCiAgZXh0cmFIZWFkZXJzPzogUmVhZG9ubHk8UmVjb3JkPHN0cmluZywgc3RyaW5nPj4sCik6IFByb21pc2U8TWFwPHN0cmluZywgc3RyaW5nPj4gewogIGNvbnN0IHVybCA9IG5ldyBVUkwodXJsU3RyKQogIGxldCB1cmkgPSB1cmwucGF0aG5hbWUKICBpZiAoIXVyaS5lbmRzV2l0aCgnLycpKSB1cmkgKz0gJy8nCiAgY29uc3QgcXVlcnkgPSB1cmwuc2VhcmNoLnNsaWNlKDEpCiAgY29uc3QgZGF0ZVN0YW1wID0gbmV3IERhdGUoKS50b0lTT1N0cmluZygpLnJlcGxhY2UoL1stOl0vZywgJycpLnJlcGxhY2UoL1wuXGQrWiQvLCAnWicpCiAgY29uc3QgcGF5bG9hZEhhc2ggPSBhd2FpdCBzaGEyNTZIZXgoYm9keSkKCiAgY29uc3QgaGVhZGVycyA9IG5ldyBNYXA8c3RyaW5nLCBzdHJpbmc+KCkKICBoZWFkZXJzLnNldCgnaG9zdCcsIHVybC5ob3N0KQogIGhlYWRlcnMuc2V0KCd4LXNkay1kYXRlJywgZGF0ZVN0YW1wKQogIGhlYWRlcnMuc2V0KCd4LXNkay1jb250ZW50LXNoYTI1NicsIHBheWxvYWRIYXNoKQogIGhlYWRlcnMuc2V0KCd4LXNlY3VyaXR5LXRva2VuJywgc2VjdXJpdHlUb2tlbikKICAvLyDpop3lpJbnmoTnrb7lkI3lpLTvvIjlpoIgZ2xtLTUuMy1mbGFzaCDnmoQgbWFhc190eXBlOiBiZW5lZml077yJ77ya5LiOIFJ1c3Qg5Y+C6ICD5a6e546wCiAgLy8gc2lnbl9yZXF1ZXN0X2h1YXdlaSDnmoQgZXh0cmFfaGVhZGVycyDkuIDoh7TvvIzlj4LkuI4gY2Fub25pY2FsIOiuoeeul+W5tuWMheWQq+WcqAogIC8vIFNpZ25lZEhlYWRlcnMg5Lit77yM6ZyA5Y6f5qC36ZqP6K+35rGC5Y+R6YCB77yM5ZCm5YiZ5pyN5Yqh56uv6aqM562+5aSx6LSl44CCCiAgaWYgKGV4dHJhSGVhZGVycyAhPT0gdW5kZWZpbmVkKSB7CiAgICBmb3IgKGNvbnN0IFtrZXksIHZhbHVlXSBvZiBPYmplY3QuZW50cmllcyhleHRyYUhlYWRlcnMpKSBoZWFkZXJzLnNldChrZXksIHZhbHVlKQogIH0KICAvLyBHRVQg6K+35rGC77yI5o6S6Zif54q25oCB6L2u6K+i77yJ5LiN5pC65bim6K+35rGC5L2T77yM5Zug5q2k5pegIGNvbnRlbnQtdHlwZeOAggogIGlmIChtZXRob2QudG9VcHBlckNhc2UoKSAhPT0gJ0dFVCcpIGhlYWRlcnMuc2V0KCdjb250ZW50LXR5cGUnLCAnYXBwbGljYXRpb24vanNvbicpCgogIGNvbnN0IHNpZ25lZEhlYWRlcnM6IHN0cmluZ1tdID0gW10KICBoZWFkZXJzLmZvckVhY2goKF8sIGspID0+IHNpZ25lZEhlYWRlcnMucHVzaChrKSkKICBzaWduZWRIZWFkZXJzLnNvcnQoKQoKICBjb25zdCBjYW5vbmljYWxSZXF1ZXN0ID0gYnVpbGRDYW5vbmljYWxSZXF1ZXN0KG1ldGhvZCwgdXJpLCBxdWVyeSwgaGVhZGVycywgcGF5bG9hZEhhc2gpCiAgY29uc3QgY2Fub25pY2FsSGFzaCA9IGF3YWl0IHNoYTI1NkhleChuZXcgVGV4dEVuY29kZXIoKS5lbmNvZGUoY2Fub25pY2FsUmVxdWVzdCkpCiAgY29uc3Qgc3RyaW5nVG9TaWduID0gYFNESy1ITUFDLVNIQTI1NlxuJHtkYXRlU3RhbXB9XG4ke2Nhbm9uaWNhbEhhc2h9YAogIGNvbnN0IHNpZ25hdHVyZSA9IGF3YWl0IGhtYWNTaGEyNTZIZXgobmV3IFRleHRFbmNvZGVyKCkuZW5jb2RlKHNrKSwgbmV3IFRleHRFbmNvZGVyKCkuZW5jb2RlKHN0cmluZ1RvU2lnbikpCiAgaGVhZGVycy5zZXQoJ0F1dGhvcml6YXRpb24nLCBgU0RLLUhNQUMtU0hBMjU2IEFjY2Vzcz0ke2FrfSxTaWduZWRIZWFkZXJzPSR7c2lnbmVkSGVhZGVycy5qb2luKCc7Jyl9LFNpZ25hdHVyZT0ke3NpZ25hdHVyZX1gKQogIHJldHVybiBoZWFkZXJzCn0K
+/** 华为云 SDK-HMAC-SHA256 请求签名 extraHeaders */
+export async function sha256Hex(data: Uint8Array): Promise<string> {
+  const hash = await crypto.subtle.digest('SHA-256', data.slice().buffer as ArrayBuffer)
+  return Array.from(new Uint8Array(hash)).map((b) => b.toString(16).padStart(2, '0')).join('')
+}
+
+export async function hmacSha256Hex(key: Uint8Array, data: Uint8Array): Promise<string> {
+  const cryptoKey = await crypto.subtle.importKey('raw', key.slice().buffer as ArrayBuffer, { name: 'HMAC', hash: 'SHA-256' }, false, ['sign'])
+  const sig = await crypto.subtle.sign('HMAC', cryptoKey, data.slice().buffer as ArrayBuffer)
+  return Array.from(new Uint8Array(sig)).map((b) => b.toString(16).padStart(2, '0')).join('')
+}
+
+export function buildCanonicalRequest(
+  method: string,
+  uri: string,
+  query: string,
+  headers: Map<string, string>,
+  payloadHash: string,
+): string {
+  const signedHeaders: string[] = []
+  headers.forEach((_, k) => signedHeaders.push(k))
+  signedHeaders.sort()
+  const headerLines = signedHeaders.map((k) => `${k}:${headers.get(k) ?? ''}`)
+  return [method, uri, query, headerLines.join('\n'), '', signedHeaders.join(';'), payloadHash].join('\n')
+}
+
+/** 签名一个华为请求；返回需合并到请求中的头映射。 */
+export async function signRequestHuawei(
+  ak: string,
+  sk: string,
+  securityToken: string,
+  method: string,
+  urlStr: string,
+  body: Uint8Array,
+  extraHeaders?: Readonly<Record<string, string>>,
+): Promise<Map<string, string>> {
+  const url = new URL(urlStr)
+  let uri = url.pathname
+  if (!uri.endsWith('/')) uri += '/'
+  const query = url.search.slice(1)
+  const dateStamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+Z$/, 'Z')
+  const payloadHash = await sha256Hex(body)
+
+  const headers = new Map<string, string>()
+  headers.set('host', url.host)
+  headers.set('x-sdk-date', dateStamp)
+  headers.set('x-sdk-content-sha256', payloadHash)
+  headers.set('x-security-token', securityToken)
+  // 额外的签名头（如 glm-5.3-flash 的 maas_type: benefit）：与 Rust 参考实现
+  // sign_request_huawei 的 extra_headers 一致，参与 canonical 计算并包含在
+  // SignedHeaders 中，需原样随请求发送，否则服务端验签失败。
+  if (extraHeaders !== undefined) {
+    for (const [key, value] of Object.entries(extraHeaders)) headers.set(key, value)
+  }
+  // GET 请求（排队状态轮询）不携带请求体，因此无 content-type。
+  if (method.toUpperCase() !== 'GET') headers.set('content-type', 'application/json')
+
+  const signedHeaders: string[] = []
+  headers.forEach((_, k) => signedHeaders.push(k))
+  signedHeaders.sort()
+
+  const canonicalRequest = buildCanonicalRequest(method, uri, query, headers, payloadHash)
+  const canonicalHash = await sha256Hex(new TextEncoder().encode(canonicalRequest))
+  const stringToSign = `SDK-HMAC-SHA256\n${dateStamp}\n${canonicalHash}`
+  const signature = await hmacSha256Hex(new TextEncoder().encode(sk), new TextEncoder().encode(stringToSign))
+  headers.set('Authorization', `SDK-HMAC-SHA256 Access=${ak},SignedHeaders=${signedHeaders.join(';')},Signature=${signature}`)
+  return headers
+}

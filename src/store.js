@@ -1,1 +1,20 @@
-LyoqCiAqIOaPkuS7tuiHquacieebruW9leino+aekOOAggogKgogKiDkuI4gaGFybmVzcyDnmoQgaG9tZS1wYXRocyBoZWxwZXIg5ZCM5Y+j5b6E77yaYCREU0hfSE9NRWAg5LyY5YWI77yM5ZCm5YiZIGB+Ly5kc2hg44CCCiAqIOeLrOeri+aIkOS4gOS4quWwj+aooeWdl++8iOiAjOS4jeaYr+S7juWOnyBgc3RvcmUuanNgIOmHjOW4puS4gOaVtOWll+iuvue9ri/nu5/orqEv5Y+v6KeB5oCn6YC76L6R77yJ4oCU4oCUCiAqIOaPkuS7tuijgeWIsOWPquWJqSBDb2RlQXJ0cyDlkI7vvIzlrr/kuLvljYrouqvlj6rpnIDopoHov5nkuKTkuKrlgLzjgIIKICovCgppbXBvcnQgcGF0aCBmcm9tICdub2RlOnBhdGgnCmltcG9ydCBvcyBmcm9tICdub2RlOm9zJwoKLyoqIFNhbWUgcmVzb2x1dGlvbiB0aGUgaGFybmVzcyBob21lLXBhdGhzIGhlbHBlciB1c2VzOiBgJERTSF9IT01FYCBlbHNlIGB+Ly5kc2hgLiAqLwpleHBvcnQgZnVuY3Rpb24gcmVzb2x2ZURzaEhvbWUoKSB7CiAgY29uc3QgZnJvbUVudiA9IHByb2Nlc3MuZW52LkRTSF9IT01FCiAgaWYgKHR5cGVvZiBmcm9tRW52ID09PSAnc3RyaW5nJyAmJiBmcm9tRW52LnRyaW0oKSAhPT0gJycpIHJldHVybiBmcm9tRW52LnRyaW0oKQogIHJldHVybiBwYXRoLmpvaW4ob3MuaG9tZWRpcigpLCAnLmRzaCcpCn0KCi8qKiDmj5Lku7bmlbDmja7nm67lvZXlkI3vvIjlnKggRFNIIGhvbWUg5LiL77yJ44CCICovCmV4cG9ydCBjb25zdCBEQVRBX0RJUl9OQU1FID0gJ291ci1mcmVlLW1vZGVsJwo=
+/**
+ * 插件自有目录解析。
+ *
+ * 与 harness 的 home-paths helper 同口径：`$DSH_HOME` 优先，否则 `~/.dsh`。
+ * 独立成一个小模块（而不是从原 `store.js` 里带一整套设置/统计/可见性逻辑）——
+ * 插件裁到只剩 CodeArts 后，宿主半身只需要这两个值。
+ */
+
+import path from 'node:path'
+import os from 'node:os'
+
+/** Same resolution the harness home-paths helper uses: `$DSH_HOME` else `~/.dsh`. */
+export function resolveDshHome() {
+  const fromEnv = process.env.DSH_HOME
+  if (typeof fromEnv === 'string' && fromEnv.trim() !== '') return fromEnv.trim()
+  return path.join(os.homedir(), '.dsh')
+}
+
+/** 插件数据目录名（在 DSH home 下）。 */
+export const DATA_DIR_NAME = 'our-free-model'

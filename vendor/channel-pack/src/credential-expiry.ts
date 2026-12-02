@@ -1,1 +1,39 @@
-LyoqIOi0puWPt+a4oOmBk+WFseeUqOeahOS7pOeJjOWHreaNrue7k+aehOS4juWIsOacn+aXtumXtOino+aekO+8jOS4jeaJp+ihjOe9kee7nOaIluWtmOWCqOaTjeS9nOOAgiAqLwpleHBvcnQgaW50ZXJmYWNlIFN0b3JlZFRva2VuQ3JlZGVudGlhbCB7CiAgLyoqIOiuv+mXruS7pOeJjO+8iEF1dGhvcml6YXRpb246IEJlYXJlciA8YWNjZXNzX3Rva2VuPu+8ieOAgiAqLwogIGFjY2Vzc190b2tlbjogc3RyaW5nCiAgLyoqIOWIt+aWsOS7pOeJjOOAgiAqLwogIHJlZnJlc2hfdG9rZW46IHN0cmluZwogIC8qKiB0b2tlbiDov4fmnJ/ml7bpl7TvvIjljp/lp4vlgLzvvIzlj6/og73kuLrmr6vnp5Lml7bpl7TmiLPmiJYgSVNPIOWtl+espuS4su+8ieOAgiAqLwogIGV4cGlyZXNfYXQ/OiBzdHJpbmcKfQoKZXhwb3J0IGZ1bmN0aW9uIGNyZWRlbnRpYWxFeHBpcmVzQXRNcyhjcmVkZW50aWFsOiBTdG9yZWRUb2tlbkNyZWRlbnRpYWwpOiBudW1iZXIgfCB1bmRlZmluZWQgewogIGNvbnN0IHJhdyA9IGNyZWRlbnRpYWwuZXhwaXJlc19hdAogIGlmICh0eXBlb2YgcmF3ID09PSAnc3RyaW5nJyAmJiByYXcubGVuZ3RoID4gMCkgewogICAgLy8g57qv5pWw5a2X77ya6KeG5Li65pe26Ze05oiz44CCPiAxZTEyIOS4uuavq+enku+8jOWQpuWImeS4uuenkuOAggogICAgaWYgKC9eXGQrJC8udGVzdChyYXcpKSB7CiAgICAgIGNvbnN0IHZhbHVlID0gTnVtYmVyKHJhdykKICAgICAgcmV0dXJuIHZhbHVlID4gMV8wMDBfMDAwXzAwMF8wMDAgPyB2YWx1ZSA6IHZhbHVlICogMTAwMAogICAgfQogICAgY29uc3QgcGFyc2VkID0gRGF0ZS5wYXJzZShyYXcpCiAgICBpZiAoIU51bWJlci5pc05hTihwYXJzZWQpKSByZXR1cm4gcGFyc2VkCiAgfQogIHJldHVybiBqd3RFeHBpcmVzQXRNcyhjcmVkZW50aWFsLmFjY2Vzc190b2tlbikKfQoKLyoqCiAqIOS7jiBKV1Qg55qEIHBheWxvYWQg6K+75Y+WIGBleHBg77yI56eS77yJ5bm25o2i566X5Li65q+r56eS77yb6Z2eIEpXVCDmiJbop6PmnpDlpLHotKXov5Tlm54gdW5kZWZpbmVk44CCCiAqIOS7heWBmiBiYXNlNjR1cmwg6Kej56CB77yM5LiN6aqM562+4oCU4oCU6K+l5YC85Y+q55So5LqO5bGV56S65LiO57ut5pyf6LCD5bqm44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gand0RXhwaXJlc0F0TXModG9rZW46IHN0cmluZyk6IG51bWJlciB8IHVuZGVmaW5lZCB7CiAgaWYgKHR5cGVvZiB0b2tlbiAhPT0gJ3N0cmluZycgfHwgdG9rZW4ubGVuZ3RoID09PSAwKSByZXR1cm4gdW5kZWZpbmVkCiAgY29uc3QgcGFydHMgPSB0b2tlbi5zcGxpdCgnLicpCiAgaWYgKHBhcnRzLmxlbmd0aCA8IDIpIHJldHVybiB1bmRlZmluZWQKICB0cnkgewogICAgY29uc3QgcGF5bG9hZCA9IEpTT04ucGFyc2UoQnVmZmVyLmZyb20ocGFydHNbMV0sICdiYXNlNjR1cmwnKS50b1N0cmluZygndXRmOCcpKSBhcyB7IGV4cD86IHVua25vd24gfQogICAgcmV0dXJuIHR5cGVvZiBwYXlsb2FkLmV4cCA9PT0gJ251bWJlcicgJiYgTnVtYmVyLmlzRmluaXRlKHBheWxvYWQuZXhwKSA/IHBheWxvYWQuZXhwICogMTAwMCA6IHVuZGVmaW5lZAogIH0gY2F0Y2ggewogICAgcmV0dXJuIHVuZGVmaW5lZAogIH0KfQo=
+/** 账号渠道共用的令牌凭据结构与到期时间解析，不执行网络或存储操作。 */
+export interface StoredTokenCredential {
+  /** 访问令牌（Authorization: Bearer <access_token>）。 */
+  access_token: string
+  /** 刷新令牌。 */
+  refresh_token: string
+  /** token 过期时间（原始值，可能为毫秒时间戳或 ISO 字符串）。 */
+  expires_at?: string
+}
+
+export function credentialExpiresAtMs(credential: StoredTokenCredential): number | undefined {
+  const raw = credential.expires_at
+  if (typeof raw === 'string' && raw.length > 0) {
+    // 纯数字：视为时间戳。> 1e12 为毫秒，否则为秒。
+    if (/^\d+$/.test(raw)) {
+      const value = Number(raw)
+      return value > 1_000_000_000_000 ? value : value * 1000
+    }
+    const parsed = Date.parse(raw)
+    if (!Number.isNaN(parsed)) return parsed
+  }
+  return jwtExpiresAtMs(credential.access_token)
+}
+
+/**
+ * 从 JWT 的 payload 读取 `exp`（秒）并换算为毫秒；非 JWT 或解析失败返回 undefined。
+ * 仅做 base64url 解码，不验签——该值只用于展示与续期调度。
+ */
+export function jwtExpiresAtMs(token: string): number | undefined {
+  if (typeof token !== 'string' || token.length === 0) return undefined
+  const parts = token.split('.')
+  if (parts.length < 2) return undefined
+  try {
+    const payload = JSON.parse(Buffer.from(parts[1], 'base64url').toString('utf8')) as { exp?: unknown }
+    return typeof payload.exp === 'number' && Number.isFinite(payload.exp) ? payload.exp * 1000 : undefined
+  } catch {
+    return undefined
+  }
+}

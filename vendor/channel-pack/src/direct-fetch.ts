@@ -1,1 +1,97 @@
-LyoqCiAqIFBSICM0ODMg55qE562+5ZCN5Lyg6L6T6ZqU56a777ya6buY6K6k5L2/55So5YyF5YaFIHVuZGljae+8jOS4jeivu+WPliBnbG9iYWxUaGlzLmZldGNo44CCCiAqIOWHuuWPo+mAieaLqeS7jeWkjeeUqCBjaGFubmVsLWZldGNo77yI5o+S5Lu25Ye65Y+jID4g546v5aKD5Luj55CGID4gV2luZG93cyDmiYvliqjku6PnkIbvvInjgIIKICogZGlyZWN0IOWPquihqOekuuS4jee7j+i/h+WFqOWxgCBmZXRjaO+8jOW5tuS4jeihqOekuuW/veeVpeeUqOaIt+S7o+eQhuOAggogKi8KaW1wb3J0IHsgQWdlbnQsIGZldGNoIGFzIHVuZGljaUZldGNoIH0gZnJvbSAndW5kaWNpJwppbXBvcnQgeyBjcmVhdGVDaGFubmVsRmV0Y2gsIHR5cGUgQ2hhbm5lbEZldGNoT3B0aW9ucywgdHlwZSBDaGFubmVsT3V0bGV0IH0gZnJvbSAnLi9jaGFubmVsLWZldGNoLmpzJwoKLyoqIOaPkuS7tuWHuuWPo+mcgOWwhuaPkOS+m+eahOW6leWxguWPkemAgeWHveaVsOeUqOS6juacrOacuiByZWxhee+8jOmBv+WFjemHjeaWsOi/m+WFpeWFqOWxgCBmZXRjaOOAgiAqLwpleHBvcnQgaW50ZXJmYWNlIFNpZ25lZENoYW5uZWxPdXRsZXQgZXh0ZW5kcyBDaGFubmVsT3V0bGV0IHsKICBmZXRjaFNpZ25lZD86IChpbnB1dDogUGFyYW1ldGVyczx0eXBlb2YgZmV0Y2g+WzBdLCBpbml0OiBSZXF1ZXN0SW5pdCB8IHVuZGVmaW5lZCwgc2VuZDogdHlwZW9mIGZldGNoKSA9PiBQcm9taXNlPFJlc3BvbnNlPgp9CgpleHBvcnQgdHlwZSBEaXJlY3RGZXRjaE9wdGlvbnMgPSBPbWl0PENoYW5uZWxGZXRjaE9wdGlvbnMsICdvdXRsZXQnPiAmIHsgb3V0bGV0PzogU2lnbmVkQ2hhbm5lbE91dGxldCB9CgovKiog5rK/55SoIFBSICM0ODMg55qE56a757q/5rWL6K+V5YWl5Y+j77yb55Sf5Lqn5Luj56CB5LiN5YaZ5YWl5a6D77yM5pi+5byPIGZldGNoSW1wbCDlp4vnu4jkvJjlhYjjgIIgKi8KZXhwb3J0IGNvbnN0IGRpcmVjdExhbmU6IHsgZmV0Y2g6IHR5cGVvZiBmZXRjaCB8IG51bGwgfSA9IHsgZmV0Y2g6IG51bGwgfQoKZXhwb3J0IGZ1bmN0aW9uIGNyZWF0ZURpcmVjdEZldGNoKG9wdGlvbnM6IERpcmVjdEZldGNoT3B0aW9ucyA9IHt9KTogeyBmZXRjaDogdHlwZW9mIGZldGNoOyBjbG9zZTogKCkgPT4gUHJvbWlzZTx2b2lkPiB9IHsKICAvLyDni6znq4sgQWdlbnQg5ZCM5pe26YG/5YWN5YW25a6D5o+S5Lu25L+u5pS5IHVuZGljaSDnmoTlhajlsYAgZGlzcGF0Y2hlcu+8m+S7hemUgOavgeiHquW3seaLpeacieeahOi1hOa6kOOAggogIGNvbnN0IGFnZW50ID0gbmV3IEFnZW50KCkKICBjb25zdCBsaWZldGltZSA9IG5ldyBBYm9ydENvbnRyb2xsZXIoKQogIGxldCBjbG9zaW5nOiBQcm9taXNlPHZvaWQ+IHwgdW5kZWZpbmVkCiAgY29uc3Qgc2VuZDogdHlwZW9mIGZldGNoID0gYXN5bmMgKGlucHV0LCBpbml0KSA9PiB7CiAgICBjb25zdCBpbmplY3RlZCA9IG9wdGlvbnMuZmV0Y2hJbXBsID8/IGRpcmVjdExhbmUuZmV0Y2gKICAgIGlmIChpbmplY3RlZCkgcmV0dXJuIGluamVjdGVkKGlucHV0LCBpbml0KQogICAgY29uc3QgZGlzcGF0Y2hlciA9IChpbml0IGFzIFJlcXVlc3RJbml0ICYgeyBkaXNwYXRjaGVyPzogdW5rbm93biB9KT8uZGlzcGF0Y2hlciA/PyBhZ2VudAogICAgbGV0IHRhcmdldDogc3RyaW5nIHwgVVJMID0gaW5wdXQgYXMgc3RyaW5nIHwgVVJMCiAgICBsZXQgcmVxdWVzdEluaXQgPSBpbml0CiAgICAvLyBOb2RlIOWGhee9riBSZXF1ZXN0IOS4juWMheWGhSB1bmRpY2kg55qEIFJlcXVlc3Qg5ZOB54mM5LiN5ZCM77yM5LiN6IO95Y+q5YGa57G75Z6L5by66L2s44CCCiAgICBpZiAoaW5wdXQgaW5zdGFuY2VvZiBSZXF1ZXN0KSB7CiAgICAgIGNvbnN0IHJlcXVlc3QgPSBuZXcgUmVxdWVzdChpbnB1dCwgaW5pdCkKICAgICAgdGFyZ2V0ID0gcmVxdWVzdC51cmwKICAgICAgcmVxdWVzdEluaXQgPSB7CiAgICAgICAgbWV0aG9kOiByZXF1ZXN0Lm1ldGhvZCwgaGVhZGVyczogcmVxdWVzdC5oZWFkZXJzLCBib2R5OiByZXF1ZXN0LmJvZHksCiAgICAgICAgc2lnbmFsOiByZXF1ZXN0LnNpZ25hbCwgcmVkaXJlY3Q6IHJlcXVlc3QucmVkaXJlY3QsIGNyZWRlbnRpYWxzOiByZXF1ZXN0LmNyZWRlbnRpYWxzLAogICAgICAgIGNhY2hlOiByZXF1ZXN0LmNhY2hlLCBpbnRlZ3JpdHk6IHJlcXVlc3QuaW50ZWdyaXR5LCBrZWVwYWxpdmU6IHJlcXVlc3Qua2VlcGFsaXZlLAogICAgICAgIG1vZGU6IHJlcXVlc3QubW9kZSwgcmVmZXJyZXI6IHJlcXVlc3QucmVmZXJyZXIsIHJlZmVycmVyUG9saWN5OiByZXF1ZXN0LnJlZmVycmVyUG9saWN5LAogICAgICAgIC4uLihyZXF1ZXN0LmJvZHkgPyB7IGR1cGxleDogJ2hhbGYnIH0gOiB7fSksCiAgICAgIH0gYXMgUmVxdWVzdEluaXQKICAgIH0KICAgIHJldHVybiB1bmRpY2lGZXRjaCh0YXJnZXQsIHsgLi4ucmVxdWVzdEluaXQsIGRpc3BhdGNoZXIgfSBhcyBQYXJhbWV0ZXJzPHR5cGVvZiB1bmRpY2lGZXRjaD5bMV0pIGFzIHVua25vd24gYXMgUHJvbWlzZTxSZXNwb25zZT4KICB9CiAgY29uc3Qgb3V0bGV0ID0gb3B0aW9ucy5vdXRsZXQKICBjb25zdCBuZXR3b3JrID0gY3JlYXRlQ2hhbm5lbEZldGNoKHsKICAgIC4uLm9wdGlvbnMsCiAgICBmZXRjaEltcGw6IHNlbmQsCiAgICBvdXRsZXQ6IG91dGxldCAmJiB7CiAgICAgIGFjdGl2ZTogKCkgPT4gb3V0bGV0LmFjdGl2ZSgpLAogICAgICBmZXRjaDogKGlucHV0LCBpbml0KSA9PiB7CiAgICAgICAgaWYgKCFvdXRsZXQuZmV0Y2hTaWduZWQpIHsKICAgICAgICAgIHRocm93IG5ldyBFcnJvcign5omA6YCJ5o+S5Lu25Ye65Y+j5bCa5pyq5o6l5YWl562+5ZCN5Lyg6L6T77yM6K+35Y2H57qn5Ye65Y+j6YCC6YWN77yb6K+35rGC5pyq57uV6L+H6K+l5Ye65Y+jJykKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG91dGxldC5mZXRjaFNpZ25lZChpbnB1dCwgaW5pdCwgc2VuZCkKICAgICAgfSwKICAgIH0sCiAgfSkKICByZXR1cm4gewogICAgZmV0Y2g6IGFzeW5jIChpbnB1dCwgaW5pdCkgPT4gewogICAgICBsaWZldGltZS5zaWduYWwudGhyb3dJZkFib3J0ZWQoKQogICAgICBjb25zdCBzaWduYWwgPSBpbml0Py5zaWduYWwgPz8gKGlucHV0IGluc3RhbmNlb2YgUmVxdWVzdCA/IGlucHV0LnNpZ25hbCA6IHVuZGVmaW5lZCkKICAgICAgY29uc3QgY29tYmluZWQgPSBzaWduYWwgPyBBYm9ydFNpZ25hbC5hbnkoW3NpZ25hbCwgbGlmZXRpbWUuc2lnbmFsXSkgOiBsaWZldGltZS5zaWduYWwKICAgICAgY29tYmluZWQudGhyb3dJZkFib3J0ZWQoKQogICAgICByZXR1cm4gbmV0d29yay5mZXRjaChpbnB1dCwgeyAuLi5pbml0LCBzaWduYWw6IGNvbWJpbmVkIH0pCiAgICB9LAogICAgY2xvc2UoKSB7CiAgICAgIGlmICghY2xvc2luZykgewogICAgICAgIGxpZmV0aW1lLmFib3J0KG5ldyBET01FeGNlcHRpb24oJ0NvZGVBcnRzIOetvuWQjeS8oOi+k+W3suWBnOatoicsICdBYm9ydEVycm9yJykpCiAgICAgICAgY2xvc2luZyA9IFByb21pc2UuYWxsU2V0dGxlZChbbmV0d29yay5jbG9zZSgpLCBhZ2VudC5kZXN0cm95KCldKS50aGVuKCgpID0+IHt9KQogICAgICB9CiAgICAgIHJldHVybiBjbG9zaW5nCiAgICB9LAogIH0KfQoKLy8gY3JlZGl0cyBSUEMg55qE5pei5pyJ6LCD55So5rKh5pyJIGZldGNoIOWPguaVsO+8m+e7keWumum7mOiupOS8oOi+k+S9v+WFtuS4juiBiuWkqeWFseS6q+aJgOmAieWHuuWPo+OAggovLyDmr4/mrKHmjILovb3mnInni6znq4vmiYDmnInmnYPvvIzml6fmjILovb3lu7bov5/ljbjovb3kuI3og73mkZjmjonmlrDmjILovb3nmoTkvKDovpPjgIIKY29uc3QgbW91bnRlZCA9IG5ldyBTZXQ8eyBmZXRjaDogdHlwZW9mIGZldGNoIH0+KCkKZXhwb3J0IGZ1bmN0aW9uIGF0dGFjaERpcmVjdEZldGNoKGZldGNoZXI6IHR5cGVvZiBmZXRjaCk6ICgpID0+IHZvaWQgewogIGNvbnN0IGJpbmRpbmcgPSB7IGZldGNoOiBmZXRjaGVyIH0KICBtb3VudGVkLmFkZChiaW5kaW5nKQogIHJldHVybiAoKSA9PiB7IG1vdW50ZWQuZGVsZXRlKGJpbmRpbmcpIH0KfQpsZXQgZmFsbGJhY2s6IFJldHVyblR5cGU8dHlwZW9mIGNyZWF0ZURpcmVjdEZldGNoPiB8IHVuZGVmaW5lZApleHBvcnQgY29uc3QgZGlyZWN0RmV0Y2g6IHR5cGVvZiBmZXRjaCA9IChpbnB1dCwgaW5pdCkgPT4gewogIGNvbnN0IGluamVjdGVkID0gZGlyZWN0TGFuZS5mZXRjaCA/PyBbLi4ubW91bnRlZF0uYXQoLTEpPy5mZXRjaAogIGlmIChpbmplY3RlZCkgcmV0dXJuIGluamVjdGVkKGlucHV0LCBpbml0KQogIGZhbGxiYWNrID8/PSBjcmVhdGVEaXJlY3RGZXRjaCgpCiAgcmV0dXJuIGZhbGxiYWNrLmZldGNoKGlucHV0LCBpbml0KQp9CgovKiog5LuF5YWz6Zet5peg5a6/5Li75oyC6L295pe25oOw5oCn5Yib5bu655qE5Lyg6L6T77yb5a6/5Li75a6e5L6L55Sx5ZCE6Ieq55qEIGNsb3NlIOeuoeeQhuOAgiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gY2xvc2VEaXJlY3RGZXRjaCgpOiBQcm9taXNlPHZvaWQ+IHsKICBjb25zdCBwcmV2aW91cyA9IGZhbGxiYWNrCiAgZmFsbGJhY2sgPSB1bmRlZmluZWQKICBhd2FpdCBwcmV2aW91cz8uY2xvc2UoKQp9Cg==
+/**
+ * PR #483 的签名传输隔离：默认使用包内 undici，不读取 globalThis.fetch。
+ * 出口选择仍复用 channel-fetch（插件出口 > 环境代理 > Windows 手动代理）。
+ * direct 只表示不经过全局 fetch，并不表示忽略用户代理。
+ */
+import { Agent, fetch as undiciFetch } from 'undici'
+import { createChannelFetch, type ChannelFetchOptions, type ChannelOutlet } from './channel-fetch.js'
+
+/** 插件出口需将提供的底层发送函数用于本机 relay，避免重新进入全局 fetch。 */
+export interface SignedChannelOutlet extends ChannelOutlet {
+  fetchSigned?: (input: Parameters<typeof fetch>[0], init: RequestInit | undefined, send: typeof fetch) => Promise<Response>
+}
+
+export type DirectFetchOptions = Omit<ChannelFetchOptions, 'outlet'> & { outlet?: SignedChannelOutlet }
+
+/** 沿用 PR #483 的离线测试入口；生产代码不写入它，显式 fetchImpl 始终优先。 */
+export const directLane: { fetch: typeof fetch | null } = { fetch: null }
+
+export function createDirectFetch(options: DirectFetchOptions = {}): { fetch: typeof fetch; close: () => Promise<void> } {
+  // 独立 Agent 同时避免其它插件修改 undici 的全局 dispatcher；仅销毁自己拥有的资源。
+  const agent = new Agent()
+  const lifetime = new AbortController()
+  let closing: Promise<void> | undefined
+  const send: typeof fetch = async (input, init) => {
+    const injected = options.fetchImpl ?? directLane.fetch
+    if (injected) return injected(input, init)
+    const dispatcher = (init as RequestInit & { dispatcher?: unknown })?.dispatcher ?? agent
+    let target: string | URL = input as string | URL
+    let requestInit = init
+    // Node 内置 Request 与包内 undici 的 Request 品牌不同，不能只做类型强转。
+    if (input instanceof Request) {
+      const request = new Request(input, init)
+      target = request.url
+      requestInit = {
+        method: request.method, headers: request.headers, body: request.body,
+        signal: request.signal, redirect: request.redirect, credentials: request.credentials,
+        cache: request.cache, integrity: request.integrity, keepalive: request.keepalive,
+        mode: request.mode, referrer: request.referrer, referrerPolicy: request.referrerPolicy,
+        ...(request.body ? { duplex: 'half' } : {}),
+      } as RequestInit
+    }
+    return undiciFetch(target, { ...requestInit, dispatcher } as Parameters<typeof undiciFetch>[1]) as unknown as Promise<Response>
+  }
+  const outlet = options.outlet
+  const network = createChannelFetch({
+    ...options,
+    fetchImpl: send,
+    outlet: outlet && {
+      active: () => outlet.active(),
+      fetch: (input, init) => {
+        if (!outlet.fetchSigned) {
+          throw new Error('所选插件出口尚未接入签名传输，请升级出口适配；请求未绕过该出口')
+        }
+        return outlet.fetchSigned(input, init, send)
+      },
+    },
+  })
+  return {
+    fetch: async (input, init) => {
+      lifetime.signal.throwIfAborted()
+      const signal = init?.signal ?? (input instanceof Request ? input.signal : undefined)
+      const combined = signal ? AbortSignal.any([signal, lifetime.signal]) : lifetime.signal
+      combined.throwIfAborted()
+      return network.fetch(input, { ...init, signal: combined })
+    },
+    close() {
+      if (!closing) {
+        lifetime.abort(new DOMException('CodeArts 签名传输已停止', 'AbortError'))
+        closing = Promise.allSettled([network.close(), agent.destroy()]).then(() => {})
+      }
+      return closing
+    },
+  }
+}
+
+// credits RPC 的既有调用没有 fetch 参数；绑定默认传输使其与聊天共享所选出口。
+// 每次挂载有独立所有权，旧挂载延迟卸载不能摘掉新挂载的传输。
+const mounted = new Set<{ fetch: typeof fetch }>()
+export function attachDirectFetch(fetcher: typeof fetch): () => void {
+  const binding = { fetch: fetcher }
+  mounted.add(binding)
+  return () => { mounted.delete(binding) }
+}
+let fallback: ReturnType<typeof createDirectFetch> | undefined
+export const directFetch: typeof fetch = (input, init) => {
+  const injected = directLane.fetch ?? [...mounted].at(-1)?.fetch
+  if (injected) return injected(input, init)
+  fallback ??= createDirectFetch()
+  return fallback.fetch(input, init)
+}
+
+/** 仅关闭无宿主挂载时惰性创建的传输；宿主实例由各自的 close 管理。 */
+export async function closeDirectFetch(): Promise<void> {
+  const previous = fallback
+  fallback = undefined
+  await previous?.close()
+}

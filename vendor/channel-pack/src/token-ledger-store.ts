@@ -1,1 +1,402 @@
-LyoqCiAqIFRva2VuIOi0puacrCoq5q+P5pel6IGa5ZCIKirnmoTmjIHkuYXljJbmlofmoaPvvIjnrKwgMiDmnJ/vvInjgIIKICoKICogIyMg5b2i5oCB5LiO5Y+W6IiNCiAqCiAqIC0gKirlj6rokL3ml6XogZrlkIjvvIzkuI3okL3mmI7nu4YqKu+8muaYjue7hu+8iOavj+eslOivt+axguS4gOihjO+8ieWcqCBVSSDlt7LmnInlhoXlrZjniYjvvIg1MDAg5p2h77yMCiAqICAg6YeN5ZCv5Y2z5Lii5pivKirml6LlrprooYzkuLoqKu+8ie+8m+aMgeS5heWMluimgeWbnuetlOeahOaYr+OAjOacrOWRqC/ov5nkuKrmnIjnlKjkuoblpJrlsJHjgI3vvIwKICogICDlpKnnhLbnspLluqblsLHmmK8qKuaXpSoq44CC5pel6IGa5ZCI5oqK5q+P56yU6K+35rGC5pGK5bmz5oiQ44CMVVRDKzgg5pelIMOXIOa4oOmBkyDDlyBwcm92aWRlciDDlwogKiAgIOi0puWPtyDDlyDmqKHlnovjgI3kuIDmoLzvvIzlhpnlhaXph4/kuI7or7fmsYLph4/op6PogKbvvIjlkIzkuIDmoLzlj6rliqDmlbDvvIzkuI3lop7ooYzvvInjgIIKICogLSAqKueLrOeri+aWh+ahoyoq77yIYHRva2VuLWxlZGdlci5qc29uYO+8ie+8jOS4jei/myBzdGF0ZS5qc29uIOKAlOKAlCDnkIbnlLHkuI4KICogICBgcGVybWFuZW50LWxvY2stc3RvcmUudHNgIOWujOWFqOWQjOa6kO+8mnN0YXRlLmpzb24g6KKrKirlj6bkuIDmnaHlt6XkvZzljLrnmoTml6fku6PnoIEqKgogKiAgIOaVtOS9k+mHjeWGmeaXtuS8mumdmem7mOaKueaOieWug+S4jeiupOivhueahOmUruOAggogKiAtICoq6IqC5rWB6JC955uYKirvvIgyIOenkumYsuaKlu+8ie+8muiusOi0puWcqOaOqOeQhuWFs+mUrui3r+W+hOS4iu+8jOavj+eslOmDveWQjOatpeWGmeebmOS8muaKigogKiAgIOOAjOS4gOasoeaOqOeQhuOAjeWPmOaIkOOAjOS4gOasoeejgeebmOWGmeOAjeOAgumYsuaKlueql+WPo+WGheW0qea6g+acgOWkmuS4ouacgOi/kSAyIOenkueahOiuoeaVsCDigJTigJQKICogICDlr7nnu5/orqHlnovmlbDmja7mmK/lj6/mjqXlj5fnmoTnsr7luqbmjZ/lpLHvvIjmjaLlj5bpm7bpmLvloZ7vvInjgIIKICogLSAqKuiQveebmOaYr+OAjOWinumHj+WQiOW5tuWGmeOAje+8jOS4jeaYr+aVtOS9k+imhueblioq77yI55yf5a6e57y66Zm377yM5a6h6K6h5Y+R546w5bm25Y6f5qC35aSN546w77yJ77yaCiAqICAg5Lik5Liq5a6e5L6L5bm25a2Y5pe277yIZmliZXIg6YeN5ZCv5Lqk6ZSZ77yb5oiW5ZCM5py65aSaIHByb2ZpbGUg5YWx5Lqr5ZCM5LiAIGhvbWXigJTigJTop4HkuIrmnaEKICogICDkuI4gYHBlcm1hbmVudC1sb2NrLXN0b3JlLnRzYO+8ieWQhOiHquWGheWtmOinhuWbvueLrOeri++8jOaVtOS9k+imhuebluS8mioq5LqS55u45oq55o6JKirjgIIKICogICDor6bop4EgYEZpbGVMZWRnZXJTdG9yZS5mbHVzaGAg55qE5rOo6YeK44CCCiAqCiAqICMjIOKaoO+4jyDlt7Lnn6XpmZDliLbkuIDvvJrot6jov5vnqIvlubblj5Hku43pnZ7ljp/lrZDvvIjlrqHorqHlrp7mtYvvvIzmnKrkv67vvIkKICoKICogYGZsdXNoKClgIOaYryBgcmVhZEZpbGUg4oaSIOWQiOW5tiDihpIgd3JpdGVGaWxlKHRtcCkg4oaSIHJlbmFtZWDvvIwqKuS4jeaYr+WOn+WtkAogKiByZWFkLW1vZGlmeS13cml0ZSoq77yaYHJlbmFtZWAg5pys6Lqr5Y6f5a2Q77yM5L2G44CM6K+744CN5LiO44CM5YaZ44CN5LmL6Ze05a2Y5Zyo56qX5Y+j77yM5Lik5LiqCiAqICoq55yf5a6e6L+b56iLKirlr4bpm4blubblj5Hlhpnml7bvvIzlkI7lhpnogIXlj6/og73ln7rkuo7pmYjml6flv6vnhafopobnm5bjgIIKICoKICog5a6e5rWL77yINCDov5vnqIsgw5cgNjAg6L2u5a+G6ZuGIGFwcGVuZCtmbHVzaO+8jOacn+acmyAyNDDvvInvvJrlrp7lvpcgMjA5IC8gMjIwIC8gMjMyIC8gMjI044CCCiAqIOKaoO+4jyDlpoLlrp7or7TmmI7vvJror6XlnLrmma/lnKgqKummlui9rueahOaVtOS9k+imhuebluWunueOsOS4iuWQjOagt+S4oioq77yI5ZCM5Y6L5rWL5LiiIDgg5p2h77yJ77yM5pWF5pys6L2uCiAqIOWQiOW5tuWGmSoq5LiN5piv57qv5Zue5b2SKiog4oCU4oCUIOWug+WPpuS/ruWlveS6huS4gOS4qummlui9ruaJjeacieeahOOAjOi3qOWunuS+i+WPr+ingeaAp+OAjee8uumZt+OAguS9hueql+WPowogKiDnoa7lrp7ku47jgIzlhpnjgI3mianlpKfliLDjgIzor7sr5YaZ44CN44CCCiAqCiAqICoq5b2x5ZON6Z2i5pyJ6ZmQKirvvJrnnJ/lrp7op4TmqKHkuIvml6XmobbmlbDlj5cgcHJvdmlkZXIgw5cgbW9kZWwg5pWw6YeP6ZmQ5Yi277yM5LiUIERTSCDpgJrluLgKICog5Y2V6L+b56iL5L2/55So5ZCM5LiAIHByb2ZpbGXjgIIqKuagueayuyoq6ZyA5paH5Lu26ZSB77yIYWR2aXNvcnkgbG9ja++8ieaIluaUuei/veWKoOaXpeW/l+W9ouaAgQogKiDigJTigJTotoXlh7rmnKzmrKHojIPlm7TvvIzlnKjmraTmmL7lvI/orrDlvZXku6XlhY3ooqvlvZPmiJAi5bey6Kej5YazIuOAggogKgogKiAjIyDimqDvuI8g5bey55+l6ZmQ5Yi25LqM77ya44CM5aSW6YOo5Yig6Zmk5p+Q5pel6ZSuICsg6K+l5pel5LmL5ZCO5Y+I5pyJ5aKe6YeP44CN4oeSIOacrOasoei/kOihjOWGheivu+aVsOWBj+mrmAogKgogKiBgZmx1c2goKWAg5Y+q5YaZKirlop7ph48qKu+8jOiAjOWinumHj+eahOWfuue6v+aYryoq5pys5a6e5L6L5YaF5a2Y6YeM55qE5YC8KirjgILoi6Xnm5jkuIrmn5Dml6XplK7ooqsKICog5aSW6YOo5Yig6Zmk77yI5omL5bel57yW6L6RIC8g5Y+m5LiA5bel5L2c5Yy655qE5pen54mI5pys5pW05L2T6KaG55uWIC8g5LuO5aSH5Lu95oGi5aSN77yJ77yM6ICM6K+l5pel6ZqP5ZCOCiAqICoq5Y+I5Lqn55Sf5LqG5paw55qE55yf5aKe6YePKirvvIzliJnlj6rlhpnor6Xlop7ph4/jgIHkuI3lhpnooqvliKDmjonnmoTpgqPpg6jliIbvvJoKICoKICogYGBgCiAqIOaYqOaXpeiusCAyMCDokL3nm5gg4oaSIOWklumDqOWIoOaOieaYqOaXpSDihpIg5pio5pel5Y+I5Lqn55Sf5aKe6YePIDUg4oaSIGZsdXNoCiAqIOi/kOihjOS4re+8iOWGheWtmCAvIFVJ77yJ5pio5pelID0gMjUKICog6YeN5ZCv5ZCO77yI55uY5LiK77yJICAgIOaYqOaXpSA9IDUgICAgIOKGkCDooqvlpJbpg6jliKDmjonnmoQgMjAg5LiN5Lya5Zue5p2lCiAqIGBgYAogKgogKiDimqDvuI8gKirov5nmmK/mnInmhI/nmoTlj5boiI3vvIzkuI3mmK/nvLrpmbcqKu+8muebmOS4iumCo+S4gOagvOaYr+iiqyoq5aSW6YOo5p2D5aiB5Zyw5Yig6ZmkKirnmoTvvIzmiorlroMKICog44CM5aSN5rS744CN562J5LqO5peg6KeG55So5oi355qE5Yig6Zmk5oSP5Zu+77yI5pys5LuT5bqTIGBwZXJtYW5lbnQtbG9jay1zdG9yZS50c2Ag55qE6L+B56e75Yik5o2uCiAqIOOAjOaWh+aho+WtmOWcqOWImeWug+aYr+WUr+S4gOadg+WogeOAjeaYr+WQjOasvuaAnei3r++8ieOAguS7o+S7t+aYryoq5pys5qyh6L+Q6KGM5YaFKirnmoTor7vmlbDkvJrpq5jkuo4KICog6YeN5ZCv5ZCO55qE6K+75pWwIOKAlOKAlCDop6blj5HliY3mj5DmmK/lpJbpg6jlubLpooTvvJvml6DlpJbpg6jliKDpmaTml7bkuKTogIXmgZLnrYnjgIIKICoKICog4pqg77iPIOS4juS4iuS4gOiKgioq5LiN5ZCM5rqQKirvvJrpgqPmnaHmmK/kuKTov5vnqIvlkIzml7blhpnvvIzmnKzmnaHmmK/lpJbpg6jliKDpmaTlkI7mnKzlnLDnu6fnu63lhpnjgIIKICoKICogIyMg5pel55WMCiAqCiAqIFVUQys477yI5ZCE5rig6YGT5q+P5pel6aKd5bqm55qE57uT566X5pe25Yy677yJ77yM6KeBIGB1dGM4RGF5S2V5YOOAgioq5L+d55WZ5aSp5pWwKioKICoge0BsaW5rIFRPS0VOX0xFREdFUl9EQVlTfe+8mum7mOiupCA5MCDlpKnvvIzmm7Tml6nnmoTml6XmobblnKjokL3nm5jml7bmt5jmsbAg4oCU4oCUCiAqIOeUqOaIt+OAjOeci+eci+WOhuWPsuOAjeeahOivieaxgui/nOWwj+S6juaXoOmZkOWinumVv+eahOaWh+S7tuOAggogKi8KCmltcG9ydCB7IGV4aXN0c1N5bmMsIG1rZGlyU3luYywgcmVhZEZpbGVTeW5jLCByZW5hbWVTeW5jLCB3cml0ZUZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgam9pbiB9IGZyb20gJ25vZGU6cGF0aCcKaW1wb3J0IHR5cGUgeyBDb250ZXh0IH0gZnJvbSAnQGRlZXBzZWVrLWFpL2NvcmRpcycKaW1wb3J0IHsgcmVzb2x2ZUNoYW5uZWxQYWNrSG9tZSB9IGZyb20gJy4vY2hhbm5lbC1wYWNrLXN0b3JlLmpzJwppbXBvcnQgeyBtZXJnZURheUVudHJ5LCB0eXBlIFRva2VuTGVkZ2VyRGF5QnVja2V0LCB0eXBlIFRva2VuTGVkZ2VyRGF5TWFwIH0gZnJvbSAnLi90b2tlbi1sZWRnZXIuanMnCgovKiog54us56uL5paH5qGj55qE5paH5Lu25ZCN77yI5LiOIHN0YXRlLmpzb24g5ZCM55uu5b2V77yJ44CCICovCmV4cG9ydCBjb25zdCBUT0tFTl9MRURHRVJfRklMRSA9ICd0b2tlbi1sZWRnZXIuanNvbicKCi8qKiDml6XogZrlkIjkv53nlZnlpKnmlbDvvIjokL3nm5jml7bmt5jmsbDmm7Tml6nnmoTml6XplK7vvInjgIIgKi8KZXhwb3J0IGNvbnN0IFRPS0VOX0xFREdFUl9EQVlTID0gOTAKCi8qKiDokL3nm5joioLmtYHnqpflj6PvvIjmr6vnp5LvvInjgIIgKi8KZXhwb3J0IGNvbnN0IFRPS0VOX0xFREdFUl9GTFVTSF9NUyA9IDJfMDAwCgpjb25zdCBTQ0hFTUEgPSAnY2hhbm5lbC1wYWNrL3Rva2VuLWxlZGdlci92MScKCi8qKiDml6XogZrlkIjnmoTmjIHkuYXljJblkI7nq6/mjqXlj6PvvIjlkIzmraXor7vjgIHoioLmtYHlvILmraXlhpnvvInjgIIgKi8KZXhwb3J0IGludGVyZmFjZSBUb2tlbkxlZGdlclN0b3JlIHsKICAvKioKICAgKiDor7vlj5bml6XogZrlkIjooagg4oCU4oCUICoq57qv5YaF5a2Y6K+777yM5LiN56Kw56OB55uYKirjgIIKICAgKgogICAqIOKaoO+4jyDno4Hnm5gqKuWPquWcqOaehOmAoOaXtuivu+S4gOasoSoq77yI6KeBIHtAbGluayBGaWxlTGVkZ2VyU3RvcmV9IOeahCBgaHlkcmF0ZWDvvInjgIIKICAgKiBSUEMg55qE5Y6G5Y+y6KeG5Zu+5LyaKirpopHnuYEqKuiwg+eUqOacrOaWueazle+8iOavj+asoeaJk+W8gOW8ueeql+OAgeavj+asoeWIh+eql+WPo++8ieOAguiLpeWcqOi/memHjAogICAqIOmHjeaWsOivu+ebmO+8jOS8muaKiumYsuaKlueql+WPo+WGhSoq5bCa5pyq6JC955uYKirnmoTorqHmlbDmiZPlm57nm5jkuIrnmoTml6flgLzvvIzlubbooqvpmo/lkI7nmoToh6rliqgKICAgKiBmbHVzaCAqKuWbuuWMluWIsOejgeebmCoq77yI5a6e5rWL77ya5YaF5a2YIDYwIOKGkiDor7vkuIDmrKEg4oaSIDMwIOKGkiDokL3nm5ggMzDvvInjgIIKICAgKi8KICBsb2FkKCk6IFRva2VuTGVkZ2VyRGF5TWFwCiAgLyoqIOaKiuS4gOeslOivt+axguW5tuWFpeaXpeiBmuWQiO+8iOWGheWtmOWNs+aXtuOAgeiQveebmOiKgua1ge+8ieOAgiAqLwogIGFwcGVuZChlbnRyeTogaW1wb3J0KCcuL3Rva2VuLWxlZGdlci5qcycpLlRva2VuTGVkZ2VyRW50cnkpOiB2b2lkCiAgLyoqIOeri+WNs+iQveebmO+8iGRpc3Bvc2UgLyDmtYvor5XnlKjvvJvmraPluLjot6/lvoTpnaDoioLmtYHoh6rliqjliLfvvInjgIIgKi8KICBmbHVzaCgpOiB2b2lkCn0KCi8qKiDmt5jmsbDov4fogIHml6XplK7lkI7nmoTmtYXmi7fotJ3vvIjkuI3mlLnosIPnlKjmlrnnmoTooajvvInjgIIgKi8KZnVuY3Rpb24gcHJ1bmVEYXlzKGRheXM6IFRva2VuTGVkZ2VyRGF5TWFwKTogVG9rZW5MZWRnZXJEYXlNYXAgewogIGNvbnN0IGN1dG9mZiA9IERhdGUubm93KCkgKyA4ICogNjAgKiA2MCAqIDEwMDAgLSBUT0tFTl9MRURHRVJfREFZUyAqIDI0ICogNjAgKiA2MCAqIDEwMDAKICBjb25zdCBwcnVuZWQ6IFRva2VuTGVkZ2VyRGF5TWFwID0gbmV3IE1hcCgpCiAgZm9yIChjb25zdCBbZGF5LCBidWNrZXRzXSBvZiBkYXlzKSB7CiAgICAvLyDml6XplK4gYFlZWVktTU0tRERgIOeahCBVVEMrOCDlvZPml6UgMjQ6MDAg4omIIOivpeaXpSAwMDowMCArIDEg5aSp77yb55So5pel6aaWICs4aCDlr7npvZDmr5TovoPljbPlj6/jgIIKICAgIGNvbnN0IGRheVN0YXJ0VXRjOCA9IERhdGUucGFyc2UoYCR7ZGF5fVQwMDowMDowMFpgKSAtIDggKiA2MCAqIDYwICogMTAwMAogICAgaWYgKE51bWJlci5pc0Zpbml0ZShkYXlTdGFydFV0YzgpICYmIGRheVN0YXJ0VXRjOCA8IGN1dG9mZikgY29udGludWUKICAgIHBydW5lZC5zZXQoZGF5LCBidWNrZXRzKQogIH0KICByZXR1cm4gcHJ1bmVkCn0KCi8qKiDlhoXlrZjlkI7nq6/vvJrml6Dms5XlrprkvY0gaG9tZSDml7bnmoTmmL7lvI/pmY3nuqfvvIjkuI4gTWVtb3J5U3RvcmUg5ZCM562W77yJ44CCICovCmNsYXNzIE1lbW9yeUxlZGdlclN0b3JlIGltcGxlbWVudHMgVG9rZW5MZWRnZXJTdG9yZSB7CiAgcHJpdmF0ZSBkYXlzOiBUb2tlbkxlZGdlckRheU1hcCA9IG5ldyBNYXAoKQoKICBsb2FkKCk6IFRva2VuTGVkZ2VyRGF5TWFwIHsKICAgIHJldHVybiB0aGlzLmRheXMKICB9CgogIGFwcGVuZChlbnRyeTogaW1wb3J0KCcuL3Rva2VuLWxlZGdlci5qcycpLlRva2VuTGVkZ2VyRW50cnkpOiB2b2lkIHsKICAgIG1lcmdlRGF5RW50cnkodGhpcy5kYXlzLCBlbnRyeSkKICB9CgogIGZsdXNoKCk6IHZvaWQgewogICAgLy8g5YaF5a2Y5ZCO56uv5peg55uY5Y+v6JC944CCCiAgfQp9CgovKiog5paH5Lu25ZCO56uv77yaYCREU0hfSE9NRS9jaGFubmVsLXBhY2svdG9rZW4tbGVkZ2VyLmpzb25g77yI5Y6f5a2Q5YaZICsg6IqC5rWB77yJ44CCICovCmNsYXNzIEZpbGVMZWRnZXJTdG9yZSBpbXBsZW1lbnRzIFRva2VuTGVkZ2VyU3RvcmUgewogIHByaXZhdGUgZGF5czogVG9rZW5MZWRnZXJEYXlNYXAgPSBuZXcgTWFwKCkKICAvKioKICAgKiAqKuW3suiQveebmOWfuue6vyoq77ya5LiK5qyh5oiQ5Yqf5YaZ55uY5pe25ZCE5qG255qE5b+r54Wn44CCCiAgICoKICAgKiBgZmx1c2goKWAg5Y+q5oqK44CM55u45a+55pys5Z+657q/5paw5aKe55qE5aKe6YeP44CN5ZCI5bm26L+bKirnm5jkuIrlvZPliY3lhoXlrrkqKu+8iOingSBmbHVzaCDnmoQKICAgKiDms6jph4rvvInjgILln7rnur/lnKjmr4/mrKHmiJDlip/lhpnnm5jlkI7liY3np7vjgIIKICAgKi8KICBwcml2YXRlIHdyaXR0ZW46IFRva2VuTGVkZ2VyRGF5TWFwID0gbmV3IE1hcCgpCiAgLyoqIOmYsuaKluiuoeaXtuWZqO+8iE5vZGUg6L+U5Zue5YC85bimIHVucmVm77yM5rWP6KeI5ZmoL+a1i+ivleeOr+Wig+WPr+iDveayoeacie+8ieOAgiAqLwogIHByaXZhdGUgdGltZXI6IFJldHVyblR5cGU8dHlwZW9mIHNldFRpbWVvdXQ+IHwgdW5kZWZpbmVkCiAgLyoqIOiKgua1geeql+WPo+WGheWPiOWPkeeUn+S6huWGmeWFpeaXtu+8jGZsdXNoIOWQjumcgOimgeWGjeaOkuS4gOasoeOAgiAqLwogIHByaXZhdGUgZGlydHkgPSBmYWxzZQoKICBjb25zdHJ1Y3RvcigKICAgIHByaXZhdGUgcmVhZG9ubHkgcGF0aDogc3RyaW5nLAogICAgcHJpdmF0ZSByZWFkb25seSBsb2dnZXI6IHsgd2FybihtZXNzYWdlOiBzdHJpbmcpOiB2b2lkIH0gfCB1bmRlZmluZWQsCiAgKSB7CiAgICAvLyDimqDvuI8gKirmnoTpgKDml7bor7vkuIDmrKHnm5gqKu+8iGBkYXlzYCDkuI4gYHdyaXR0ZW5gIOWQjOaXtuWIneWni+WMlu+8ieOAggogICAgLy8KICAgIC8vIOe8uumZt++8iOWkjeWuoeWunua1i++8ie+8muWOn+WFiOS7juS4jeivu+ebmCDih5Ig5paw6L+b56iL55qEIGBkYXlzYCDmmK/nqbrooajvvIzpppbmrKEgYGZsdXNoKClgCiAgICAvLyDnlKgqKuepuuihqOaVtOS9k+imhueblioq5paH5qGjIOKHkiDmr4/mrKHph43lkK8gRFNIIOWOhuWPsuaXpeiBmuWQiOW9kumbtu+8iOS4jiBSRUFETUUg55qECiAgICAvLyDjgIzph43lkK/kv53nlZkgOTAg5aSp44CN55u45Y+N77yJ44CC5p6E6YCg5pe26K+755uY6K6p5YaF5a2Y5oiQ5Li655uY5LiK5pWw5o2u55qEKirotoXpm4YqKuOAggogICAgLy8KICAgIC8vIOKaoO+4jyDkvYYqKuWFiemdoOi/meS4gOeCueS4jeWknyoq77yI5a6h6K6h5Y+R546w77yM5bey5Y6f5qC35aSN546w77yJ77ya5YaF5a2Y5piv6LaF6ZuG5Y+q5ZyoKirljZXlrp7kvosqKgogICAgLy8g5LiL5oiQ56uL44CC5Lik5Liq5a6e5L6L5bm25a2Y5pe277yIZmliZXIg6YeN5ZCv5Lqk6ZSZ44CB5oiW5ZCM5py65aSaIHByb2ZpbGUg5YWx5LqrIGhvbWXvvInvvIwKICAgIC8vIOWQhOiHqueahOWGheWtmOinhuWbvueLrOeri++8jOaVtOS9k+imhuebluS8muS6kuebuOaKueaOieOAguaVhSBgZmx1c2goKWAg5b+F6aG75pivKirlop7ph4/lkIjlubblhpkqKuOAggogICAgdGhpcy5kYXlzID0gdGhpcy5yZWFkRmlsZSgpCiAgICB0aGlzLndyaXR0ZW4gPSBjbG9uZURheXModGhpcy5kYXlzKQogIH0KCiAgLyoqIOS7juejgeebmOivu+aXpeiBmuWQiO+8iOaehOmAoOaXtueUqO+8m+i/lOWbnioq56m66KGoKirooajnpLrml6Dnm5gv5o2f5Z2P77yJ44CCICovCiAgcHJpdmF0ZSByZWFkRmlsZSgpOiBUb2tlbkxlZGdlckRheU1hcCB7CiAgICBjb25zdCBvdXQ6IFRva2VuTGVkZ2VyRGF5TWFwID0gbmV3IE1hcCgpCiAgICB0cnkgewogICAgICBpZiAoIWV4aXN0c1N5bmModGhpcy5wYXRoKSkgcmV0dXJuIG91dAogICAgICBjb25zdCBwYXJzZWQgPSBKU09OLnBhcnNlKHJlYWRGaWxlU3luYyh0aGlzLnBhdGgsICd1dGYtOCcpKSBhcyB1bmtub3duCiAgICAgIGlmICh0eXBlb2YgcGFyc2VkICE9PSAnb2JqZWN0JyB8fCBwYXJzZWQgPT09IG51bGwgfHwgQXJyYXkuaXNBcnJheShwYXJzZWQpKSByZXR1cm4gb3V0CiAgICAgIGNvbnN0IHJlY29yZCA9IHBhcnNlZCBhcyB7IGRheXM/OiB1bmtub3duIH0KICAgICAgaWYgKHR5cGVvZiByZWNvcmQuZGF5cyAhPT0gJ29iamVjdCcgfHwgcmVjb3JkLmRheXMgPT09IG51bGwgfHwgQXJyYXkuaXNBcnJheShyZWNvcmQuZGF5cykpIHJldHVybiBvdXQKICAgICAgZm9yIChjb25zdCBbZGF5LCByYXdCdWNrZXRzXSBvZiBPYmplY3QuZW50cmllcyhyZWNvcmQuZGF5cyBhcyBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPikpIHsKICAgICAgICBpZiAodHlwZW9mIHJhd0J1Y2tldHMgIT09ICdvYmplY3QnIHx8IHJhd0J1Y2tldHMgPT09IG51bGwgfHwgQXJyYXkuaXNBcnJheShyYXdCdWNrZXRzKSkgY29udGludWUKICAgICAgICBjb25zdCBidWNrZXRMaXN0ID0gcmF3QnVja2V0cyBhcyBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPgogICAgICAgIGNvbnN0IHRhcmdldCA9IG5ldyBNYXA8c3RyaW5nLCBUb2tlbkxlZGdlckRheUJ1Y2tldD4oKQogICAgICAgIGZvciAoY29uc3QgW2tleSwgcmF3QnVja2V0XSBvZiBPYmplY3QuZW50cmllcyhidWNrZXRMaXN0KSkgewogICAgICAgICAgaWYgKHR5cGVvZiByYXdCdWNrZXQgIT09ICdvYmplY3QnIHx8IHJhd0J1Y2tldCA9PT0gbnVsbCkgY29udGludWUKICAgICAgICAgIGNvbnN0IGIgPSByYXdCdWNrZXQgYXMgUmVjb3JkPHN0cmluZywgdW5rbm93bj4KICAgICAgICAgIC8vIOaVsOWAvOWtl+auteWFqOmDqOmSs+WItu+8iOaJi+W3pee8lui+kS/ml6fniYjmnKznmoTohI/mlbDmja7kuI3oh7Tlkb3vvIzkvYbkuZ/kuI3og70gTmFO77yJ44CCCiAgICAgICAgICB0YXJnZXQuc2V0KGtleSwgewogICAgICAgICAgICByZXF1ZXN0czogTnVtYmVyKGIucmVxdWVzdHMpIHx8IDAsCiAgICAgICAgICAgIHJlcG9ydGVkUmVxdWVzdHM6IE51bWJlcihiLnJlcG9ydGVkUmVxdWVzdHMpIHx8IDAsCiAgICAgICAgICAgIGlucHV0VG9rZW5zOiBOdW1iZXIoYi5pbnB1dFRva2VucykgfHwgMCwKICAgICAgICAgICAgb3V0cHV0VG9rZW5zOiBOdW1iZXIoYi5vdXRwdXRUb2tlbnMpIHx8IDAsCiAgICAgICAgICAgIGNhY2hlUmVhZFRva2VuczogTnVtYmVyKGIuY2FjaGVSZWFkVG9rZW5zKSB8fCAwLAogICAgICAgICAgICBjYWNoZVdyaXRlVG9rZW5zOiBOdW1iZXIoYi5jYWNoZVdyaXRlVG9rZW5zKSB8fCAwLAogICAgICAgICAgICByZWFzb25pbmdUb2tlbnM6IE51bWJlcihiLnJlYXNvbmluZ1Rva2VucykgfHwgMCwKICAgICAgICAgICAgZXJyb3JzOiBOdW1iZXIoYi5lcnJvcnMpIHx8IDAsCiAgICAgICAgICAgIC8vIM6jL+S7veaVsO+8iOesrCAzIOacn+Wdh+WAvO+8ie+8muaXp+aWh+aho+ayoei/meS6m+mUriDihpIgMO+8iOetieS7t+S6juaXoOagt+acrO+8ieOAggogICAgICAgICAgICB0dGZ0U3VtTXM6IE51bWJlcihiLnR0ZnRTdW1NcykgfHwgMCwKICAgICAgICAgICAgdHRmdENvdW50OiBOdW1iZXIoYi50dGZ0Q291bnQpIHx8IDAsCiAgICAgICAgICAgIHRwc1N1bTogTnVtYmVyKGIudHBzU3VtKSB8fCAwLAogICAgICAgICAgICB0cHNDb3VudDogTnVtYmVyKGIudHBzQ291bnQpIHx8IDAsCiAgICAgICAgICB9KQogICAgICAgIH0KICAgICAgICBvdXQuc2V0KGRheSwgdGFyZ2V0KQogICAgICB9CiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICAvLyDmjZ/lnY/mjInnqbrooajlpITnkIbvvIjnu5/orqHlnovmlbDmja7kuI3lgLzlvpfpmLvmlq3lkK/liqjvvInjgIIKICAgICAgdGhpcy5sb2dnZXI/Lndhcm4oYFtjaGFubmVsLXBhY2tdIOivu+WPliAke3RoaXMucGF0aH0g5aSx6LSl77yM5Y6G5Y+y55So6YeP5oyJ56m66KGo5aSE55CGOiAke1N0cmluZyhlcnJvcil9YCkKICAgICAgcmV0dXJuIG5ldyBNYXAoKQogICAgfQogICAgcmV0dXJuIG91dAogIH0KCiAgLyoqIOe6r+WGheWtmOivu++8iOS4jeeisOejgeebmO+8ieKAlOKAlCDop4HmjqXlj6Pms6jph4rjgIIgKi8KICBsb2FkKCk6IFRva2VuTGVkZ2VyRGF5TWFwIHsKICAgIHJldHVybiB0aGlzLmRheXMKICB9CgogIGFwcGVuZChlbnRyeTogaW1wb3J0KCcuL3Rva2VuLWxlZGdlci5qcycpLlRva2VuTGVkZ2VyRW50cnkpOiB2b2lkIHsKICAgIG1lcmdlRGF5RW50cnkodGhpcy5kYXlzLCBlbnRyeSkKICAgIHRoaXMuc2NoZWR1bGVGbHVzaCgpCiAgfQoKICAvKiog6IqC5rWB6JC955uY77ya56qX5Y+j5YaF6aaW56yU5ZCv5Yqo6K6h5pe25Zmo77yM5Yiw54K55Yi355uY77yb5pyf6Ze05paw5YaZ5YWl5qCH6K6wIGRpcnR5IOWGjeWIt+S4gOi9ruOAgiAqLwogIHByaXZhdGUgc2NoZWR1bGVGbHVzaCgpOiB2b2lkIHsKICAgIGlmICh0aGlzLnRpbWVyICE9PSB1bmRlZmluZWQpIHsKICAgICAgdGhpcy5kaXJ0eSA9IHRydWUKICAgICAgcmV0dXJuCiAgICB9CiAgICB0aGlzLnRpbWVyID0gc2V0VGltZW91dCgoKSA9PiB7CiAgICAgIHRoaXMudGltZXIgPSB1bmRlZmluZWQKICAgICAgdHJ5IHsKICAgICAgICB0aGlzLmZsdXNoKCkKICAgICAgfSBmaW5hbGx5IHsKICAgICAgICBpZiAodGhpcy5kaXJ0eSkgewogICAgICAgICAgdGhpcy5kaXJ0eSA9IGZhbHNlCiAgICAgICAgICB0aGlzLnNjaGVkdWxlRmx1c2goKQogICAgICAgIH0KICAgICAgfQogICAgfSwgVE9LRU5fTEVER0VSX0ZMVVNIX01TKQogICAgLy8gdW5yZWbvvJrokL3nm5jkuI3or6Xmi5bkvY/ov5vnqIvpgIDlh7rvvIjlrojljavvvJrpnZ4gTm9kZSDnjq/looPmsqHmnIkgdW5yZWbvvInjgIIKICAgIHRoaXMudGltZXIudW5yZWY/LigpCiAgfQoKICAvKioKICAgKiAqKuWinumHj+WQiOW5tuWGmSoq77yI5LiN5piv5pW05L2T6KaG55uW77yJ44CCCiAgICoKICAgKiAjIyDkuLrku4DkuYjlv4XpobvlkIjlubbvvIjnnJ/lrp7nvLrpmbfvvIzlrqHorqHlj5HnjrDlubblt7LlpI3njrDvvIkKICAgKgogICAqIOaVtOS9k+imhuebluWPquWcqCoq5Y2V5a6e5L6LKirkuIvlronlhajjgILkuKTkuKrlrp7kvovlubblrZjml7bvvIhmaWJlciDph43lkK/kuqTplJnmnJ/pl7TmlrDml6fkuKTkuKoKICAgKiBzdG9yZSDpg73lnKjvvJvmiJblkIzmnLrlpJogcHJvZmlsZSDlhbHkuqvlkIzkuIDkuKogaG9tZSDigJTigJQgYHBlcm1hbmVudC1sb2NrLXN0b3JlLnRzYAogICAqIOW8gOevh+S4juacrOaWh+aho+aooeWdl+WktOmDveaYjui9vei/meS4gOeCue+8ie+8jOWQhOiHqueahOWGheWtmOinhuWbvueLrOeri++8jCoq6LCB5ZCO5YaZ6LCB5oq55o6J5a+55pa5KirvvJoKICAgKgogICAqIGBgYAogICAqIE8g6K6wIDEwMO+8iOacqiBmbHVzaO+8iSAgICAgICAgOiDnm5ggPSAwCiAgICogTu+8iOaWsOWunuS+i++8ieiusCAxIOW5tiBmbHVzaCAgICA6IOebmCA9IDEKICAgKiBPLmZsdXNoKCnvvIjml6cgZmliZXIgZGlzcG9zZe+8iTog55uYID0gMTAwICAg4oaQIE4g55qEIDEg6KKr5oq55o6JCiAgICogTiDlho3orrAgNSDlubYgZmx1c2ggICAgICAgICAgIDog55uYID0gNiAgICAg4oaQIE8g55qEIDEwMCDkuZ/kuKLkuobvvIjlj4zlkJHkuKLlpLHvvIzmnJ/mnJsgMTA277yJCiAgICogYGBgCiAgICoKICAgKiDimqDvuI8g5L+u44CM5p6E6YCg5pe26K+755uY44CN5Y+q6Kej5YazKirpobrluo8qKuWcuuaZr++8iOaWsOWunuS+i+ivu+WIsOaXp+aVsOaNru+8ie+8jOino+WGs+S4jeS6hioq5bm25a2YKioKICAgKiDlnLrmma8g4oCU4oCUIOWQjuiAheW/hemhu+mdoOWQiOW5tuOAggogICAqCiAgICogIyMg566X5rOVCiAgICoKICAgKiAxLiDph43or7vnm5jkuIoqKuW9k+WJjSoq5YaF5a6577yI5Yir55qE5a6e5L6L5Y+v6IO95Yia5YaZ6L+H77yJ77ybCiAgICogMi4g5Y+q5oqK44CM55u45a+55pys5a6e5L6L5LiK5qyh5YaZ55uY5Z+657q/IHtAbGluayB3cml0dGVufSDnmoQqKuWinumHjyoq44CN6YCQ5qG257Sv5Yqg5LiK5Y6777ybCiAgICogMy4g5Y6f5a2Q5YaZ77yIdG1wICsgcmVuYW1l77yJ77yM5oiQ5Yqf5ZCO5Z+657q/5YmN56e744CCCiAgICoKICAgKiDlop7ph48gPSDlvZPliY3lhoXlrZjlgLwg4oiSIOS4iuasoeiQveebmOaXtueahOWAvO+8iOmAkOWtl+auteebuOWHj++8jOi0n+aVsOmSs+WIsCAwIOmYsuaJi+W3pee8lui+keWAkuaMgu+8ieOAggogICAqLwogIGZsdXNoKCk6IHZvaWQgewogICAgdHJ5IHsKICAgICAgbWtkaXJTeW5jKGpvaW4odGhpcy5wYXRoLCAnLi4nKSwgeyByZWN1cnNpdmU6IHRydWUgfSkKICAgICAgLy8g4pGgIOebmOS4iueOsOWGte+8iOWQq+WIq+eahOWunuS+i+WImuWGmeeahO+8iQogICAgICBjb25zdCBtZXJnZWQgPSB0aGlzLnJlYWRGaWxlKCkKICAgICAgLy8g4pGhIOaKiuacrOWunuS+i+eahOWinumHj+W5tui/m+WOuwogICAgICAvLwogICAgICAvLyDimqDvuI8gKirlv4Xpobvot7Pov4fjgIzpm7blop7ph4/jgI3nmoTmobYqKu+8iOecn+Wunue8uumZt++8jOWuoeiuoeWPkeeOsOW5tuWOn+agt+WkjeeOsO+8mlIx44CM5bm954G15pel44CN77yJ77yaCiAgICAgIC8vIOiLpeebmOS4iueahOafkOS4quaXpemUruiiqyoq5aSW6YOo5Yig6ZmkKirvvIjmiYvlt6XnvJbovpEgLyDlj6bkuIDlt6XkvZzljLrnmoTml6fniYjmnKzmlbTkvZPopobnm5YgLwogICAgICAvLyDku47lpIfku73mgaLlpI3vvInvvIzogIzmnKzlrp7kvovlhoXlrZjph4zku43nlZnnnYDlroPvvIzpgqPkuYjjgIzlhajph4/pgY3ljoYgKyBkZWx0YT0wIOS5n+WGmeWFpeOAjQogICAgICAvLyDkvJrmioror6Xml6UqKumHjeaWsOW7uuaIkOS4gOS4quWFqCAwIOahtioqIOKAlOKAlCDlhoXlrZjph4zov5jmmK/nnJ/lgLzvvIjooqvmjqnnm5bvvInvvIwqKumHjeWQr+WQjgogICAgICAvLyDlj5jmiJAgMCDkuJTkuI3lj6/mgaLlpI0qKuOAguaVhSBgc3VidHJhY3RCdWNrZXRgIOWvuembtuWinumHj+i/lOWbniBgdW5kZWZpbmVkYO+8jOi/memHjOi3s+i/h+OAggogICAgICBsZXQgaGFzRGVsdGEgPSBmYWxzZQogICAgICBmb3IgKGNvbnN0IFtkYXksIGJ1Y2tldHNdIG9mIHRoaXMuZGF5cykgewogICAgICAgIGNvbnN0IGJhc2UgPSB0aGlzLndyaXR0ZW4uZ2V0KGRheSkKICAgICAgICBsZXQgdGFyZ2V0ID0gbWVyZ2VkLmdldChkYXkpCiAgICAgICAgZm9yIChjb25zdCBba2V5LCBidWNrZXRdIG9mIGJ1Y2tldHMpIHsKICAgICAgICAgIGNvbnN0IGRlbHRhID0gc3VidHJhY3RCdWNrZXQoYnVja2V0LCBiYXNlPy5nZXQoa2V5KSkKICAgICAgICAgIGlmIChkZWx0YSA9PT0gdW5kZWZpbmVkKSBjb250aW51ZSAvLyDmnKzmrKHmsqHmnInmlrDlop7ph48g4oeSIOS4jeeisOebmOS4iui/meS4gOahtgogICAgICAgICAgaGFzRGVsdGEgPSB0cnVlCiAgICAgICAgICBpZiAodGFyZ2V0ID09PSB1bmRlZmluZWQpIHsKICAgICAgICAgICAgdGFyZ2V0ID0gbmV3IE1hcCgpCiAgICAgICAgICAgIG1lcmdlZC5zZXQoZGF5LCB0YXJnZXQpCiAgICAgICAgICB9CiAgICAgICAgICBjb25zdCBleGlzdGluZyA9IHRhcmdldC5nZXQoa2V5KQogICAgICAgICAgaWYgKGV4aXN0aW5nID09PSB1bmRlZmluZWQpIHsKICAgICAgICAgICAgdGFyZ2V0LnNldChrZXksIGRlbHRhKQogICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdGFyZ2V0LnNldChrZXksIGFkZEJ1Y2tldChleGlzdGluZywgZGVsdGEpKQogICAgICAgICAgfQogICAgICAgIH0KICAgICAgfQogICAgICAvLyDimqDvuI8g5rKh5pyJ5Lu75L2V5paw5aKe6YePIOKHkiAqKuebtOaOpei/lOWbnu+8jOS4jemHjeWGmeaWh+S7tioq44CCCiAgICAgIC8vIOS4jiBgZ2VtaW5pLXNpZ3N0b3JlLnRzYCDnmoQgYGlmICghdGhpcy5kaXJ0eSkgcmV0dXJuYCDlkIzmrL7ohI/mo4Dmn6XvvJrpgb/lhY0KICAgICAgLy8g5peg6LCT55qE44CM5YWo6YeP6K+7ICsgcGFyc2UgKyBzdHJpbmdpZnkgKyDljp/lrZDlhpnjgI3vvIjlrp7mtYsgNTAwIOahti/lpKnml7bor6XliqjkvZznuqYKICAgICAgLy8gMTMybXMg5ZCM5q2l6Zi75aGe77yM5LiU6L+Z5q615Luj56CB6LeR5ZyoIHNldFRpbWVvdXQg5Zue6LCD6YeMID0g6Zi75aGe5LqL5Lu25b6q546v77yJ44CCCiAgICAgIGlmICghaGFzRGVsdGEpIHJldHVybgogICAgICAvLyDikaIg5Y6f5a2Q5YaZ77yI5reY5rGw6L+H6ICB5pel6ZSu77yJCiAgICAgIGNvbnN0IGRheXM6IFJlY29yZDxzdHJpbmcsIFJlY29yZDxzdHJpbmcsIHVua25vd24+PiA9IHt9CiAgICAgIGZvciAoY29uc3QgW2RheSwgYnVja2V0c10gb2YgcHJ1bmVEYXlzKG1lcmdlZCkpIHsKICAgICAgICBkYXlzW2RheV0gPSBPYmplY3QuZnJvbUVudHJpZXMoYnVja2V0cykKICAgICAgfQogICAgICBjb25zdCB0bXAgPSBgJHt0aGlzLnBhdGh9LnRtcGAKICAgICAgd3JpdGVGaWxlU3luYyh0bXAsIEpTT04uc3RyaW5naWZ5KHsgc2NoZW1hOiBTQ0hFTUEsIGRheXMgfSwgbnVsbCwgMiksICd1dGYtOCcpCiAgICAgIHJlbmFtZVN5bmModG1wLCB0aGlzLnBhdGgpCiAgICAgIC8vIOKRoyDln7rnur/liY3np7vvvIjlj6rlnKjlhpnnm5jmiJDlip/lkI7vvIkKICAgICAgdGhpcy53cml0dGVuID0gY2xvbmVEYXlzKHRoaXMuZGF5cykKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIC8vIOiQveebmOWksei0peWPquiusOaXpeW/l++8mui0puacrOi/mOacieWGheWtmOWFnOW6le+8jOS4jeiDveWPjeWZrOaOqOeQhuOAggogICAgICB0aGlzLmxvZ2dlcj8ud2FybihgW2NoYW5uZWwtcGFja10g5YaZ5YWlICR7dGhpcy5wYXRofSDlpLHotKXvvIjmnKzmrKHnu5/orqHkuI3lhaXnm5jvvIk6ICR7U3RyaW5nKGVycm9yKX1gKQogICAgfQogIH0KfQoKLyoqIOa3seaLt+i0neaXpeiBmuWQiOihqO+8iOahtuWvueixoeS5n+WkjeWItu+8jOmBv+WFjeS4juWfuue6v+WFseS6q+W8leeUqO+8ieOAgiAqLwpmdW5jdGlvbiBjbG9uZURheXMoZGF5czogVG9rZW5MZWRnZXJEYXlNYXApOiBUb2tlbkxlZGdlckRheU1hcCB7CiAgY29uc3Qgb3V0OiBUb2tlbkxlZGdlckRheU1hcCA9IG5ldyBNYXAoKQogIGZvciAoY29uc3QgW2RheSwgYnVja2V0c10gb2YgZGF5cykgewogICAgb3V0LnNldChkYXksIG5ldyBNYXAoWy4uLmJ1Y2tldHNdLm1hcCgoW2tleSwgYnVja2V0XSkgPT4gW2tleSwgeyAuLi5idWNrZXQgfV0pKSkKICB9CiAgcmV0dXJuIG91dAp9CgovKiog6YCQ5a2X5q6155u45Yqg77yI5Lik5Liq5qG25ZCI5bm277yJ44CCICovCmZ1bmN0aW9uIGFkZEJ1Y2tldCgKICBhOiBUb2tlbkxlZGdlckRheUJ1Y2tldCwKICBiOiBUb2tlbkxlZGdlckRheUJ1Y2tldCwKKTogVG9rZW5MZWRnZXJEYXlCdWNrZXQgewogIHJldHVybiB7CiAgICByZXF1ZXN0czogYS5yZXF1ZXN0cyArIGIucmVxdWVzdHMsCiAgICByZXBvcnRlZFJlcXVlc3RzOiBhLnJlcG9ydGVkUmVxdWVzdHMgKyBiLnJlcG9ydGVkUmVxdWVzdHMsCiAgICBpbnB1dFRva2VuczogYS5pbnB1dFRva2VucyArIGIuaW5wdXRUb2tlbnMsCiAgICBvdXRwdXRUb2tlbnM6IGEub3V0cHV0VG9rZW5zICsgYi5vdXRwdXRUb2tlbnMsCiAgICBjYWNoZVJlYWRUb2tlbnM6IGEuY2FjaGVSZWFkVG9rZW5zICsgYi5jYWNoZVJlYWRUb2tlbnMsCiAgICBjYWNoZVdyaXRlVG9rZW5zOiBhLmNhY2hlV3JpdGVUb2tlbnMgKyBiLmNhY2hlV3JpdGVUb2tlbnMsCiAgICByZWFzb25pbmdUb2tlbnM6IGEucmVhc29uaW5nVG9rZW5zICsgYi5yZWFzb25pbmdUb2tlbnMsCiAgICBlcnJvcnM6IGEuZXJyb3JzICsgYi5lcnJvcnMsCiAgICB0dGZ0U3VtTXM6IGEudHRmdFN1bU1zICsgYi50dGZ0U3VtTXMsCiAgICB0dGZ0Q291bnQ6IGEudHRmdENvdW50ICsgYi50dGZ0Q291bnQsCiAgICB0cHNTdW06IGEudHBzU3VtICsgYi50cHNTdW0sCiAgICB0cHNDb3VudDogYS50cHNDb3VudCArIGIudHBzQ291bnQsCiAgfQp9CgovKioKICog5aKe6YePID0g5b2T5YmN5qG2IOKIkiDln7rnur/mobbvvIjpgJDlrZfmrrXvvInjgIIKICoKICog4pqg77iPIOi0n+aVsOS4gOW+i+mSs+WIsCAw77ya5omL5bel57yW6L6R6L+H5paH5qGj44CB5oiW5Z+657q/5q+U5b2T5YmN5aSn5pe277yI55CG6K665LiK5LiN6K+l5Y+R55Sf77yJ77yMCiAqIOebuOWHj+S8muW+l+WIsOi0n+aVsO+8jOWGmei/m+i0puacrOS8mioq5YCS5omjKirnlKjmiLfnmoTljoblj7LnlKjph48g4oCU4oCUIOWugeWPr+WwkeiusOS5n+S4jeiDveWAkuaJo+OAggogKgogKiDimqDvuI8gKirlhajlrZfmrrXkuLogMCDml7bov5Tlm54gYHVuZGVmaW5lZGAqKu+8iOiAjOS4jeaYr+mbtuWAvOWvueixoe+8ie+8muiwg+eUqOaWueaNruatpCoq6Lez6L+HKioKICog6K+l5qG277yM6YG/5YWN5oqK44CM6Zu25aKe6YeP44CN5YaZ5Zue55uY5LiKIOKAlOKAlCDlkKbliJnlpJbpg6jliKDmjonnmoTml6XplK7kvJrooqsqKumHjeW7uuS4uuWFqCAwIOahtioq77yMCiAqIOmAoOaIkOmdmem7mOaVsOaNruS4ouWkse+8iOingSBgZmx1c2hgIOeahOazqOmHiuS4juOAjOW5veeBteaXpeOAjeWbnuW9kueUqOS+i++8ieOAggogKi8KZnVuY3Rpb24gc3VidHJhY3RCdWNrZXQoCiAgY3VycmVudDogVG9rZW5MZWRnZXJEYXlCdWNrZXQsCiAgYmFzZTogVG9rZW5MZWRnZXJEYXlCdWNrZXQgfCB1bmRlZmluZWQsCik6IFRva2VuTGVkZ2VyRGF5QnVja2V0IHwgdW5kZWZpbmVkIHsKICBpZiAoYmFzZSA9PT0gdW5kZWZpbmVkKSB7CiAgICAvLyDln7rnur/ph4zmsqHmnInvvIjmnKzlrp7kvovmlrDlu7rnmoTmobbvvInvvJrmlbTkvZPlsLHmmK/lop7ph4/vvIzkvYboi6XlroPmnKzouqvlhaggMCDkuZ/ml6DmhI/kuYnjgIIKICAgIHJldHVybiBpc1plcm9CdWNrZXQoY3VycmVudCkgPyB1bmRlZmluZWQgOiB7IC4uLmN1cnJlbnQgfQogIH0KICBjb25zdCBkaWZmID0gKGE6IG51bWJlciwgYjogbnVtYmVyKTogbnVtYmVyID0+IE1hdGgubWF4KDAsIGEgLSBiKQogIGNvbnN0IGRlbHRhOiBUb2tlbkxlZGdlckRheUJ1Y2tldCA9IHsKICAgIHJlcXVlc3RzOiBkaWZmKGN1cnJlbnQucmVxdWVzdHMsIGJhc2UucmVxdWVzdHMpLAogICAgcmVwb3J0ZWRSZXF1ZXN0czogZGlmZihjdXJyZW50LnJlcG9ydGVkUmVxdWVzdHMsIGJhc2UucmVwb3J0ZWRSZXF1ZXN0cyksCiAgICBpbnB1dFRva2VuczogZGlmZihjdXJyZW50LmlucHV0VG9rZW5zLCBiYXNlLmlucHV0VG9rZW5zKSwKICAgIG91dHB1dFRva2VuczogZGlmZihjdXJyZW50Lm91dHB1dFRva2VucywgYmFzZS5vdXRwdXRUb2tlbnMpLAogICAgY2FjaGVSZWFkVG9rZW5zOiBkaWZmKGN1cnJlbnQuY2FjaGVSZWFkVG9rZW5zLCBiYXNlLmNhY2hlUmVhZFRva2VucyksCiAgICBjYWNoZVdyaXRlVG9rZW5zOiBkaWZmKGN1cnJlbnQuY2FjaGVXcml0ZVRva2VucywgYmFzZS5jYWNoZVdyaXRlVG9rZW5zKSwKICAgIHJlYXNvbmluZ1Rva2VuczogZGlmZihjdXJyZW50LnJlYXNvbmluZ1Rva2VucywgYmFzZS5yZWFzb25pbmdUb2tlbnMpLAogICAgZXJyb3JzOiBkaWZmKGN1cnJlbnQuZXJyb3JzLCBiYXNlLmVycm9ycyksCiAgICB0dGZ0U3VtTXM6IGRpZmYoY3VycmVudC50dGZ0U3VtTXMsIGJhc2UudHRmdFN1bU1zKSwKICAgIHR0ZnRDb3VudDogZGlmZihjdXJyZW50LnR0ZnRDb3VudCwgYmFzZS50dGZ0Q291bnQpLAogICAgdHBzU3VtOiBkaWZmKGN1cnJlbnQudHBzU3VtLCBiYXNlLnRwc1N1bSksCiAgICB0cHNDb3VudDogZGlmZihjdXJyZW50LnRwc0NvdW50LCBiYXNlLnRwc0NvdW50KSwKICB9CiAgcmV0dXJuIGlzWmVyb0J1Y2tldChkZWx0YSkgPyB1bmRlZmluZWQgOiBkZWx0YQp9CgovKiog5qG255qE5omA5pyJ5a2X5q615piv5ZCm6YO95Li6IDDvvIg9IOayoeacieS7u+S9leWinumHj++8ieOAgiAqLwpmdW5jdGlvbiBpc1plcm9CdWNrZXQoYnVja2V0OiBUb2tlbkxlZGdlckRheUJ1Y2tldCk6IGJvb2xlYW4gewogIHJldHVybiBidWNrZXQucmVxdWVzdHMgPT09IDAgJiYgYnVja2V0LnJlcG9ydGVkUmVxdWVzdHMgPT09IDAKICAgICYmIGJ1Y2tldC5pbnB1dFRva2VucyA9PT0gMCAmJiBidWNrZXQub3V0cHV0VG9rZW5zID09PSAwCiAgICAmJiBidWNrZXQuY2FjaGVSZWFkVG9rZW5zID09PSAwICYmIGJ1Y2tldC5jYWNoZVdyaXRlVG9rZW5zID09PSAwCiAgICAmJiBidWNrZXQucmVhc29uaW5nVG9rZW5zID09PSAwICYmIGJ1Y2tldC5lcnJvcnMgPT09IDAKICAgICYmIGJ1Y2tldC50dGZ0U3VtTXMgPT09IDAgJiYgYnVja2V0LnR0ZnRDb3VudCA9PT0gMAogICAgJiYgYnVja2V0LnRwc1N1bSA9PT0gMCAmJiBidWNrZXQudHBzQ291bnQgPT09IDAKfQoKLyoqCiAqIOWIm+W7uuaXpeiBmuWQiOWQjuerr+OAggogKgogKiBob21lIOino+aekOS4jui0puWPt+axoCoq5ZCM5LiA5Liq5Ye95pWwKirvvIhgcmVzb2x2ZUNoYW5uZWxQYWNrSG9tZWDvvInvvIzkv53or4HmlofmoaPokL3lnKjlkIzkuIDnm67lvZUKICog4oCU4oCUIOWQpuWImeS8muWHuueOsOOAjOi0puWPt+axoOWcqCBBIOWkhOOAgeeUqOmHj+WcqCBCIOWkhOOAjeeahOWIhuijguOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIGNyZWF0ZVRva2VuTGVkZ2VyU3RvcmUoY3R4OiBDb250ZXh0KTogVG9rZW5MZWRnZXJTdG9yZSB7CiAgY29uc3QgaG9tZSA9IHJlc29sdmVDaGFubmVsUGFja0hvbWUoY3R4KQogIGlmIChob21lID09PSB1bmRlZmluZWQpIHsKICAgIGN0eC5sb2dnZXI/Lndhcm4/LignW2NoYW5uZWwtcGFja10g5peg5rOV5a6a5L2NIERTSCBob21l77yMVG9rZW4g55So6YeP5Y6G5Y+y5LuF5a2Y5Zyo5LqO5YaF5a2Y5LitJykKICAgIHJldHVybiBuZXcgTWVtb3J5TGVkZ2VyU3RvcmUoKQogIH0KICByZXR1cm4gbmV3IEZpbGVMZWRnZXJTdG9yZShqb2luKGhvbWUsICdjaGFubmVsLXBhY2snLCBUT0tFTl9MRURHRVJfRklMRSksIGN0eC5sb2dnZXIpCn0K
+/**
+ * Token 账本**每日聚合**的持久化文档（第 2 期）。
+ *
+ * ## 形态与取舍
+ *
+ * - **只落日聚合，不落明细**：明细（每笔请求一行）在 UI 已有内存版（500 条，
+ *   重启即丢是**既定行为**）；持久化要回答的是「本周/这个月用了多少」，
+ *   天然粒度就是**日**。日聚合把每笔请求摊平成「UTC+8 日 × 渠道 × provider ×
+ *   账号 × 模型」一格，写入量与请求量解耦（同一格只加数，不增行）。
+ * - **独立文档**（`token-ledger.json`），不进 state.json —— 理由与
+ *   `permanent-lock-store.ts` 完全同源：state.json 被**另一条工作区的旧代码**
+ *   整体重写时会静默抹掉它不认识的键。
+ * - **节流落盘**（2 秒防抖）：记账在推理关键路径上，每笔都同步写盘会把
+ *   「一次推理」变成「一次磁盘写」。防抖窗口内崩溃最多丢最近 2 秒的计数 ——
+ *   对统计型数据是可接受的精度损失（换取零阻塞）。
+ * - **落盘是「增量合并写」，不是整体覆盖**（真实缺陷，审计发现并原样复现）：
+ *   两个实例并存时（fiber 重启交错；或同机多 profile 共享同一 home——见上条
+ *   与 `permanent-lock-store.ts`）各自内存视图独立，整体覆盖会**互相抹掉**。
+ *   详见 `FileLedgerStore.flush` 的注释。
+ *
+ * ## ⚠️ 已知限制一：跨进程并发仍非原子（审计实测，未修）
+ *
+ * `flush()` 是 `readFile → 合并 → writeFile(tmp) → rename`，**不是原子
+ * read-modify-write**：`rename` 本身原子，但「读」与「写」之间存在窗口，两个
+ * **真实进程**密集并发写时，后写者可能基于陈旧快照覆盖。
+ *
+ * 实测（4 进程 × 60 轮密集 append+flush，期望 240）：实得 209 / 220 / 232 / 224。
+ * ⚠️ 如实说明：该场景在**首轮的整体覆盖实现上同样丢**（同压测丢 8 条），故本轮
+ * 合并写**不是纯回归** —— 它另修好了一个首轮才有的「跨实例可见性」缺陷。但窗口
+ * 确实从「写」扩大到「读+写」。
+ *
+ * **影响面有限**：真实规模下日桶数受 provider × model 数量限制，且 DSH 通常
+ * 单进程使用同一 profile。**根治**需文件锁（advisory lock）或改追加日志形态
+ * ——超出本次范围，在此显式记录以免被当成"已解决"。
+ *
+ * ## ⚠️ 已知限制二：「外部删除某日键 + 该日之后又有增量」⇒ 本次运行内读数偏高
+ *
+ * `flush()` 只写**增量**，而增量的基线是**本实例内存里的值**。若盘上某日键被
+ * 外部删除（手工编辑 / 另一工作区的旧版本整体覆盖 / 从备份恢复），而该日随后
+ * **又产生了新的真增量**，则只写该增量、不写被删掉的那部分：
+ *
+ * ```
+ * 昨日记 20 落盘 → 外部删掉昨日 → 昨日又产生增量 5 → flush
+ * 运行中（内存 / UI）昨日 = 25
+ * 重启后（盘上）    昨日 = 5     ← 被外部删掉的 20 不会回来
+ * ```
+ *
+ * ⚠️ **这是有意的取舍，不是缺陷**：盘上那一格是被**外部权威地删除**的，把它
+ * 「复活」等于无视用户的删除意图（本仓库 `permanent-lock-store.ts` 的迁移判据
+ * 「文档存在则它是唯一权威」是同款思路）。代价是**本次运行内**的读数会高于
+ * 重启后的读数 —— 触发前提是外部干预；无外部删除时两者恒等。
+ *
+ * ⚠️ 与上一节**不同源**：那条是两进程同时写，本条是外部删除后本地继续写。
+ *
+ * ## 日界
+ *
+ * UTC+8（各渠道每日额度的结算时区），见 `utc8DayKey`。**保留天数**
+ * {@link TOKEN_LEDGER_DAYS}：默认 90 天，更早的日桶在落盘时淘汰 ——
+ * 用户「看看历史」的诉求远小于无限增长的文件。
+ */
+
+import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+import type { Context } from '@deepseek-ai/cordis'
+import { resolveChannelPackHome } from './channel-pack-store.js'
+import { mergeDayEntry, type TokenLedgerDayBucket, type TokenLedgerDayMap } from './token-ledger.js'
+
+/** 独立文档的文件名（与 state.json 同目录）。 */
+export const TOKEN_LEDGER_FILE = 'token-ledger.json'
+
+/** 日聚合保留天数（落盘时淘汰更早的日键）。 */
+export const TOKEN_LEDGER_DAYS = 90
+
+/** 落盘节流窗口（毫秒）。 */
+export const TOKEN_LEDGER_FLUSH_MS = 2_000
+
+const SCHEMA = 'channel-pack/token-ledger/v1'
+
+/** 日聚合的持久化后端接口（同步读、节流异步写）。 */
+export interface TokenLedgerStore {
+  /**
+   * 读取日聚合表 —— **纯内存读，不碰磁盘**。
+   *
+   * ⚠️ 磁盘**只在构造时读一次**（见 {@link FileLedgerStore} 的 `hydrate`）。
+   * RPC 的历史视图会**频繁**调用本方法（每次打开弹窗、每次切窗口）。若在这里
+   * 重新读盘，会把防抖窗口内**尚未落盘**的计数打回盘上的旧值，并被随后的自动
+   * flush **固化到磁盘**（实测：内存 60 → 读一次 → 30 → 落盘 30）。
+   */
+  load(): TokenLedgerDayMap
+  /** 把一笔请求并入日聚合（内存即时、落盘节流）。 */
+  append(entry: import('./token-ledger.js').TokenLedgerEntry): void
+  /** 立即落盘（dispose / 测试用；正常路径靠节流自动刷）。 */
+  flush(): void
+}
+
+/** 淘汰过老日键后的浅拷贝（不改调用方的表）。 */
+function pruneDays(days: TokenLedgerDayMap): TokenLedgerDayMap {
+  const cutoff = Date.now() + 8 * 60 * 60 * 1000 - TOKEN_LEDGER_DAYS * 24 * 60 * 60 * 1000
+  const pruned: TokenLedgerDayMap = new Map()
+  for (const [day, buckets] of days) {
+    // 日键 `YYYY-MM-DD` 的 UTC+8 当日 24:00 ≈ 该日 00:00 + 1 天；用日首 +8h 对齐比较即可。
+    const dayStartUtc8 = Date.parse(`${day}T00:00:00Z`) - 8 * 60 * 60 * 1000
+    if (Number.isFinite(dayStartUtc8) && dayStartUtc8 < cutoff) continue
+    pruned.set(day, buckets)
+  }
+  return pruned
+}
+
+/** 内存后端：无法定位 home 时的显式降级（与 MemoryStore 同策）。 */
+class MemoryLedgerStore implements TokenLedgerStore {
+  private days: TokenLedgerDayMap = new Map()
+
+  load(): TokenLedgerDayMap {
+    return this.days
+  }
+
+  append(entry: import('./token-ledger.js').TokenLedgerEntry): void {
+    mergeDayEntry(this.days, entry)
+  }
+
+  flush(): void {
+    // 内存后端无盘可落。
+  }
+}
+
+/** 文件后端：`$DSH_HOME/channel-pack/token-ledger.json`（原子写 + 节流）。 */
+class FileLedgerStore implements TokenLedgerStore {
+  private days: TokenLedgerDayMap = new Map()
+  /**
+   * **已落盘基线**：上次成功写盘时各桶的快照。
+   *
+   * `flush()` 只把「相对本基线新增的增量」合并进**盘上当前内容**（见 flush 的
+   * 注释）。基线在每次成功写盘后前移。
+   */
+  private written: TokenLedgerDayMap = new Map()
+  /** 防抖计时器（Node 返回值带 unref，浏览器/测试环境可能没有）。 */
+  private timer: ReturnType<typeof setTimeout> | undefined
+  /** 节流窗口内又发生了写入时，flush 后需要再排一次。 */
+  private dirty = false
+
+  constructor(
+    private readonly path: string,
+    private readonly logger: { warn(message: string): void } | undefined,
+  ) {
+    // ⚠️ **构造时读一次盘**（`days` 与 `written` 同时初始化）。
+    //
+    // 缺陷（复审实测）：原先从不读盘 ⇒ 新进程的 `days` 是空表，首次 `flush()`
+    // 用**空表整体覆盖**文档 ⇒ 每次重启 DSH 历史日聚合归零（与 README 的
+    // 「重启保留 90 天」相反）。构造时读盘让内存成为盘上数据的**超集**。
+    //
+    // ⚠️ 但**光靠这一点不够**（审计发现，已原样复现）：内存是超集只在**单实例**
+    // 下成立。两个实例并存时（fiber 重启交错、或同机多 profile 共享 home），
+    // 各自的内存视图独立，整体覆盖会互相抹掉。故 `flush()` 必须是**增量合并写**。
+    this.days = this.readFile()
+    this.written = cloneDays(this.days)
+  }
+
+  /** 从磁盘读日聚合（构造时用；返回**空表**表示无盘/损坏）。 */
+  private readFile(): TokenLedgerDayMap {
+    const out: TokenLedgerDayMap = new Map()
+    try {
+      if (!existsSync(this.path)) return out
+      const parsed = JSON.parse(readFileSync(this.path, 'utf-8')) as unknown
+      if (typeof parsed !== 'object' || parsed === null || Array.isArray(parsed)) return out
+      const record = parsed as { days?: unknown }
+      if (typeof record.days !== 'object' || record.days === null || Array.isArray(record.days)) return out
+      for (const [day, rawBuckets] of Object.entries(record.days as Record<string, unknown>)) {
+        if (typeof rawBuckets !== 'object' || rawBuckets === null || Array.isArray(rawBuckets)) continue
+        const bucketList = rawBuckets as Record<string, unknown>
+        const target = new Map<string, TokenLedgerDayBucket>()
+        for (const [key, rawBucket] of Object.entries(bucketList)) {
+          if (typeof rawBucket !== 'object' || rawBucket === null) continue
+          const b = rawBucket as Record<string, unknown>
+          // 数值字段全部钳制（手工编辑/旧版本的脏数据不致命，但也不能 NaN）。
+          target.set(key, {
+            requests: Number(b.requests) || 0,
+            reportedRequests: Number(b.reportedRequests) || 0,
+            inputTokens: Number(b.inputTokens) || 0,
+            outputTokens: Number(b.outputTokens) || 0,
+            cacheReadTokens: Number(b.cacheReadTokens) || 0,
+            cacheWriteTokens: Number(b.cacheWriteTokens) || 0,
+            reasoningTokens: Number(b.reasoningTokens) || 0,
+            errors: Number(b.errors) || 0,
+            // Σ/份数（第 3 期均值）：旧文档没这些键 → 0（等价于无样本）。
+            ttftSumMs: Number(b.ttftSumMs) || 0,
+            ttftCount: Number(b.ttftCount) || 0,
+            tpsSum: Number(b.tpsSum) || 0,
+            tpsCount: Number(b.tpsCount) || 0,
+          })
+        }
+        out.set(day, target)
+      }
+    } catch (error) {
+      // 损坏按空表处理（统计型数据不值得阻断启动）。
+      this.logger?.warn(`[channel-pack] 读取 ${this.path} 失败，历史用量按空表处理: ${String(error)}`)
+      return new Map()
+    }
+    return out
+  }
+
+  /** 纯内存读（不碰磁盘）—— 见接口注释。 */
+  load(): TokenLedgerDayMap {
+    return this.days
+  }
+
+  append(entry: import('./token-ledger.js').TokenLedgerEntry): void {
+    mergeDayEntry(this.days, entry)
+    this.scheduleFlush()
+  }
+
+  /** 节流落盘：窗口内首笔启动计时器，到点刷盘；期间新写入标记 dirty 再刷一轮。 */
+  private scheduleFlush(): void {
+    if (this.timer !== undefined) {
+      this.dirty = true
+      return
+    }
+    this.timer = setTimeout(() => {
+      this.timer = undefined
+      try {
+        this.flush()
+      } finally {
+        if (this.dirty) {
+          this.dirty = false
+          this.scheduleFlush()
+        }
+      }
+    }, TOKEN_LEDGER_FLUSH_MS)
+    // unref：落盘不该拖住进程退出（守卫：非 Node 环境没有 unref）。
+    this.timer.unref?.()
+  }
+
+  /**
+   * **增量合并写**（不是整体覆盖）。
+   *
+   * ## 为什么必须合并（真实缺陷，审计发现并已复现）
+   *
+   * 整体覆盖只在**单实例**下安全。两个实例并存时（fiber 重启交错期间新旧两个
+   * store 都在；或同机多 profile 共享同一个 home —— `permanent-lock-store.ts`
+   * 开篇与本文档模块头都明载这一点），各自的内存视图独立，**谁后写谁抹掉对方**：
+   *
+   * ```
+   * O 记 100（未 flush）        : 盘 = 0
+   * N（新实例）记 1 并 flush    : 盘 = 1
+   * O.flush()（旧 fiber dispose）: 盘 = 100   ← N 的 1 被抹掉
+   * N 再记 5 并 flush           : 盘 = 6     ← O 的 100 也丢了（双向丢失，期望 106）
+   * ```
+   *
+   * ⚠️ 修「构造时读盘」只解决**顺序**场景（新实例读到旧数据），解决不了**并存**
+   * 场景 —— 后者必须靠合并。
+   *
+   * ## 算法
+   *
+   * 1. 重读盘上**当前**内容（别的实例可能刚写过）；
+   * 2. 只把「相对本实例上次写盘基线 {@link written} 的**增量**」逐桶累加上去；
+   * 3. 原子写（tmp + rename），成功后基线前移。
+   *
+   * 增量 = 当前内存值 − 上次落盘时的值（逐字段相减，负数钳到 0 防手工编辑倒挂）。
+   */
+  flush(): void {
+    try {
+      mkdirSync(join(this.path, '..'), { recursive: true })
+      // ① 盘上现况（含别的实例刚写的）
+      const merged = this.readFile()
+      // ② 把本实例的增量并进去
+      //
+      // ⚠️ **必须跳过「零增量」的桶**（真实缺陷，审计发现并原样复现：R1「幽灵日」）：
+      // 若盘上的某个日键被**外部删除**（手工编辑 / 另一工作区的旧版本整体覆盖 /
+      // 从备份恢复），而本实例内存里仍留着它，那么「全量遍历 + delta=0 也写入」
+      // 会把该日**重新建成一个全 0 桶** —— 内存里还是真值（被掩盖），**重启后
+      // 变成 0 且不可恢复**。故 `subtractBucket` 对零增量返回 `undefined`，这里跳过。
+      let hasDelta = false
+      for (const [day, buckets] of this.days) {
+        const base = this.written.get(day)
+        let target = merged.get(day)
+        for (const [key, bucket] of buckets) {
+          const delta = subtractBucket(bucket, base?.get(key))
+          if (delta === undefined) continue // 本次没有新增量 ⇒ 不碰盘上这一桶
+          hasDelta = true
+          if (target === undefined) {
+            target = new Map()
+            merged.set(day, target)
+          }
+          const existing = target.get(key)
+          if (existing === undefined) {
+            target.set(key, delta)
+          } else {
+            target.set(key, addBucket(existing, delta))
+          }
+        }
+      }
+      // ⚠️ 没有任何新增量 ⇒ **直接返回，不重写文件**。
+      // 与 `gemini-sigstore.ts` 的 `if (!this.dirty) return` 同款脏检查：避免
+      // 无谓的「全量读 + parse + stringify + 原子写」（实测 500 桶/天时该动作约
+      // 132ms 同步阻塞，且这段代码跑在 setTimeout 回调里 = 阻塞事件循环）。
+      if (!hasDelta) return
+      // ③ 原子写（淘汰过老日键）
+      const days: Record<string, Record<string, unknown>> = {}
+      for (const [day, buckets] of pruneDays(merged)) {
+        days[day] = Object.fromEntries(buckets)
+      }
+      const tmp = `${this.path}.tmp`
+      writeFileSync(tmp, JSON.stringify({ schema: SCHEMA, days }, null, 2), 'utf-8')
+      renameSync(tmp, this.path)
+      // ④ 基线前移（只在写盘成功后）
+      this.written = cloneDays(this.days)
+    } catch (error) {
+      // 落盘失败只记日志：账本还有内存兜底，不能反噬推理。
+      this.logger?.warn(`[channel-pack] 写入 ${this.path} 失败（本次统计不入盘）: ${String(error)}`)
+    }
+  }
+}
+
+/** 深拷贝日聚合表（桶对象也复制，避免与基线共享引用）。 */
+function cloneDays(days: TokenLedgerDayMap): TokenLedgerDayMap {
+  const out: TokenLedgerDayMap = new Map()
+  for (const [day, buckets] of days) {
+    out.set(day, new Map([...buckets].map(([key, bucket]) => [key, { ...bucket }])))
+  }
+  return out
+}
+
+/** 逐字段相加（两个桶合并）。 */
+function addBucket(
+  a: TokenLedgerDayBucket,
+  b: TokenLedgerDayBucket,
+): TokenLedgerDayBucket {
+  return {
+    requests: a.requests + b.requests,
+    reportedRequests: a.reportedRequests + b.reportedRequests,
+    inputTokens: a.inputTokens + b.inputTokens,
+    outputTokens: a.outputTokens + b.outputTokens,
+    cacheReadTokens: a.cacheReadTokens + b.cacheReadTokens,
+    cacheWriteTokens: a.cacheWriteTokens + b.cacheWriteTokens,
+    reasoningTokens: a.reasoningTokens + b.reasoningTokens,
+    errors: a.errors + b.errors,
+    ttftSumMs: a.ttftSumMs + b.ttftSumMs,
+    ttftCount: a.ttftCount + b.ttftCount,
+    tpsSum: a.tpsSum + b.tpsSum,
+    tpsCount: a.tpsCount + b.tpsCount,
+  }
+}
+
+/**
+ * 增量 = 当前桶 − 基线桶（逐字段）。
+ *
+ * ⚠️ 负数一律钳到 0：手工编辑过文档、或基线比当前大时（理论上不该发生），
+ * 相减会得到负数，写进账本会**倒扣**用户的历史用量 —— 宁可少记也不能倒扣。
+ *
+ * ⚠️ **全字段为 0 时返回 `undefined`**（而不是零值对象）：调用方据此**跳过**
+ * 该桶，避免把「零增量」写回盘上 —— 否则外部删掉的日键会被**重建为全 0 桶**，
+ * 造成静默数据丢失（见 `flush` 的注释与「幽灵日」回归用例）。
+ */
+function subtractBucket(
+  current: TokenLedgerDayBucket,
+  base: TokenLedgerDayBucket | undefined,
+): TokenLedgerDayBucket | undefined {
+  if (base === undefined) {
+    // 基线里没有（本实例新建的桶）：整体就是增量，但若它本身全 0 也无意义。
+    return isZeroBucket(current) ? undefined : { ...current }
+  }
+  const diff = (a: number, b: number): number => Math.max(0, a - b)
+  const delta: TokenLedgerDayBucket = {
+    requests: diff(current.requests, base.requests),
+    reportedRequests: diff(current.reportedRequests, base.reportedRequests),
+    inputTokens: diff(current.inputTokens, base.inputTokens),
+    outputTokens: diff(current.outputTokens, base.outputTokens),
+    cacheReadTokens: diff(current.cacheReadTokens, base.cacheReadTokens),
+    cacheWriteTokens: diff(current.cacheWriteTokens, base.cacheWriteTokens),
+    reasoningTokens: diff(current.reasoningTokens, base.reasoningTokens),
+    errors: diff(current.errors, base.errors),
+    ttftSumMs: diff(current.ttftSumMs, base.ttftSumMs),
+    ttftCount: diff(current.ttftCount, base.ttftCount),
+    tpsSum: diff(current.tpsSum, base.tpsSum),
+    tpsCount: diff(current.tpsCount, base.tpsCount),
+  }
+  return isZeroBucket(delta) ? undefined : delta
+}
+
+/** 桶的所有字段是否都为 0（= 没有任何增量）。 */
+function isZeroBucket(bucket: TokenLedgerDayBucket): boolean {
+  return bucket.requests === 0 && bucket.reportedRequests === 0
+    && bucket.inputTokens === 0 && bucket.outputTokens === 0
+    && bucket.cacheReadTokens === 0 && bucket.cacheWriteTokens === 0
+    && bucket.reasoningTokens === 0 && bucket.errors === 0
+    && bucket.ttftSumMs === 0 && bucket.ttftCount === 0
+    && bucket.tpsSum === 0 && bucket.tpsCount === 0
+}
+
+/**
+ * 创建日聚合后端。
+ *
+ * home 解析与账号池**同一个函数**（`resolveChannelPackHome`），保证文档落在同一目录
+ * —— 否则会出现「账号池在 A 处、用量在 B 处」的分裂。
+ */
+export function createTokenLedgerStore(ctx: Context): TokenLedgerStore {
+  const home = resolveChannelPackHome(ctx)
+  if (home === undefined) {
+    ctx.logger?.warn?.('[channel-pack] 无法定位 DSH home，Token 用量历史仅存在于内存中')
+    return new MemoryLedgerStore()
+  }
+  return new FileLedgerStore(join(home, 'channel-pack', TOKEN_LEDGER_FILE), ctx.logger)
+}

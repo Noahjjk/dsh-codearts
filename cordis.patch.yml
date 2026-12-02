@@ -1,1 +1,8 @@
-IyBkc2gtb3VyLWZyZWUtbW9kZWwgYnVuZGxlIHBhdGNoLgojCiMg5LiA6KGMIGluc2VydCDljbPmjILovb0gSG9zdCDljYrouqvvvJvmtY/op4jlmajljYrouqvnlLEgcGFja2FnZS5qc29uIOeahCBkc2guY2xpZW50IOWjsOaYju+8jAojIOW5tue7keWumuWcqCBuYW1lIOS4uuijuOWMheWQjeeahOi/meS4gOihjOS4iu+8iOWtkOi3r+W+hOihjOS4jeS8muaQuuW4puWNiui6q++8ieOAggotIGluc2VydDoKICAgIC0gaWQ6IG91ci1mcmVlLW1vZGVsCiAgICAgIG5hbWU6ICdkc2gtb3VyLWZyZWUtbW9kZWwnCiAgICAgIGNvbmZpZzoge30K
+# dsh-our-free-model bundle patch.
+#
+# 一行 insert 即挂载 Host 半身；浏览器半身由 package.json 的 dsh.client 声明，
+# 并绑定在 name 为裸包名的这一行上（子路径行不会携带半身）。
+- insert:
+    - id: our-free-model
+      name: 'dsh-our-free-model'
+      config: {}

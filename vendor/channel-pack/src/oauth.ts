@@ -1,1 +1,206 @@
-aW1wb3J0IHsgY3JlYXRlSGFzaCwgcmFuZG9tQnl0ZXMgfSBmcm9tICdub2RlOmNyeXB0bycKaW1wb3J0IHsgZXhwb3J0SldLLCBnZW5lcmF0ZUtleVBhaXIsIGltcG9ydEpXSywgU2lnbkpXVCB9IGZyb20gJ2pvc2UnCmltcG9ydCB0eXBlIHsgQ29kZUFydHNDcmVkZW50aWFsIH0gZnJvbSAnLi90eXBlcy5qcycKCi8qKiBDb2RlQXJ0cyBBZ2VudCDnmoQgT0F1dGggY2xpZW50X2lk77yI5Y2z5YW2IFVSSSBzY2hlbWXvvIzmnaXoh6ogcHJvZHVjdC5qc29u77yJ44CCICovCmV4cG9ydCBjb25zdCBDTElFTlRfSUQgPSAnY29kZWFydHMtYWdlbnQnCi8qKiDmnKzlnLDlm57osIPot6/lvoTvvIjlr7npvZDnnJ/lrp7mj5Lku7bnmoQgQVVUSF9SRURJUkVDVF9VUkzvvInjgIIgKi8KZXhwb3J0IGNvbnN0IFJFRElSRUNUX1BBVEggPSAnL29hdXRoL2NhbGxiYWNrJwovKiog5Y2O5Li6IFNUUyB0b2tlbiDnq6/ngrnvvIjlr7npvZDnnJ/lrp7mj5Lku7bnmoQgSUFNX1RPS0VOX0FQSe+8ieOAgiAqLwpleHBvcnQgY29uc3QgU1RTX1RPS0VOX0VORFBPSU5UID0gJ2h0dHBzOi8vc3RzLmNuLW5vcnRoLTQubXlodWF3ZWljbG91ZC5jb20vdjEvb2F1dGgyL3Rva2VucycKLyoqIHRva2VuIOivt+axgui2heaXtu+8iOS4juecn+WunuaPkuS7tuS4gOiHtO+8ieOAgiAqLwpleHBvcnQgY29uc3QgVE9LRU5fVElNRU9VVF9NUyA9IDYwXzAwMAovKiogT0F1dGgg5o6I5p2D56CB5o2i5Y+W44CCICovCmV4cG9ydCBjb25zdCBHUkFOVF9BVVRIT1JJWkFUSU9OX0NPREUgPSAnYXV0aG9yaXphdGlvbl9jb2RlJwovKiogT0F1dGgg5Yi35paw5Luk54mM5o2i5Y+W44CCICovCmV4cG9ydCBjb25zdCBHUkFOVF9SRUZSRVNIX1RPS0VOID0gJ3JlZnJlc2hfdG9rZW4nCgovKiogUEtDRSDphY3lr7nvvJrpqozor4HlmaggKyBTMjU2IOaMkeaImOOAgiAqLwpleHBvcnQgaW50ZXJmYWNlIFBrY2VQYWlyIHsKICBjb2RlVmVyaWZpZXI6IHN0cmluZwogIGNvZGVDaGFsbGVuZ2U6IHN0cmluZwp9CgovKiogRFBvUCBFUzI1NiDlhazpkqUgSldL77yI5LiN5ZCr56eB6ZKl5p2Q5paZ77yJ44CCICovCmV4cG9ydCBpbnRlcmZhY2UgRHBvcFB1YmxpY0p3ayB7CiAga3R5OiAnRUMnCiAgY3J2OiAnUC0yNTYnCiAgeDogc3RyaW5nCiAgeTogc3RyaW5nCn0KCi8qKiBEUG9QIEVTMjU2IOengemSpSBKV0vvvIjku4XmjIHkuYXljJYgcHJpdmF0ZUtleUp3a++8ieOAgiAqLwpleHBvcnQgaW50ZXJmYWNlIERwb3BQcml2YXRlSndrIGV4dGVuZHMgRHBvcFB1YmxpY0p3ayB7CiAgZDogc3RyaW5nCn0KCi8qKiBEUG9QIOWvhumSpeWvue+8iEpXSyDlvaLlvI/vvInjgIIgKi8KZXhwb3J0IGludGVyZmFjZSBEcG9wS2V5UGFpciB7CiAgcHJpdmF0ZUtleUp3azogRHBvcFByaXZhdGVKd2sKICBwdWJsaWNLZXlKd2s6IERwb3BQdWJsaWNKd2sKfQoKLyoqIC92MS9vYXV0aDIvdG9rZW5zIOeahOWTjeW6lOS9k++8iOaNouWPluaJgOmcgOWtl+aute+8ieOAgiAqLwpleHBvcnQgaW50ZXJmYWNlIFRva2VuUmVzcG9uc2UgewogIGNyZWRlbnRpYWxzPzogewogICAgYWNjZXNzX2tleV9pZD86IHN0cmluZwogICAgc2VjcmV0X2FjY2Vzc19rZXk/OiBzdHJpbmcKICAgIHNlY3VyaXR5X3Rva2VuPzogc3RyaW5nCiAgICBleHBpcmF0aW9uPzogc3RyaW5nCiAgfQogIHJlZnJlc2hfdG9rZW4/OiBzdHJpbmcKICBlcnJvcj86IHN0cmluZwogIGVycm9yX2NvZGU/OiBzdHJpbmcKICBlcnJvcl9tc2c/OiBzdHJpbmcKfQoKLyoqIOeUn+aIkCBQS0NFIOmFjeWvue+8mnZlcmlmaWVyIOmaj+acuiA0OCDlrZfoioIgYmFzZTY0dXJs77yMY2hhbGxlbmdlIOS4uiBTMjU244CCICovCmV4cG9ydCBmdW5jdGlvbiBnZW5lcmF0ZVBrY2VQYWlyKCk6IFBrY2VQYWlyIHsKICBjb25zdCBjb2RlVmVyaWZpZXIgPSByYW5kb21CeXRlcyg0OCkudG9TdHJpbmcoJ2Jhc2U2NHVybCcpCiAgY29uc3QgY29kZUNoYWxsZW5nZSA9IGNyZWF0ZUhhc2goJ3NoYTI1NicpLnVwZGF0ZShjb2RlVmVyaWZpZXIpLmRpZ2VzdCgnYmFzZTY0dXJsJykKICByZXR1cm4geyBjb2RlVmVyaWZpZXIsIGNvZGVDaGFsbGVuZ2UgfQp9CgovKiog55Sf5oiQIEVTMjU277yIUC0yNTbvvIlEUG9QIOWvhumSpeWvue+8jEpXSyDlvaLlvI/jgIIgKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGdlbmVyYXRlRHBvcEtleVBhaXIoKTogUHJvbWlzZTxEcG9wS2V5UGFpcj4gewogIGNvbnN0IHsgcHJpdmF0ZUtleSwgcHVibGljS2V5IH0gPSBhd2FpdCBnZW5lcmF0ZUtleVBhaXIoJ0VTMjU2JywgeyBleHRyYWN0YWJsZTogdHJ1ZSwgY3J2OiAnUC0yNTYnIH0pCiAgcmV0dXJuIHsKICAgIHByaXZhdGVLZXlKd2s6IChhd2FpdCBleHBvcnRKV0socHJpdmF0ZUtleSkpIGFzIERwb3BQcml2YXRlSndrLAogICAgcHVibGljS2V5SndrOiAoYXdhaXQgZXhwb3J0SldLKHB1YmxpY0tleSkpIGFzIERwb3BQdWJsaWNKd2ssCiAgfQp9CgovKiog55So5oyB5LmF5YyW55qEIERQb1Ag56eB6ZKl562+5Y+RIGRwb3Arand0IEpXU++8iGh0bT1IVFRQIOaWueazle+8jGh0dT3lrozmlbQgVVJM77yJ44CCICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzaWduRHBvcEp3cyhrZXlQYWlyOiBEcG9wS2V5UGFpciwgaHRtOiBzdHJpbmcsIGh0dTogc3RyaW5nKTogUHJvbWlzZTxzdHJpbmc+IHsKICBjb25zdCBrZXkgPSBhd2FpdCBpbXBvcnRKV0soa2V5UGFpci5wcml2YXRlS2V5SndrLCAnRVMyNTYnLCB7IGV4dHJhY3RhYmxlOiBmYWxzZSB9KQogIGNvbnN0IHBheWxvYWQgPSB7CiAgICBodG0sCiAgICBodHUsCiAgICBpYXQ6IE1hdGguZmxvb3IoRGF0ZS5ub3coKSAvIDEwMDApLAogICAganRpOiByYW5kb21CeXRlcygzMikudG9TdHJpbmcoJ2hleCcpLAogIH0KICByZXR1cm4gbmV3IFNpZ25KV1QocGF5bG9hZCkKICAgIC5zZXRQcm90ZWN0ZWRIZWFkZXIoeyBhbGc6ICdFUzI1NicsIHR5cDogJ2Rwb3Arand0JywgandrOiBrZXlQYWlyLnB1YmxpY0tleUp3ayB9KQogICAgLnNpZ24oa2V5KQp9CgovKiogcmVmcmVzaF90b2tlbiDlt7LlpLHmlYgv6KKr5ouS57ud5pe25oqb5Ye655qE6ZSZ6K+v77yb6LCD5bqm5Zmo5o2u5q2k5YGc5q2i57ut5pyf44CCICovCmV4cG9ydCBjbGFzcyBSZWZyZXNoVG9rZW5FeHBpcmVkRXJyb3IgZXh0ZW5kcyBFcnJvciB7CiAgY29uc3RydWN0b3IobWVzc2FnZTogc3RyaW5nKSB7CiAgICBzdXBlcihtZXNzYWdlKQogICAgdGhpcy5uYW1lID0gJ1JlZnJlc2hUb2tlbkV4cGlyZWRFcnJvcicKICB9Cn0KCi8qKiDlkJEgU1RTIHRva2VuIOerr+eCueWPkei1t+S4gOasoeW4piBEUG9QIOeahCB0b2tlbiDor7fmsYLjgIIgKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHJlcXVlc3RUb2tlbigKICBib2R5OiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+LAogIGtleVBhaXI6IERwb3BLZXlQYWlyLAogIGZldGNoZXI6IHR5cGVvZiBmZXRjaCA9IGZldGNoLAopOiBQcm9taXNlPFRva2VuUmVzcG9uc2U+IHsKICBjb25zdCBkcG9wID0gYXdhaXQgc2lnbkRwb3BKd3Moa2V5UGFpciwgJ1BPU1QnLCBTVFNfVE9LRU5fRU5EUE9JTlQpCiAgbGV0IHJlc3BvbnNlOiBSZXNwb25zZQogIHRyeSB7CiAgICByZXNwb25zZSA9IGF3YWl0IGZldGNoZXIoU1RTX1RPS0VOX0VORFBPSU5ULCB7CiAgICAgIG1ldGhvZDogJ1BPU1QnLAogICAgICBoZWFkZXJzOiB7CiAgICAgICAgRFBvUDogZHBvcCwKICAgICAgICAnQ29udGVudC1UeXBlJzogJ2FwcGxpY2F0aW9uL3gtd3d3LWZvcm0tdXJsZW5jb2RlZCcsCiAgICAgIH0sCiAgICAgIGJvZHk6IG5ldyBVUkxTZWFyY2hQYXJhbXMoYm9keSkudG9TdHJpbmcoKSwKICAgICAgc2lnbmFsOiBBYm9ydFNpZ25hbC50aW1lb3V0KFRPS0VOX1RJTUVPVVRfTVMpLAogICAgfSkKICB9IGNhdGNoIChlcnJvcikgewogICAgdGhyb3cgbmV3IEVycm9yKGBDb2RlQXJ0cyB0b2tlbiByZXF1ZXN0IG5ldHdvcmsgZXJyb3I6ICR7U3RyaW5nKGVycm9yKX1gKQogIH0KICBsZXQgZGF0YTogVG9rZW5SZXNwb25zZSB8IG51bGwgPSBudWxsCiAgdHJ5IHsKICAgIGRhdGEgPSAoYXdhaXQgcmVzcG9uc2UuanNvbigpKSBhcyBUb2tlblJlc3BvbnNlCiAgfSBjYXRjaCB7CiAgICBkYXRhID0gbnVsbAogIH0KICBpZiAoIXJlc3BvbnNlLm9rIHx8ICFkYXRhPy5jcmVkZW50aWFscykgewogICAgY29uc3QgbWVzc2FnZSA9IGBDb2RlQXJ0cyB0b2tlbiByZXF1ZXN0IGZhaWxlZDogJHtyZXNwb25zZS5zdGF0dXN9JHtkYXRhID8gYCAke0pTT04uc3RyaW5naWZ5KGRhdGEpfWAgOiAnJ31gCiAgICAvLyDnu4jmgIHliKTlrprvvJoqKuWPquiupCByZWZyZXNoX3Rva2VuIOiHquW3seWkseaViOeahOmCo+S4pOenjeS/oeWPtyoq44CCCiAgICAvLwogICAgLy8g4pqg77iPIGBJbnZhbGlkRFBvUEhlYWRlcmAg5bey5LuO6L+Z6YeMKirnp7vpmaQqKu+8iOecn+Wunue8uumZt++8mkNvZGVBcnRzIOi0puWPt+iiq+awuOS5heagh+aIkAogICAgLy8g44CM5LiN5Y+v57ut5pyf44CN44CB6YeN5ZCv5Lmf5LiN6Ieq5oSI77yJ44CC5a6D6K+055qE5piv44CM6L+Z5qyhIERQb1AgcHJvb2Yg5rKh6YCa6L+H5qCh6aqM44CNCiAgICAvLyDigJTigJQg5pe26ZKf5YGP5beu6K6pIGBpYXRgIOiQveWcqOeql+WPo+WkluOAgXByb29mIOiiq+WIpOWumumHjeaUvuOAgee9keWFs+aKluWKqO+8jOWFqOmDveaYrwogICAgLy8gKirkuIDmrKHor7fmsYLlsYLpnaIqKueahOaLkue7ne+8jOi3n+OAjHJlZnJlc2hfdG9rZW4g6L+Y6IO95LiN6IO955So44CN5peg5YWz44CCCiAgICAvLyDmiorlroPlvZPnu4jmgIHnmoTku6Pku7fmmK/miorotKblj7fmnZDmlpnlrozlpb3vvIhyZWZyZXNoX3Rva2VuIOi/mOacieWNgeWHoOWkqeWvv+WRveOAgQogICAgLy8gY29kZV92ZXJpZmllciDkuI4gRFBvUCDnp4HpkqXpg73lnKjvvInnmoTotKblj7fkuIDmraXmoIfmrbvvvIznlKjmiLflj6rog73ph43mlrDnmbvlvZXvvJsKICAgIC8vIOiAjOaKiuWug+W9k+aZrumAmuWksei0peeahOS7o+S7t+WPquaYryAxMCDliIbpkp/lkI7lho3or5XkuIDmrKHkuIDkuKogSFRUUCDor7fmsYLjgIIKICAgIC8vIOS4pOebuOWvueavlO+8jOi/memHjOmAieaLqeWQjuiAheOAggogICAgY29uc3QgZXJyb3JDb2RlID0gU3RyaW5nKGRhdGE/LmVycm9yX2NvZGUgPz8gJycpCiAgICBjb25zdCBlcnJvck1zZyA9IFN0cmluZyhkYXRhPy5lcnJvcl9tc2cgPz8gJycpCiAgICBpZiAoCiAgICAgIGRhdGE/LmVycm9yID09PSAnaW52YWxpZF9ncmFudCcKICAgICAgfHwgZXJyb3JDb2RlLmluY2x1ZGVzKCdFeHBpcmVkUmVmcmVzaFRva2VuJykKICAgICAgfHwgZXJyb3JDb2RlID09PSAnU1RTNS4xODA2JwogICAgICB8fCBlcnJvck1zZy5pbmNsdWRlcygncmVmcmVzaCB0b2tlbiBoYXMgYmVlbiB1c2VkJykKICAgICAgfHwgZXJyb3JNc2cuaW5jbHVkZXMoJ2ludmFsaWQgcmVmcmVzaCB0b2tlbicpCiAgICApIHsKICAgICAgdGhyb3cgbmV3IFJlZnJlc2hUb2tlbkV4cGlyZWRFcnJvcihtZXNzYWdlKQogICAgfQogICAgdGhyb3cgbmV3IEVycm9yKG1lc3NhZ2UpCiAgfQogIHJldHVybiBkYXRhCn0KCi8qKiDmjojmnYPnoIHmjaLlj5bvvIjnmbvlvZXlm57osIPmlLbliLAgY29kZSDlkI7osIPnlKjvvInjgIIgKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGV4Y2hhbmdlQXV0aG9yaXphdGlvbkNvZGUoCiAgY29kZTogc3RyaW5nLAogIGNvZGVWZXJpZmllcjogc3RyaW5nLAogIHBvcnQ6IG51bWJlciwKICBrZXlQYWlyOiBEcG9wS2V5UGFpciwKICBmZXRjaGVyOiB0eXBlb2YgZmV0Y2ggPSBmZXRjaCwKKTogUHJvbWlzZTxUb2tlblJlc3BvbnNlPiB7CiAgcmV0dXJuIHJlcXVlc3RUb2tlbih7CiAgICBjbGllbnRfaWQ6IENMSUVOVF9JRCwKICAgIGNvZGUsCiAgICBjb2RlX3ZlcmlmaWVyOiBjb2RlVmVyaWZpZXIsCiAgICBncmFudF90eXBlOiBHUkFOVF9BVVRIT1JJWkFUSU9OX0NPREUsCiAgICByZWRpcmVjdF91cmk6IGBodHRwOi8vMTI3LjAuMC4xOiR7cG9ydH0ke1JFRElSRUNUX1BBVEh9YCwKICB9LCBrZXlQYWlyLCBmZXRjaGVyKQp9CgovKiog5Yi35paw5Luk54mM5o2i5Y+W77yI6Z2Z6buY57ut5pyf77yJ44CCICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBleGNoYW5nZVJlZnJlc2hUb2tlbigKICByZWZyZXNoVG9rZW46IHN0cmluZywKICBjb2RlVmVyaWZpZXI6IHN0cmluZywKICBrZXlQYWlyOiBEcG9wS2V5UGFpciwKICBmZXRjaGVyOiB0eXBlb2YgZmV0Y2ggPSBmZXRjaCwKKTogUHJvbWlzZTxUb2tlblJlc3BvbnNlPiB7CiAgcmV0dXJuIHJlcXVlc3RUb2tlbih7CiAgICBjbGllbnRfaWQ6IENMSUVOVF9JRCwKICAgIGNvZGVfdmVyaWZpZXI6IGNvZGVWZXJpZmllciwKICAgIGdyYW50X3R5cGU6IEdSQU5UX1JFRlJFU0hfVE9LRU4sCiAgICByZWZyZXNoX3Rva2VuOiByZWZyZXNoVG9rZW4sCiAgfSwga2V5UGFpciwgZmV0Y2hlcikKfQoKLyoqIOWwhiB0b2tlbiDlk43lupTnu4Too4XkuLrmjIHkuYXljJblh63mja4gSlNPTu+8iOWQq+WIt+aWsOaJgOmcgOWtl+aute+8ieOAgiAqLwpleHBvcnQgZnVuY3Rpb24gY3JlZGVudGlhbEZyb21Ub2tlblJlc3BvbnNlKAogIHRva2VuOiBUb2tlblJlc3BvbnNlLAogIHBrY2U6IFBrY2VQYWlyLAogIGtleVBhaXI6IERwb3BLZXlQYWlyLAopOiBDb2RlQXJ0c0NyZWRlbnRpYWwgewogIGNvbnN0IGNyZWRlbnRpYWxzID0gdG9rZW4uY3JlZGVudGlhbHMgPz8ge30KICByZXR1cm4gewogICAgYWNjZXNzX2tleV9pZDogY3JlZGVudGlhbHMuYWNjZXNzX2tleV9pZCA/PyAnJywKICAgIHNlY3JldF9hY2Nlc3Nfa2V5OiBjcmVkZW50aWFscy5zZWNyZXRfYWNjZXNzX2tleSA/PyAnJywKICAgIHNlY3VyaXR5X3Rva2VuOiBjcmVkZW50aWFscy5zZWN1cml0eV90b2tlbiA/PyAnJywKICAgIGV4cGlyZXNfYXQ6IGNyZWRlbnRpYWxzLmV4cGlyYXRpb24gPz8gJycsCiAgICByZWZyZXNoX3Rva2VuOiB0b2tlbi5yZWZyZXNoX3Rva2VuLAogICAgY29kZV92ZXJpZmllcjogcGtjZS5jb2RlVmVyaWZpZXIsCiAgICBkcG9wX3ByaXZhdGVfa2V5X2p3azoga2V5UGFpci5wcml2YXRlS2V5SndrLAogIH0KfQoKLyoqIOS7juaMgeS5heWMlueahOengemSpSBKV0sg5oGi5aSNIERQb1Ag5a+G6ZKl5a+577yI5YWs6ZKl5Y+v5LuO56eB6ZKlIEpXSyDnmoQgeC95IOWtl+autemHjeW7uu+8ieOAgiAqLwpleHBvcnQgZnVuY3Rpb24ga2V5UGFpckZyb21TdG9yZWRKd2soandrOiBEcG9wUHJpdmF0ZUp3ayk6IERwb3BLZXlQYWlyIHsKICByZXR1cm4gewogICAgcHJpdmF0ZUtleUp3azogandrLAogICAgcHVibGljS2V5SndrOiB7IGt0eTogandrLmt0eSwgY3J2OiBqd2suY3J2LCB4OiBqd2sueCwgeTogandrLnkgfSwKICB9Cn0K
+import { createHash, randomBytes } from 'node:crypto'
+import { exportJWK, generateKeyPair, importJWK, SignJWT } from 'jose'
+import type { CodeArtsCredential } from './types.js'
+
+/** CodeArts Agent 的 OAuth client_id（即其 URI scheme，来自 product.json）。 */
+export const CLIENT_ID = 'codearts-agent'
+/** 本地回调路径（对齐真实插件的 AUTH_REDIRECT_URL）。 */
+export const REDIRECT_PATH = '/oauth/callback'
+/** 华为 STS token 端点（对齐真实插件的 IAM_TOKEN_API）。 */
+export const STS_TOKEN_ENDPOINT = 'https://sts.cn-north-4.myhuaweicloud.com/v1/oauth2/tokens'
+/** token 请求超时（与真实插件一致）。 */
+export const TOKEN_TIMEOUT_MS = 60_000
+/** OAuth 授权码换取。 */
+export const GRANT_AUTHORIZATION_CODE = 'authorization_code'
+/** OAuth 刷新令牌换取。 */
+export const GRANT_REFRESH_TOKEN = 'refresh_token'
+
+/** PKCE 配对：验证器 + S256 挑战。 */
+export interface PkcePair {
+  codeVerifier: string
+  codeChallenge: string
+}
+
+/** DPoP ES256 公钥 JWK（不含私钥材料）。 */
+export interface DpopPublicJwk {
+  kty: 'EC'
+  crv: 'P-256'
+  x: string
+  y: string
+}
+
+/** DPoP ES256 私钥 JWK（仅持久化 privateKeyJwk）。 */
+export interface DpopPrivateJwk extends DpopPublicJwk {
+  d: string
+}
+
+/** DPoP 密钥对（JWK 形式）。 */
+export interface DpopKeyPair {
+  privateKeyJwk: DpopPrivateJwk
+  publicKeyJwk: DpopPublicJwk
+}
+
+/** /v1/oauth2/tokens 的响应体（换取所需字段）。 */
+export interface TokenResponse {
+  credentials?: {
+    access_key_id?: string
+    secret_access_key?: string
+    security_token?: string
+    expiration?: string
+  }
+  refresh_token?: string
+  error?: string
+  error_code?: string
+  error_msg?: string
+}
+
+/** 生成 PKCE 配对：verifier 随机 48 字节 base64url，challenge 为 S256。 */
+export function generatePkcePair(): PkcePair {
+  const codeVerifier = randomBytes(48).toString('base64url')
+  const codeChallenge = createHash('sha256').update(codeVerifier).digest('base64url')
+  return { codeVerifier, codeChallenge }
+}
+
+/** 生成 ES256（P-256）DPoP 密钥对，JWK 形式。 */
+export async function generateDpopKeyPair(): Promise<DpopKeyPair> {
+  const { privateKey, publicKey } = await generateKeyPair('ES256', { extractable: true, crv: 'P-256' })
+  return {
+    privateKeyJwk: (await exportJWK(privateKey)) as DpopPrivateJwk,
+    publicKeyJwk: (await exportJWK(publicKey)) as DpopPublicJwk,
+  }
+}
+
+/** 用持久化的 DPoP 私钥签发 dpop+jwt JWS（htm=HTTP 方法，htu=完整 URL）。 */
+export async function signDpopJws(keyPair: DpopKeyPair, htm: string, htu: string): Promise<string> {
+  const key = await importJWK(keyPair.privateKeyJwk, 'ES256', { extractable: false })
+  const payload = {
+    htm,
+    htu,
+    iat: Math.floor(Date.now() / 1000),
+    jti: randomBytes(32).toString('hex'),
+  }
+  return new SignJWT(payload)
+    .setProtectedHeader({ alg: 'ES256', typ: 'dpop+jwt', jwk: keyPair.publicKeyJwk })
+    .sign(key)
+}
+
+/** refresh_token 已失效/被拒绝时抛出的错误；调度器据此停止续期。 */
+export class RefreshTokenExpiredError extends Error {
+  constructor(message: string) {
+    super(message)
+    this.name = 'RefreshTokenExpiredError'
+  }
+}
+
+/** 向 STS token 端点发起一次带 DPoP 的 token 请求。 */
+export async function requestToken(
+  body: Record<string, string>,
+  keyPair: DpopKeyPair,
+  fetcher: typeof fetch = fetch,
+): Promise<TokenResponse> {
+  const dpop = await signDpopJws(keyPair, 'POST', STS_TOKEN_ENDPOINT)
+  let response: Response
+  try {
+    response = await fetcher(STS_TOKEN_ENDPOINT, {
+      method: 'POST',
+      headers: {
+        DPoP: dpop,
+        'Content-Type': 'application/x-www-form-urlencoded',
+      },
+      body: new URLSearchParams(body).toString(),
+      signal: AbortSignal.timeout(TOKEN_TIMEOUT_MS),
+    })
+  } catch (error) {
+    throw new Error(`CodeArts token request network error: ${String(error)}`)
+  }
+  let data: TokenResponse | null = null
+  try {
+    data = (await response.json()) as TokenResponse
+  } catch {
+    data = null
+  }
+  if (!response.ok || !data?.credentials) {
+    const message = `CodeArts token request failed: ${response.status}${data ? ` ${JSON.stringify(data)}` : ''}`
+    // 终态判定：**只认 refresh_token 自己失效的那两种信号**。
+    //
+    // ⚠️ `InvalidDPoPHeader` 已从这里**移除**（真实缺陷：CodeArts 账号被永久标成
+    // 「不可续期」、重启也不自愈）。它说的是「这次 DPoP proof 没通过校验」
+    // —— 时钟偏差让 `iat` 落在窗口外、proof 被判定重放、网关抖动，全都是
+    // **一次请求层面**的拒绝，跟「refresh_token 还能不能用」无关。
+    // 把它当终态的代价是把账号材料完好（refresh_token 还有十几天寿命、
+    // code_verifier 与 DPoP 私钥都在）的账号一步标死，用户只能重新登录；
+    // 而把它当普通失败的代价只是 10 分钟后再试一次一个 HTTP 请求。
+    // 两相对比，这里选择后者。
+    const errorCode = String(data?.error_code ?? '')
+    const errorMsg = String(data?.error_msg ?? '')
+    if (
+      data?.error === 'invalid_grant'
+      || errorCode.includes('ExpiredRefreshToken')
+      || errorCode === 'STS5.1806'
+      || errorMsg.includes('refresh token has been used')
+      || errorMsg.includes('invalid refresh token')
+    ) {
+      throw new RefreshTokenExpiredError(message)
+    }
+    throw new Error(message)
+  }
+  return data
+}
+
+/** 授权码换取（登录回调收到 code 后调用）。 */
+export async function exchangeAuthorizationCode(
+  code: string,
+  codeVerifier: string,
+  port: number,
+  keyPair: DpopKeyPair,
+  fetcher: typeof fetch = fetch,
+): Promise<TokenResponse> {
+  return requestToken({
+    client_id: CLIENT_ID,
+    code,
+    code_verifier: codeVerifier,
+    grant_type: GRANT_AUTHORIZATION_CODE,
+    redirect_uri: `http://127.0.0.1:${port}${REDIRECT_PATH}`,
+  }, keyPair, fetcher)
+}
+
+/** 刷新令牌换取（静默续期）。 */
+export async function exchangeRefreshToken(
+  refreshToken: string,
+  codeVerifier: string,
+  keyPair: DpopKeyPair,
+  fetcher: typeof fetch = fetch,
+): Promise<TokenResponse> {
+  return requestToken({
+    client_id: CLIENT_ID,
+    code_verifier: codeVerifier,
+    grant_type: GRANT_REFRESH_TOKEN,
+    refresh_token: refreshToken,
+  }, keyPair, fetcher)
+}
+
+/** 将 token 响应组装为持久化凭据 JSON（含刷新所需字段）。 */
+export function credentialFromTokenResponse(
+  token: TokenResponse,
+  pkce: PkcePair,
+  keyPair: DpopKeyPair,
+): CodeArtsCredential {
+  const credentials = token.credentials ?? {}
+  return {
+    access_key_id: credentials.access_key_id ?? '',
+    secret_access_key: credentials.secret_access_key ?? '',
+    security_token: credentials.security_token ?? '',
+    expires_at: credentials.expiration ?? '',
+    refresh_token: token.refresh_token,
+    code_verifier: pkce.codeVerifier,
+    dpop_private_key_jwk: keyPair.privateKeyJwk,
+  }
+}
+
+/** 从持久化的私钥 JWK 恢复 DPoP 密钥对（公钥可从私钥 JWK 的 x/y 字段重建）。 */
+export function keyPairFromStoredJwk(jwk: DpopPrivateJwk): DpopKeyPair {
+  return {
+    privateKeyJwk: jwk,
+    publicKeyJwk: { kty: jwk.kty, crv: jwk.crv, x: jwk.x, y: jwk.y },
+  }
+}

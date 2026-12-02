@@ -1,1 +1,22 @@
-ewogICJjb21waWxlck9wdGlvbnMiOiB7CiAgICAidGFyZ2V0IjogImVzMjAyMyIsCiAgICAibGliIjogWwogICAgICAiZXMyMDIzIgogICAgXSwKICAgICJtb2R1bGUiOiAibm9kZW5leHQiLAogICAgIm1vZHVsZVJlc29sdXRpb24iOiAibm9kZW5leHQiLAogICAgImFsbG93SnMiOiB0cnVlLAogICAgImNoZWNrSnMiOiB0cnVlLAogICAgInN0cmljdCI6IHRydWUsCiAgICAibm9FbWl0IjogdHJ1ZSwKICAgICJ0eXBlcyI6IFtdLAogICAgInNraXBMaWJDaGVjayI6IHRydWUKICB9LAogICJpbmNsdWRlIjogWwogICAgImFkYXB0ZXIvKiovKiIKICBdLAogICJleGNsdWRlIjogWwogICAgIm5vZGVfbW9kdWxlcyIKICBdCn0=
+{
+  "compilerOptions": {
+    "target": "es2023",
+    "lib": [
+      "es2023"
+    ],
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "allowJs": true,
+    "checkJs": true,
+    "strict": true,
+    "noEmit": true,
+    "types": [],
+    "skipLibCheck": true
+  },
+  "include": [
+    "adapter/**/*"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

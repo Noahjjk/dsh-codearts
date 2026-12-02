@@ -1,1 +1,187 @@
-LyoqIOa4oOmBk+ivt+axgueahOS7o+eQhumAieaLqe+8m+WPquS8oOmAkOivt+axgiBkaXNwYXRjaGVy77yM5LiN5L+u5pS55a6/5Li75YWo5bGAIGZldGNo44CCICovCmltcG9ydCB7IGV4ZWNGaWxlIH0gZnJvbSAnbm9kZTpjaGlsZF9wcm9jZXNzJwppbXBvcnQgeyBwcm9taXNpZnkgfSBmcm9tICdub2RlOnV0aWwnCmltcG9ydCBwYXRoIGZyb20gJ25vZGU6cGF0aCcKaW1wb3J0IHsgRGlzcGF0Y2hlcjFXcmFwcGVyLCB0eXBlIERpc3BhdGNoZXIgfSBmcm9tICd1bmRpY2knCmltcG9ydCB7IG5vcm1hbGl6ZVByb3h5IH0gZnJvbSAnLi9vcGVuY29kZS5qcycKaW1wb3J0IHsgY3JlYXRlUHJveHlEaXNwYXRjaGVyIH0gZnJvbSAnLi9vcGVuY29kZS1wcm94eS5qcycKCmV4cG9ydCBpbnRlcmZhY2UgQ2hhbm5lbE91dGxldCB7CiAgYWN0aXZlOiAoKSA9PiBib29sZWFuCiAgZmV0Y2g6IHR5cGVvZiBmZXRjaAp9CgppbnRlcmZhY2UgV2luZG93c1Byb3h5IHsKICBzZXJ2ZXI6IHN0cmluZwogIGJ5cGFzczogc3RyaW5nCn0KCi8qKiDop6PmnpDmiYvliqjns7vnu5/ku6PnkIbvvJvkuI3miafooYwgUEFDIOiEmuacrO+8jOS5n+S4jeivu+WPluWFtuWug+azqOWGjOihqOmFjee9ruOAgiAqLwpleHBvcnQgZnVuY3Rpb24gcGFyc2VXaW5kb3dzUHJveHkob3V0cHV0OiBzdHJpbmcpOiBXaW5kb3dzUHJveHkgfCB1bmRlZmluZWQgewogIGNvbnN0IHZhbHVlID0gKG5hbWU6IHN0cmluZykgPT4gbmV3IFJlZ0V4cChgXlxccyoke25hbWV9XFxzK1JFR19cXHcrXFxzKyguKykkYCwgJ21pJykuZXhlYyhvdXRwdXQpPy5bMV0/LnRyaW0oKSA/PyAnJwogIGlmIChOdW1iZXIodmFsdWUoJ1Byb3h5RW5hYmxlJykpICE9PSAxIHx8IHZhbHVlKCdQcm94eVNlcnZlcicpID09PSAnJykgcmV0dXJuIHVuZGVmaW5lZAogIHJldHVybiB7IHNlcnZlcjogdmFsdWUoJ1Byb3h5U2VydmVyJyksIGJ5cGFzczogdmFsdWUoJ1Byb3h5T3ZlcnJpZGUnKSB9Cn0KCmFzeW5jIGZ1bmN0aW9uIHJlYWRXaW5kb3dzUHJveHkoKTogUHJvbWlzZTxzdHJpbmc+IHsKICBjb25zdCBleGVjdXRhYmxlID0gcGF0aC5qb2luKHByb2Nlc3MuZW52LlN5c3RlbVJvb3QgPz8gJ0M6XFxXaW5kb3dzJywgJ1N5c3RlbTMyJywgJ3JlZy5leGUnKQogIHRyeSB7CiAgICBjb25zdCB7IHN0ZG91dCB9ID0gYXdhaXQgcHJvbWlzaWZ5KGV4ZWNGaWxlKShleGVjdXRhYmxlLCBbCiAgICAgICdxdWVyeScsICdIS0NVXFxTb2Z0d2FyZVxcTWljcm9zb2Z0XFxXaW5kb3dzXFxDdXJyZW50VmVyc2lvblxcSW50ZXJuZXQgU2V0dGluZ3MnLAogICAgXSwgeyB3aW5kb3dzSGlkZTogdHJ1ZSwgdGltZW91dDogMjAwMCwgbWF4QnVmZmVyOiA2NCAqIDEwMjQsIGVuY29kaW5nOiAndXRmOCcgfSkKICAgIHJldHVybiBzdGRvdXQKICB9IGNhdGNoIHsKICAgIC8vIOazqOWGjOihqOmUrue8uuWkseaYr+ato+W4uOeahOaXoOS7o+eQhumFjee9ru+8jOS4jeaKiuWQr+WKqOWksei0peS8oOaSree7meWFtuWug+a4oOmBk+OAggogICAgcmV0dXJuICcnCiAgfQp9CgpmdW5jdGlvbiBsb29wYmFjayhob3N0OiBzdHJpbmcpOiBib29sZWFuIHsKICByZXR1cm4gaG9zdCA9PT0gJ2xvY2FsaG9zdCcgfHwgaG9zdC5lbmRzV2l0aCgnLmxvY2FsaG9zdCcpIHx8IGhvc3QgPT09ICdbOjoxXScgfHwgL14xMjcoPzpcLlxkezEsM30pezN9JC8udGVzdChob3N0KQp9CgovKiogTk9fUFJPWFkg5pSv5oyB5Z+f5ZCN5ZCO57yA44CB6YCa6YWN56ym44CB5Y+v6YCJ56uv5Y+j77yb57O757uf5L6L5aSW5Y+m5pSv5oyBIDxsb2NhbD7jgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGNoYW5uZWxQcm94eUJ5cGFzc2VkKHRhcmdldDogVVJMLCBwYXR0ZXJuczogc3RyaW5nLCB3aW5kb3dzID0gZmFsc2UpOiBib29sZWFuIHsKICBjb25zdCBob3N0bmFtZSA9IHRhcmdldC5ob3N0bmFtZS50b0xvd2VyQ2FzZSgpCiAgY29uc3QgcG9ydCA9IHRhcmdldC5wb3J0IHx8ICh0YXJnZXQucHJvdG9jb2wgPT09ICdodHRwczonID8gJzQ0MycgOiAnODAnKQogIHJldHVybiBwYXR0ZXJucy5zcGxpdCgvWzssXHNdKy8pLmZpbHRlcihCb29sZWFuKS5zb21lKHJhdyA9PiB7CiAgICBsZXQgcGF0dGVybiA9IHJhdy50b0xvd2VyQ2FzZSgpCiAgICBpZiAocGF0dGVybiA9PT0gJyonKSByZXR1cm4gdHJ1ZQogICAgaWYgKHdpbmRvd3MgJiYgcGF0dGVybiA9PT0gJzxsb2NhbD4nKSByZXR1cm4gIWhvc3RuYW1lLmluY2x1ZGVzKCcuJykgJiYgIWhvc3RuYW1lLmluY2x1ZGVzKCc6JykKICAgIGNvbnN0IHdpdGhQb3J0ID0gL14oLiopOihcZCspJC8uZXhlYyhwYXR0ZXJuKQogICAgaWYgKHdpdGhQb3J0KSB7CiAgICAgIGlmICh3aXRoUG9ydFsyXSAhPT0gcG9ydCkgcmV0dXJuIGZhbHNlCiAgICAgIHBhdHRlcm4gPSB3aXRoUG9ydFsxXSEKICAgIH0KICAgIGlmIChwYXR0ZXJuLmluY2x1ZGVzKCcqJykpIHsKICAgICAgY29uc3QgZXNjYXBlZCA9IHBhdHRlcm4uc3BsaXQoJyonKS5tYXAocGFydCA9PiBwYXJ0LnJlcGxhY2UoL1suKis/XiR7fSgpfFtcXVxcXS9nLCAnXFwkJicpKS5qb2luKCcuKicpCiAgICAgIHJldHVybiBuZXcgUmVnRXhwKGBeJHtlc2NhcGVkfSRgLCAnaScpLnRlc3QoaG9zdG5hbWUpCiAgICB9CiAgICBjb25zdCBkb21haW4gPSBwYXR0ZXJuLnJlcGxhY2UoL15cLi8sICcnKQogICAgcmV0dXJuIGhvc3RuYW1lID09PSBkb21haW4gfHwgKCF3aW5kb3dzICYmIGhvc3RuYW1lLmVuZHNXaXRoKGAuJHtkb21haW59YCkpCiAgfSkKfQoKZnVuY3Rpb24gd2luZG93c1Byb3h5Rm9yKHRhcmdldDogVVJMLCBjb25maWc6IFdpbmRvd3NQcm94eSk6IHN0cmluZyB8IHVuZGVmaW5lZCB7CiAgaWYgKGNoYW5uZWxQcm94eUJ5cGFzc2VkKHRhcmdldCwgY29uZmlnLmJ5cGFzcywgdHJ1ZSkpIHJldHVybiB1bmRlZmluZWQKICBpZiAoIWNvbmZpZy5zZXJ2ZXIuaW5jbHVkZXMoJz0nKSkgcmV0dXJuIGNvbmZpZy5zZXJ2ZXIKICBjb25zdCBlbnRyaWVzID0gbmV3IE1hcChjb25maWcuc2VydmVyLnNwbGl0KCc7JykubWFwKHJvdyA9PiB7CiAgICBjb25zdCBhdCA9IHJvdy5pbmRleE9mKCc9JykKICAgIHJldHVybiBbcm93LnNsaWNlKDAsIGF0KS50cmltKCkudG9Mb3dlckNhc2UoKSwgcm93LnNsaWNlKGF0ICsgMSkudHJpbSgpXQogIH0pKQogIGNvbnN0IHNlbGVjdGVkID0gZW50cmllcy5nZXQodGFyZ2V0LnByb3RvY29sLnNsaWNlKDAsIC0xKSkKICBpZiAoc2VsZWN0ZWQpIHJldHVybiBzZWxlY3RlZAogIGNvbnN0IHNvY2tzID0gZW50cmllcy5nZXQoJ3NvY2tzJykKICByZXR1cm4gc29ja3MgPyBgc29ja3M1Oi8vJHtzb2Nrcy5yZXBsYWNlKC9ec29ja3M1aD86XC9cLy8sICcnKX1gIDogdW5kZWZpbmVkCn0KCi8qKiDlj6rmmL7npLrot6/nlLHnsbvlnovlkozplJnor6/noIHvvIzpgb/lhY3lsIbku6PnkIblr4bnoIHjgIFPQXV0aCBjb2RlIOaIluS7pOeJjOWGmei/m+aXpeW/l+OAgiAqLwpleHBvcnQgY2xhc3MgQ2hhbm5lbE5ldHdvcmtFcnJvciBleHRlbmRzIEVycm9yIHsKICBvdmVycmlkZSBuYW1lID0gJ0NoYW5uZWxOZXR3b3JrRXJyb3InCiAgLyoqIERTSCDnmoTph43or5XliIbnsbvjgILkuI3orr7liJnorrDkuLogVU5LTk9XTu+8jOiAjCBVTktOT1dOIOS4jeWcqOmHjeivleeZveWQjeWNlemHjO+8myAqLwogIC8qKiDotYvmiJDnmb3lkI3ljZXlhoXnmoQgVFJBTlNQT1JUIC8gVElNRU9VVO+8jOeerOaXtue9kee7nOaKluWKqOaJjeS8muiiq+mHjeivleOAgiAqLwogIGNvZGU/OiBzdHJpbmcKfQoKZnVuY3Rpb24gbmV0d29ya0ZhaWx1cmUoZXJyb3I6IHVua25vd24sIHJvdXRlOiBzdHJpbmcpOiBFcnJvciB7CiAgaWYgKGVycm9yIGluc3RhbmNlb2YgRXJyb3IgJiYgKGVycm9yLm5hbWUgPT09ICdBYm9ydEVycm9yJyB8fCBlcnJvci5uYW1lID09PSAnVGltZW91dEVycm9yJykpIHJldHVybiBlcnJvcgogIGNvbnN0IGNvZGVzID0gbmV3IFNldDxzdHJpbmc+KCkKICBsZXQgY3VycmVudDogdW5rbm93biA9IGVycm9yCiAgZm9yIChsZXQgZGVwdGggPSAwOyBkZXB0aCA8IDUgJiYgY3VycmVudCAmJiB0eXBlb2YgY3VycmVudCA9PT0gJ29iamVjdCc7IGRlcHRoKyspIHsKICAgIGNvbnN0IHJlY29yZCA9IGN1cnJlbnQgYXMgeyBjb2RlPzogdW5rbm93bjsgY2F1c2U/OiB1bmtub3duIH0KICAgIGlmICh0eXBlb2YgcmVjb3JkLmNvZGUgPT09ICdzdHJpbmcnICYmIC9eW0EtWl1bQS1aMC05X117MSw4MH0kLy50ZXN0KHJlY29yZC5jb2RlKSkgY29kZXMuYWRkKHJlY29yZC5jb2RlKQogICAgY3VycmVudCA9IHJlY29yZC5jYXVzZQogIH0KICBjb25zdCBmYWlsdXJlID0gbmV3IENoYW5uZWxOZXR3b3JrRXJyb3IoYOa4oOmBk+e9kee7nOivt+axguWksei0pe+8iCR7cm91dGV9JHtjb2Rlcy5zaXplID8gYO+8myR7Wy4uLmNvZGVzXS5qb2luKCfjgIEnKX1gIDogJyd977yJ77ya6K+35qOA5p+l5Luj55CG6L+e6YCa5oCn5ZCO6YeN6K+VYCwgeyBjYXVzZTogZXJyb3IgfSkKICAvLyBEU0gg55qE6YeN6K+V55m95ZCN5Y2V5pivIEVNUFRZX1JFU1BPTlNFIC8gUkFURV9MSU1JVCAvIFNFUlZFUiAvIFRJTUVPVVQgLyBUUkFOU1BPUlTjgIIKICAvLyDov5nph4zkuYvliY3msqHmnIkgY29kZe+8jERTSCDorrDkuLogVU5LTk9XTiDihpIg556s5pe25oqW5Yqo5LiN6YeN6K+V44CB5pW06L2u55u05o6l5aSx6LSl44CCCiAgZmFpbHVyZS5jb2RlID0gY29kZXMuaGFzKCdFVElNRURPVVQnKSA/ICdUSU1FT1VUJyA6ICdUUkFOU1BPUlQnCiAgcmV0dXJuIGZhaWx1cmUKfQoKZXhwb3J0IGludGVyZmFjZSBDaGFubmVsRmV0Y2hPcHRpb25zIHsKICBvdXRsZXQ/OiBDaGFubmVsT3V0bGV0CiAgLyoqIOS7peS4i+S+nei1luWPr+azqOWFpe+8jOeUqOS6juemu+e6v+mqjOivge+8jOS4jeivu+WPlua1i+ivleacuueahOecn+WunuS7o+eQhumFjee9ruOAgiAqLwogIGVudmlyb25tZW50PzogTm9kZUpTLlByb2Nlc3NFbnYKICBwbGF0Zm9ybT86IE5vZGVKUy5QbGF0Zm9ybQogIHJlYWRTeXN0ZW1Qcm94eT86ICgpID0+IFByb21pc2U8c3RyaW5nPgogIGZldGNoSW1wbD86IHR5cGVvZiBmZXRjaAogIGRpc3BhdGNoZXJGb3I/OiB0eXBlb2YgY3JlYXRlUHJveHlEaXNwYXRjaGVyCn0KCi8qKiDkuIDmrKHmjILovb3kuIDkuKrlrp7kvovvvJrmj5Lku7blh7rlj6MgPiDnjq/looPku6PnkIYgPiBXaW5kb3dzIOaJi+WKqOS7o+eQhiA+IOebtOi/nuOAgiAqLwpleHBvcnQgZnVuY3Rpb24gY3JlYXRlQ2hhbm5lbEZldGNoKG9wdGlvbnM6IENoYW5uZWxGZXRjaE9wdGlvbnMgPSB7fSk6IHsgZmV0Y2g6IHR5cGVvZiBmZXRjaDsgY2xvc2U6ICgpID0+IFByb21pc2U8dm9pZD4gfSB7CiAgY29uc3QgZGlzcGF0Y2hlcnMgPSBuZXcgTWFwPHN0cmluZywgRGlzcGF0Y2hlcj4oKQogIGxldCBzeXN0ZW06IFByb21pc2U8V2luZG93c1Byb3h5IHwgdW5kZWZpbmVkPiB8IHVuZGVmaW5lZAogIGxldCBzeXN0ZW1BdCA9IDAKICBsZXQgY2xvc2VkID0gZmFsc2UKICBjb25zdCBmZXRjaEltcGw6IHR5cGVvZiBmZXRjaCA9IChpbnB1dCwgaW5pdCkgPT4gKG9wdGlvbnMuZmV0Y2hJbXBsID8/IGdsb2JhbFRoaXMuZmV0Y2gpKGlucHV0LCBpbml0KQogIGNvbnN0IGZldGNoZXI6IHR5cGVvZiBmZXRjaCA9IGFzeW5jIChpbnB1dCwgaW5pdCkgPT4gewogICAgaWYgKGNsb3NlZCkgdGhyb3cgbmV3IEVycm9yKCfmuKDpgZPlh7rnvZHmnI3liqHlt7LlgZzmraInKQogICAgY29uc3QgdGFyZ2V0ID0gbmV3IFVSTChpbnB1dCBpbnN0YW5jZW9mIFJlcXVlc3QgPyBpbnB1dC51cmwgOiBTdHJpbmcoaW5wdXQpKQogICAgY29uc3Qgc2lnbmFsID0gaW5pdD8uc2lnbmFsID8/IChpbnB1dCBpbnN0YW5jZW9mIFJlcXVlc3QgPyBpbnB1dC5zaWduYWwgOiB1bmRlZmluZWQpCiAgICBzaWduYWw/LnRocm93SWZBYm9ydGVkKCkKICAgIGxldCByb3V0ZSA9ICfnm7Tov54nCiAgICB0cnkgewogICAgICAvLyDmnKzmnLror7fmsYLkuI3oh6rliqjliqDku6PnkIbvvJvkv53nlZnosIPnlKjmlrnmmI7noa7mjIflrprnmoQgZGlzcGF0Y2hlcuOAggogICAgICBpZiAoKGluaXQgYXMgUmVxdWVzdEluaXQgJiB7IGRpc3BhdGNoZXI/OiB1bmtub3duIH0pPy5kaXNwYXRjaGVyICE9PSB1bmRlZmluZWQpIHsKICAgICAgICByb3V0ZSA9ICfosIPnlKjmlrnmjIflrprku6PnkIYnCiAgICAgICAgcmV0dXJuIGF3YWl0IGZldGNoSW1wbChpbnB1dCwgaW5pdCkKICAgICAgfQogICAgICBpZiAobG9vcGJhY2sodGFyZ2V0Lmhvc3RuYW1lKSkgewogICAgICAgIHJldHVybiBhd2FpdCBmZXRjaEltcGwoaW5wdXQsIGluaXQpCiAgICAgIH0KICAgICAgaWYgKG9wdGlvbnMub3V0bGV0Py5hY3RpdmUoKSkgewogICAgICAgIHJvdXRlID0gJ+aPkuS7tuWHuuWPo+S7o+eQhicKICAgICAgICAvLyByZWxheSDkuI3lhYHorrjoh6rliqjot7Povaznu5Xov4fpgInlrprlh7rlj6PjgIIKICAgICAgICByZXR1cm4gYXdhaXQgb3B0aW9ucy5vdXRsZXQuZmV0Y2goaW5wdXQsIHsgLi4uaW5pdCwgcmVkaXJlY3Q6ICdlcnJvcicgfSkKICAgICAgfQogICAgICBjb25zdCBlbnYgPSBvcHRpb25zLmVudmlyb25tZW50ID8/IHByb2Nlc3MuZW52CiAgICAgIGNvbnN0IGVudlZhbHVlID0gKG5hbWU6IHN0cmluZykgPT4gZW52W25hbWUudG9Mb3dlckNhc2UoKV0gPz8gZW52W25hbWVdCiAgICAgIGNvbnN0IHByb3h5ID0gKHRhcmdldC5wcm90b2NvbCA9PT0gJ2h0dHBzOicgPyBlbnZWYWx1ZSgnSFRUUFNfUFJPWFknKSA6IGVudlZhbHVlKCdIVFRQX1BST1hZJykpIHx8IGVudlZhbHVlKCdBTExfUFJPWFknKQogICAgICBsZXQgYWRkcmVzczogc3RyaW5nIHwgdW5kZWZpbmVkCiAgICAgIGlmIChwcm94eSkgewogICAgICAgIHJvdXRlID0gJ+eOr+Wig+S7o+eQhicKICAgICAgICBpZiAoIWNoYW5uZWxQcm94eUJ5cGFzc2VkKHRhcmdldCwgZW52VmFsdWUoJ05PX1BST1hZJykgPz8gJycpKSBhZGRyZXNzID0gcHJveHkKICAgICAgfSBlbHNlIGlmICgob3B0aW9ucy5wbGF0Zm9ybSA/PyBwcm9jZXNzLnBsYXRmb3JtKSA9PT0gJ3dpbjMyJykgewogICAgICAgIGlmICghc3lzdGVtIHx8IERhdGUubm93KCkgLSBzeXN0ZW1BdCA+PSAzMF8wMDApIHsKICAgICAgICAgIHN5c3RlbUF0ID0gRGF0ZS5ub3coKQogICAgICAgICAgc3lzdGVtID0gKG9wdGlvbnMucmVhZFN5c3RlbVByb3h5ID8/IHJlYWRXaW5kb3dzUHJveHkpKCkudGhlbihwYXJzZVdpbmRvd3NQcm94eSkKICAgICAgICB9CiAgICAgICAgY29uc3QgY29uZmlnID0gYXdhaXQgc3lzdGVtCiAgICAgICAgc2lnbmFsPy50aHJvd0lmQWJvcnRlZCgpCiAgICAgICAgaWYgKGNsb3NlZCkgdGhyb3cgbmV3IEVycm9yKCfmuKDpgZPlh7rnvZHmnI3liqHlt7LlgZzmraInKQogICAgICAgIGlmIChjb25maWcpIHsgYWRkcmVzcyA9IHdpbmRvd3NQcm94eUZvcih0YXJnZXQsIGNvbmZpZyk7IHJvdXRlID0gJ1dpbmRvd3Mg57O757uf5Luj55CGJyB9CiAgICAgIH0KICAgICAgaWYgKCFhZGRyZXNzKSB7CiAgICAgICAgaWYgKHJvdXRlICE9PSAn55u06L+eJykgcm91dGUgPSAn55u06L+e77yM5Luj55CG5L6L5aSW5oiW5b2T5YmN5Y2P6K6u5peg5Luj55CGJwogICAgICAgIHJldHVybiBhd2FpdCBmZXRjaEltcGwoaW5wdXQsIGluaXQpCiAgICAgIH0KICAgICAgLy8g546v5aKD5Luj55CG5YWB6K6455yB55WlIEhUVFAoUykg55qE6buY6K6k56uv5Y+j77yb6LSm5Y+36KGo5Y2V55qE6Kej5p6Q5Zmo6KaB5rGC5pi+5byP56uv5Y+j44CCCiAgICAgIGNvbnN0IHByb3h5VXJsID0gbmV3IFVSTChhZGRyZXNzLmluY2x1ZGVzKCc6Ly8nKSA/IGFkZHJlc3MgOiBgaHR0cDovLyR7YWRkcmVzc31gKQogICAgICBjb25zdCBhdXRob3JpdHkgPSBgJHtwcm94eVVybC5ob3N0bmFtZX06JHtwcm94eVVybC5wb3J0IHx8IChwcm94eVVybC5wcm90b2NvbCA9PT0gJ2h0dHBzOicgPyAnNDQzJyA6IHByb3h5VXJsLnByb3RvY29sLnN0YXJ0c1dpdGgoJ3NvY2tzJykgPyAnMTA4MCcgOiAnODAnKX1gCiAgICAgIGNvbnN0IGF1dGggPSBwcm94eVVybC51c2VybmFtZSA/IGAke3Byb3h5VXJsLnVzZXJuYW1lfSR7cHJveHlVcmwucGFzc3dvcmQgPyBgOiR7cHJveHlVcmwucGFzc3dvcmR9YCA6ICcnfUBgIDogJycKICAgICAgY29uc3QgcGFyc2VkID0gbm9ybWFsaXplUHJveHkoYCR7cHJveHlVcmwucHJvdG9jb2x9Ly8ke2F1dGh9JHthdXRob3JpdHl9YCkKICAgICAgaWYgKCFwYXJzZWQub2spIHRocm93IG5ldyBFcnJvcign5Luj55CG5Zyw5Z2A5peg5pWIJykKICAgICAgbGV0IGRpc3BhdGNoZXIgPSBkaXNwYXRjaGVycy5nZXQocGFyc2VkLnByb3h5LnVybCkKICAgICAgaWYgKCFkaXNwYXRjaGVyKSB7CiAgICAgICAgLy8gdW5kaWNpIDgg55qEIGhhbmRsZXIg5aWR57qm5LiOIE5vZGUgMjIvMjQg5YaF572uIGZldGNoIOS4jeWQjO+8jOS9v+eUqOWumOaWueWFvOWuueahpeOAggogICAgICAgIGRpc3BhdGNoZXIgPSBvcHRpb25zLmRpc3BhdGNoZXJGb3IgPyBvcHRpb25zLmRpc3BhdGNoZXJGb3IocGFyc2VkLnByb3h5KSA6IG5ldyBEaXNwYXRjaGVyMVdyYXBwZXIoY3JlYXRlUHJveHlEaXNwYXRjaGVyKHBhcnNlZC5wcm94eSkpCiAgICAgICAgZGlzcGF0Y2hlcnMuc2V0KHBhcnNlZC5wcm94eS51cmwsIGRpc3BhdGNoZXIpCiAgICAgIH0KICAgICAgcmV0dXJuIGF3YWl0IGZldGNoSW1wbChpbnB1dCwgeyAuLi5pbml0LCBkaXNwYXRjaGVyIH0gYXMgUmVxdWVzdEluaXQpCiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICBpZiAoc2lnbmFsPy5hYm9ydGVkKSB0aHJvdyBzaWduYWwucmVhc29uCiAgICAgIHRocm93IG5ldHdvcmtGYWlsdXJlKGVycm9yLCByb3V0ZSkKICAgIH0KICB9CiAgcmV0dXJuIHsKICAgIGZldGNoOiBmZXRjaGVyLAogICAgYXN5bmMgY2xvc2UoKSB7CiAgICAgIGNsb3NlZCA9IHRydWUKICAgICAgY29uc3QgYWxsID0gWy4uLmRpc3BhdGNoZXJzLnZhbHVlcygpXQogICAgICBkaXNwYXRjaGVycy5jbGVhcigpCiAgICAgIGF3YWl0IFByb21pc2UuYWxsU2V0dGxlZChhbGwubWFwKGRpc3BhdGNoZXIgPT4gZGlzcGF0Y2hlci5kZXN0cm95KCkpKQogICAgfSwKICB9Cn0K
+/** 渠道请求的代理选择；只传逐请求 dispatcher，不修改宿主全局 fetch。 */
+import { execFile } from 'node:child_process'
+import { promisify } from 'node:util'
+import path from 'node:path'
+import { Dispatcher1Wrapper, type Dispatcher } from 'undici'
+import { normalizeProxy } from './opencode.js'
+import { createProxyDispatcher } from './opencode-proxy.js'
+
+export interface ChannelOutlet {
+  active: () => boolean
+  fetch: typeof fetch
+}
+
+interface WindowsProxy {
+  server: string
+  bypass: string
+}
+
+/** 解析手动系统代理；不执行 PAC 脚本，也不读取其它注册表配置。 */
+export function parseWindowsProxy(output: string): WindowsProxy | undefined {
+  const value = (name: string) => new RegExp(`^\\s*${name}\\s+REG_\\w+\\s+(.+)$`, 'mi').exec(output)?.[1]?.trim() ?? ''
+  if (Number(value('ProxyEnable')) !== 1 || value('ProxyServer') === '') return undefined
+  return { server: value('ProxyServer'), bypass: value('ProxyOverride') }
+}
+
+async function readWindowsProxy(): Promise<string> {
+  const executable = path.join(process.env.SystemRoot ?? 'C:\\Windows', 'System32', 'reg.exe')
+  try {
+    const { stdout } = await promisify(execFile)(executable, [
+      'query', 'HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings',
+    ], { windowsHide: true, timeout: 2000, maxBuffer: 64 * 1024, encoding: 'utf8' })
+    return stdout
+  } catch {
+    // 注册表键缺失是正常的无代理配置，不把启动失败传播给其它渠道。
+    return ''
+  }
+}
+
+function loopback(host: string): boolean {
+  return host === 'localhost' || host.endsWith('.localhost') || host === '[::1]' || /^127(?:\.\d{1,3}){3}$/.test(host)
+}
+
+/** NO_PROXY 支持域名后缀、通配符、可选端口；系统例外另支持 <local>。 */
+export function channelProxyBypassed(target: URL, patterns: string, windows = false): boolean {
+  const hostname = target.hostname.toLowerCase()
+  const port = target.port || (target.protocol === 'https:' ? '443' : '80')
+  return patterns.split(/[;,\s]+/).filter(Boolean).some(raw => {
+    let pattern = raw.toLowerCase()
+    if (pattern === '*') return true
+    if (windows && pattern === '<local>') return !hostname.includes('.') && !hostname.includes(':')
+    const withPort = /^(.*):(\d+)$/.exec(pattern)
+    if (withPort) {
+      if (withPort[2] !== port) return false
+      pattern = withPort[1]!
+    }
+    if (pattern.includes('*')) {
+      const escaped = pattern.split('*').map(part => part.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('.*')
+      return new RegExp(`^${escaped}$`, 'i').test(hostname)
+    }
+    const domain = pattern.replace(/^\./, '')
+    return hostname === domain || (!windows && hostname.endsWith(`.${domain}`))
+  })
+}
+
+function windowsProxyFor(target: URL, config: WindowsProxy): string | undefined {
+  if (channelProxyBypassed(target, config.bypass, true)) return undefined
+  if (!config.server.includes('=')) return config.server
+  const entries = new Map(config.server.split(';').map(row => {
+    const at = row.indexOf('=')
+    return [row.slice(0, at).trim().toLowerCase(), row.slice(at + 1).trim()]
+  }))
+  const selected = entries.get(target.protocol.slice(0, -1))
+  if (selected) return selected
+  const socks = entries.get('socks')
+  return socks ? `socks5://${socks.replace(/^socks5h?:\/\//, '')}` : undefined
+}
+
+/** 只显示路由类型和错误码，避免将代理密码、OAuth code 或令牌写进日志。 */
+export class ChannelNetworkError extends Error {
+  override name = 'ChannelNetworkError'
+  /** DSH 的重试分类。不设则记为 UNKNOWN，而 UNKNOWN 不在重试白名单里； */
+  /** 赋成白名单内的 TRANSPORT / TIMEOUT，瞬时网络抖动才会被重试。 */
+  code?: string
+}
+
+function networkFailure(error: unknown, route: string): Error {
+  if (error instanceof Error && (error.name === 'AbortError' || error.name === 'TimeoutError')) return error
+  const codes = new Set<string>()
+  let current: unknown = error
+  for (let depth = 0; depth < 5 && current && typeof current === 'object'; depth++) {
+    const record = current as { code?: unknown; cause?: unknown }
+    if (typeof record.code === 'string' && /^[A-Z][A-Z0-9_]{1,80}$/.test(record.code)) codes.add(record.code)
+    current = record.cause
+  }
+  const failure = new ChannelNetworkError(`渠道网络请求失败（${route}${codes.size ? `；${[...codes].join('、')}` : ''}）：请检查代理连通性后重试`, { cause: error })
+  // DSH 的重试白名单是 EMPTY_RESPONSE / RATE_LIMIT / SERVER / TIMEOUT / TRANSPORT。
+  // 这里之前没有 code，DSH 记为 UNKNOWN → 瞬时抖动不重试、整轮直接失败。
+  failure.code = codes.has('ETIMEDOUT') ? 'TIMEOUT' : 'TRANSPORT'
+  return failure
+}
+
+export interface ChannelFetchOptions {
+  outlet?: ChannelOutlet
+  /** 以下依赖可注入，用于离线验证，不读取测试机的真实代理配置。 */
+  environment?: NodeJS.ProcessEnv
+  platform?: NodeJS.Platform
+  readSystemProxy?: () => Promise<string>
+  fetchImpl?: typeof fetch
+  dispatcherFor?: typeof createProxyDispatcher
+}
+
+/** 一次挂载一个实例：插件出口 > 环境代理 > Windows 手动代理 > 直连。 */
+export function createChannelFetch(options: ChannelFetchOptions = {}): { fetch: typeof fetch; close: () => Promise<void> } {
+  const dispatchers = new Map<string, Dispatcher>()
+  let system: Promise<WindowsProxy | undefined> | undefined
+  let systemAt = 0
+  let closed = false
+  const fetchImpl: typeof fetch = (input, init) => (options.fetchImpl ?? globalThis.fetch)(input, init)
+  const fetcher: typeof fetch = async (input, init) => {
+    if (closed) throw new Error('渠道出网服务已停止')
+    const target = new URL(input instanceof Request ? input.url : String(input))
+    const signal = init?.signal ?? (input instanceof Request ? input.signal : undefined)
+    signal?.throwIfAborted()
+    let route = '直连'
+    try {
+      // 本机请求不自动加代理；保留调用方明确指定的 dispatcher。
+      if ((init as RequestInit & { dispatcher?: unknown })?.dispatcher !== undefined) {
+        route = '调用方指定代理'
+        return await fetchImpl(input, init)
+      }
+      if (loopback(target.hostname)) {
+        return await fetchImpl(input, init)
+      }
+      if (options.outlet?.active()) {
+        route = '插件出口代理'
+        // relay 不允许自动跳转绕过选定出口。
+        return await options.outlet.fetch(input, { ...init, redirect: 'error' })
+      }
+      const env = options.environment ?? process.env
+      const envValue = (name: string) => env[name.toLowerCase()] ?? env[name]
+      const proxy = (target.protocol === 'https:' ? envValue('HTTPS_PROXY') : envValue('HTTP_PROXY')) || envValue('ALL_PROXY')
+      let address: string | undefined
+      if (proxy) {
+        route = '环境代理'
+        if (!channelProxyBypassed(target, envValue('NO_PROXY') ?? '')) address = proxy
+      } else if ((options.platform ?? process.platform) === 'win32') {
+        if (!system || Date.now() - systemAt >= 30_000) {
+          systemAt = Date.now()
+          system = (options.readSystemProxy ?? readWindowsProxy)().then(parseWindowsProxy)
+        }
+        const config = await system
+        signal?.throwIfAborted()
+        if (closed) throw new Error('渠道出网服务已停止')
+        if (config) { address = windowsProxyFor(target, config); route = 'Windows 系统代理' }
+      }
+      if (!address) {
+        if (route !== '直连') route = '直连，代理例外或当前协议无代理'
+        return await fetchImpl(input, init)
+      }
+      // 环境代理允许省略 HTTP(S) 的默认端口；账号表单的解析器要求显式端口。
+      const proxyUrl = new URL(address.includes('://') ? address : `http://${address}`)
+      const authority = `${proxyUrl.hostname}:${proxyUrl.port || (proxyUrl.protocol === 'https:' ? '443' : proxyUrl.protocol.startsWith('socks') ? '1080' : '80')}`
+      const auth = proxyUrl.username ? `${proxyUrl.username}${proxyUrl.password ? `:${proxyUrl.password}` : ''}@` : ''
+      const parsed = normalizeProxy(`${proxyUrl.protocol}//${auth}${authority}`)
+      if (!parsed.ok) throw new Error('代理地址无效')
+      let dispatcher = dispatchers.get(parsed.proxy.url)
+      if (!dispatcher) {
+        // undici 8 的 handler 契约与 Node 22/24 内置 fetch 不同，使用官方兼容桥。
+        dispatcher = options.dispatcherFor ? options.dispatcherFor(parsed.proxy) : new Dispatcher1Wrapper(createProxyDispatcher(parsed.proxy))
+        dispatchers.set(parsed.proxy.url, dispatcher)
+      }
+      return await fetchImpl(input, { ...init, dispatcher } as RequestInit)
+    } catch (error) {
+      if (signal?.aborted) throw signal.reason
+      throw networkFailure(error, route)
+    }
+  }
+  return {
+    fetch: fetcher,
+    async close() {
+      closed = true
+      const all = [...dispatchers.values()]
+      dispatchers.clear()
+      await Promise.allSettled(all.map(dispatcher => dispatcher.destroy()))
+    },
+  }
+}

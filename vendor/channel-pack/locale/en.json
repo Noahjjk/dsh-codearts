@@ -1,1 +1,6 @@
-ewogICJtZXRhIjogewogICAgInRpdGxlIjogIkNoYW5uZWwgUGFjayIsCiAgICAiZGVzY3JpcHRpb24iOiAiU2lnbiBpbiBhbmQgbWFuYWdlIGFjY291bnRzIGFjcm9zcyBwcm92aWRlcnMg4oCUIExvYnN0ZXJBSSwgUW9kZXIsIFRSQUUgYW5kIENsaW5lIOKAlCB3aXRoIG11bHRpLWFjY291bnQgcG9vbHMsIHNpbGVudCBjcmVkZW50aWFsIHJlZnJlc2gsIHBlci1tb2RlbCBsaXN0IHRvZ2dsZXMsIGNyZWRpdCBiYWxhbmNlcyBhbmQgZGFpbHkgY2hlY2staW4uIgogIH0KfQo=
+{
+  "meta": {
+    "title": "Channel Pack",
+    "description": "Sign in and manage accounts across providers — LobsterAI, Qoder, TRAE and Cline — with multi-account pools, silent credential refresh, per-model list toggles, credit balances and daily check-in."
+  }
+}

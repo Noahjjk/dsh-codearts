@@ -1,1 +1,399 @@
-aW1wb3J0IHsgZGlyZWN0RmV0Y2ggfSBmcm9tICcuL2RpcmVjdC1mZXRjaC5qcycKaW1wb3J0IHsgZXhpc3RzU3luYywgbWtkaXJTeW5jLCByZWFkRmlsZVN5bmMsIHJlbmFtZVN5bmMsIHdyaXRlRmlsZVN5bmMgfSBmcm9tICdub2RlOmZzJwppbXBvcnQgeyBzaWduUmVxdWVzdEh1YXdlaSB9IGZyb20gJy4vc2lnbi5qcycKaW1wb3J0IHR5cGUgeyBDb2RlQXJ0c0NyZWRlbnRpYWwgfSBmcm9tICcuL3R5cGVzLmpzJwoKLyoqCiAqIG9wZW5ndyDnvZHlhbPphY3nva7nq6/ngrkg4oCUIOi/lOWbniBiZW5lZml077yI5YWN6LS56aKd5bqm77yJ5qih5Z6L5YiX6KGo77yIZ2xtLTUuMy1mbGFzaCDnrYnvvInjgIIKICog6YCG5ZCR6IeqIENvZGVBcnRzIEFnZW50IElERSBtaXRtcHJveHkg5oqT5YyF77yIMjAyNi0wOO+8ieOAggogKi8KZXhwb3J0IGNvbnN0IE9QRU5HV19HQVRFV0FZX0NPTkZJR19VUkwgPSAnaHR0cHM6Ly9vcGVuZ3cuZGV2ZWxvcGVyLmh1YXdlaWNsb3VkLmNvbS9hcGkvdjEvZ2F0ZXdheS9jb25maWcnCgovKioKICogc25hcC1hY2Nlc3Mg5YaF572u5qih5Z6L5YiX6KGo56uv54K5IOKAlCDov5Tlm57luLjop4TmqKHlnovvvIhHTE0tNS4y44CBb3BlbnBhbmd144CBZ2xtLTUuMi1zZnQtaGFybW9ueSDnrYnvvInjgIIKICog5ZON5bqU57uT5p6E77yaeyBjb3VudCwgYnVpbHRpbk1vZGVsczogW3sgbW9kZWxfaWQsIG1vZGVsX25hbWUsIC4uLiB9XSB944CCCiAqIOeUqCBBSy9TSyDnrb7lkI0gKyBBZ2VudC1UeXBlOiBQcm9tcHRDZW50ZXIgaGVhZGVy44CCCiAqIOabv+S7o+aXpyBTTkFQX1NUQVRJU1RJQ1NfVVJM77yIc3RhdGlzdGljcy9wbHVnaW4g5bey5LiN5YaN6L+U5ZueIG1vZGVsX21ldHJpY3PvvInjgIIKICovCmV4cG9ydCBjb25zdCBTTkFQX01PREVMX0JVSUxUSU5fVVJMID0gJ2h0dHBzOi8vc25hcC1hY2Nlc3MuY24tbm9ydGgtNC5teWh1YXdlaWNsb3VkLmNvbS92MS9tb2RlbC9idWlsdGluJwoKLyoqIOi/nOerr+WKqOaAgeaooeWei+WIl+ihqOe8k+WtmOaWh+S7tuWQje+8iH4vLmNhY2hlL2RldmVjby9jb2RlYXJ0c19tb2RlbHMuanNvbu+8ieOAgiAqLwpjb25zdCBDT0RFQVJUU19NT0RFTFNfQ0FDSEVfRklMRU5BTUUgPSAnY29kZWFydHNfbW9kZWxzLmpzb24nCgovKioKICogYmVuZWZpdO+8iOWFjei0uemineW6pu+8ieaooeWeiyBpZCDpm4blkIjnmoTnvJPlrZjmlofku7blkI0KICog77yIfi8uY2FjaGUvZGV2ZWNvL2NvZGVhcnRzX2JlbmVmaXRfbW9kZWxzLmpzb27vvInjgIIKICoKICog5LiO5qih5Z6L5YiX6KGo5YiG5byA57yT5a2Y77ya5Yik5a6aIGBtYWFzX3R5cGVgIOWPquWFs+W/gyBpZCDpm4blkIjvvIzkuJQgY2hhdCDor7fmsYLlnKjmr4/mrKEKICog562+5ZCN5YmN6YO96KaB5p+l5a6D77yM54us56uL5paH5Lu25Y+v6YG/5YWN6Kej5p6Q5pW05Lu95qih5Z6L5YWD5pWw5o2u44CCCiAqLwpjb25zdCBDT0RFQVJUU19CRU5FRklUX0NBQ0hFX0ZJTEVOQU1FID0gJ2NvZGVhcnRzX2JlbmVmaXRfbW9kZWxzLmpzb24nCgovKioKICog6L+c56uv5LiN5Y+v55So5pe255qEIGJlbmVmaXQg5qih5Z6L5YWc5bqV6ZuG5ZCI44CCCiAqCiAqICoq5Li65LuA5LmI6ZyA6KaB5a6DKirvvJpiZW5lZml0IOaooeWei+iwg+eUqOW/hemhu+W4piBgbWFhc190eXBlOiBiZW5lZml0YO+8iOWPguS4jgogKiBTREstSE1BQy1TSEEyNTYg562+5ZCN77yJ77yM5ZCm5YiZ5ZCO56uv6L+U5ZueCiAqIGBJbmZlckh1Yi4wMDIwMDIwMDkuNDA0IFRoZSBtb2RlbCBpcyBub3QgcmVnaXN0ZXJlZGDjgILor6Xpm4blkIjnmoTmnYPlqIHmnaXmupDmmK8KICogYG9wZW5ndyBnYXRld2F5L2NvbmZpZ2Ag55qEIGByZXN1bHQubW9kZWxzYO+8iOingSB7QGxpbmsgZmV0Y2hDb2RlQXJ0c1JlbW90ZU1vZGVsc33vvInvvIwKICog5L2G6aaW5qyh5ZCv5Yqo44CB5pyq55m75b2V5oiW6L+c56uv5ouJ5Y+W5aSx6LSl5pe25ou/5LiN5Yiw77yM5pWF5L+d55WZ5LiA5Lu95YWc5bqV44CCCiAqCiAqIOWunuivge+8iDIwMjYtMDktMjPvvIzlr7npvZAgZGV2ZWNvLWNvZGUtcnVzdCBmYjFiNGEy77yJ77yaCiAqIDEuIElERSBrZXJuZWwg5pel5b+X55qEIGBpbmZlcmh1Yi1wcm92aWRlciBbaGVhZGVyLWRlYnVnXSBmdWxsIGhlYWRlcnNgIOaYvuekugogKiAgICBgZGVlcHNlZWstdjQuMS1mbGFzaGAg55qE5a6e6ZmF5Ye656uZ6K+35rGC5bimIGAibWFhc190eXBlIjoiYmVuZWZpdCJg77ybCiAqIDIuIOmAkOS4quWvueeFp+S4pOS4querr+eCueeahOaooeWei++8mmBnYXRld2F5L2NvbmZpZ2Ag55qE5qih5Z6L77yIZ2xtLTUuMy1mbGFzaOOAgQogKiAgICBkZWVwc2Vlay12NC4xLWZsYXNoIOetie+8ieS4jeW4puivpeWktOS4gOW+iyA0MDQgbm90IHJlZ2lzdGVyZWTjgIHluKbkuIrljbPmiJDlip/vvJsKICogICAg6ICMIGAvdjEvbW9kZWwvYnVpbHRpbmAg55qE5qih5Z6L77yIR0xNLTUuMiDnrYnvvInluKbkuIrlj43ogIwgYHVuc3VwcG9ydGVkIG1vZGVsYOOAggogKgogKiDimqDvuI8gYGRlZXBzZWVrLXY0LWZsYXNoYCAvIGBkZWVwc2Vlay12NC1wcm9g77yI5peg5pel5pyf5ZCO57yA77yJKirkuI3lnKgqKuatpOmbhuWQiO+8mgogKiDlroPku6zmmK/lkI7nq6/lj6blpJbms6jlhoznmoTpnZ4gYmVuZWZpdCDmqKHlnovvvIzluKbkuIogbWFhc190eXBlIOS8muaKpSB1bnN1cHBvcnRlZCBtb2RlbOOAggogKiDlsKTlhbbms6jmhI8gZ2F0ZXdheS9jb25maWcg6L+U5Zue55qE5piv5a6D5Lus55qEKirluKbml6XmnJ/lkI7nvIAqKuW9ouaAgQogKiDvvIhgZGVlcHNlZWstdjQtZmxhc2gtMDczMWDvvInvvIzlvZLkuIDljJblkI7okL3liLDov5nkuKTkuKogaWQg4oCU4oCUIOe7neS4jeiDvei/nuW4puagh+aIkCBiZW5lZml044CCCiAqLwpleHBvcnQgY29uc3QgQ09ERUFSVFNfQkVORUZJVF9GQUxMQkFDSzogcmVhZG9ubHkgc3RyaW5nW10gPSBbXQoKLyoqIOWKqOaAgeaooeWei+aLieWPlui2heaXtu+8iG1z77yJ44CCICovCmNvbnN0IEZFVENIX1RJTUVPVVRfTVMgPSAxMF8wMDAKCi8qKiDlrprml7bliLfmlrDov5znq6/mqKHlnovliJfooajnmoTpl7TpmpTvvIgyIOWwj+aXtu+8ieOAgiAqLwpleHBvcnQgY29uc3QgTU9ERUxfUkVGUkVTSF9JTlRFUlZBTF9NUyA9IDIgKiAzXzYwMF8wMDAKCmV4cG9ydCBpbnRlcmZhY2UgUmVtb3RlTW9kZWwgewogIGlkOiBzdHJpbmcKICBuYW1lOiBzdHJpbmcKICBjb250ZXh0V2luZG93PzogbnVtYmVyCn0KCi8qKiDmqKHlnZfnuqflhoXlrZjnvJPlrZjvvJrov5znq6/mi4nlj5bmiJbno4Hnm5jliqDovb3lkI7loavlhYXvvJthdmFpbGFibGVDb2RlQXJ0c01vZGVscyDkvJjlhYjor7vlj5bjgIIgKi8KbGV0IG1lbW9yeUNhY2hlOiBSZW1vdGVNb2RlbFtdIHwgdW5kZWZpbmVkCgovKiogYmVuZWZpdCDmqKHlnosgaWQg6ZuG5ZCI55qE5YaF5a2Y57yT5a2Y77ya6L+c56uv5ouJ5Y+W5oiW56OB55uY5Yqg6L295ZCO5aGr5YWF44CCICovCmxldCBiZW5lZml0TWVtb3J5Q2FjaGU6IHN0cmluZ1tdIHwgdW5kZWZpbmVkCgovKioKICog5Y675o6J5qih5Z6LIGlkIOacq+WwvueahOaXpeacn+eJiOacrOWQjue8gO+8mmRlZXBzZWVrLXY0LWZsYXNoLTA3MzEg4oaSIGRlZXBzZWVrLXY0LWZsYXNo44CCCiAqIOi/nOerryBnYXRld2F5L2NvbmZpZyDov5Tlm57luKbml6XmnJ/lkI7nvIDnmoQgbW9kZWxfaWTvvIgtMDczMSA9IDfmnIgzMeaXpeeJiOacrO+8ie+8jAogKiDkvYbml6nmnJ/pnZ4gYmVuZWZpdCDpgJrpgZPlj6rorqTml6DlkI7nvIAgaWTjgIIKICog5LuF55So5LqOIGdhdGV3YXkvY29uZmln77ybYC92MS9tb2RlbC9idWlsdGluYCDov5Tlm57nmoQgYGRlZXBzZWVrLXY0LjEtZmxhc2gtMTAxN2AKICog562J5bim5pel5pyf5ZCO57yAIGlkIOWcqOWQjuerr+aYr+eLrOeri+azqOWGjOaooeWei++8iOS4juaXoOWQjue8gOeJiOW5tuWtmO+8ie+8jOS4jeWPr+aIquaWreOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIG5vcm1hbGl6ZU1vZGVsSWQoaWQ6IHN0cmluZyk6IHN0cmluZyB7CiAgaWYgKGlkLmxlbmd0aCA+IDUpIHsKICAgIGNvbnN0IHN1ZmZpeCA9IGlkLnNsaWNlKC01KQogICAgaWYgKHN1ZmZpeC5zdGFydHNXaXRoKCctJykgJiYgL15cZHs0fSQvLnRlc3Qoc3VmZml4LnNsaWNlKDEpKSkgewogICAgICByZXR1cm4gaWQuc2xpY2UoMCwgLTUpCiAgICB9CiAgfQogIHJldHVybiBpZAp9CgpmdW5jdGlvbiBwYXJzZU1vZGVsSW5mbygKICBtOiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPiwKICBzZWVuOiBTZXQ8c3RyaW5nPiwKICBrZWVwRGF0ZVN1ZmZpeCA9IGZhbHNlLAopOiBSZW1vdGVNb2RlbCB8IHVuZGVmaW5lZCB7CiAgaWYgKG1bJ2VuYWJsZSddID09PSBmYWxzZSB8fCBtWydkaXNwbGF5X2VuYWJsZWQnXSA9PT0gZmFsc2UpIHJldHVybiB1bmRlZmluZWQKICBjb25zdCByYXdJZCA9IG1bJ21vZGVsX2lkJ10KICBpZiAodHlwZW9mIHJhd0lkICE9PSAnc3RyaW5nJyB8fCByYXdJZC5sZW5ndGggPT09IDApIHJldHVybiB1bmRlZmluZWQKICBjb25zdCBpZCA9IGtlZXBEYXRlU3VmZml4ID8gcmF3SWQgOiBub3JtYWxpemVNb2RlbElkKHJhd0lkKQogIC8vIOi/h+a7pOinhuinie+8iFZM77yJ5aSa5qih5oCB5qih5Z6LCiAgLy8gaWQg5ZCrIC1WTC0g5oiW5LulIC1WTCDnu5PlsL7vvIjlpoIgUXdlbjMtVkwtMjM1Qu+8ie+8jOS4iuS4i+aWh+Wwj+OAgeS4jeaUr+aMgeW3peWFt+iwg+eUqO+8jAogIC8vIOS4jemAguWQiOW9kyBhZ2VudCDkuLvmqKHlnovvvIzku47liJfooajpmpDol4/vvJvlj6rpgJrov4cgYW5hbHl6ZUltYWdlIOetieW3peWFt+mXtOaOpeiwg+eUqOOAggogIGlmIChpZC5pbmNsdWRlcygnLVZMLScpIHx8IGlkLmVuZHNXaXRoKCctVkwnKSkgcmV0dXJuIHVuZGVmaW5lZAogIGNvbnN0IHJhd05hbWUgPSBtWydtb2RlbF9uYW1lJ10KICBjb25zdCBuYW1lID0gdHlwZW9mIHJhd05hbWUgPT09ICdzdHJpbmcnICYmIHJhd05hbWUubGVuZ3RoID4gMAogICAgPyAoa2VlcERhdGVTdWZmaXggPyByYXdOYW1lIDogbm9ybWFsaXplTW9kZWxJZChyYXdOYW1lKSkKICAgIDogaWQKICBpZiAoc2Vlbi5oYXMoaWQpKSByZXR1cm4gdW5kZWZpbmVkCiAgc2Vlbi5hZGQoaWQpCiAgY29uc3QgcmF3Q3cgPSBtWydjb250ZXh0X3dpbmRvdyddCiAgY29uc3QgY29udGV4dFdpbmRvdyA9IHR5cGVvZiByYXdDdyA9PT0gJ251bWJlcicgJiYgTnVtYmVyLmlzRmluaXRlKHJhd0N3KSAmJiByYXdDdyA+IDAKICAgID8gcmF3Q3cKICAgIDogdW5kZWZpbmVkCiAgcmV0dXJuIGNvbnRleHRXaW5kb3cgIT09IHVuZGVmaW5lZCA/IHsgaWQsIG5hbWUsIGNvbnRleHRXaW5kb3cgfSA6IHsgaWQsIG5hbWUgfQp9CgovKiog5LuOIEpTT04g5ZON5bqU5Lit5rK/6Lev5b6E5oyH6ZKI5Y+W5pWw57uE44CCICovCmZ1bmN0aW9uIGV4dHJhY3RKc29uQXJyYXkodGV4dDogc3RyaW5nLCBwYXRoOiBzdHJpbmdbXSk6IHVua25vd25bXSB8IHVuZGVmaW5lZCB7CiAgdHJ5IHsKICAgIGxldCB2YWx1ZTogdW5rbm93biA9IEpTT04ucGFyc2UodGV4dCkKICAgIGZvciAoY29uc3Qga2V5IG9mIHBhdGgpIHsKICAgICAgaWYgKHR5cGVvZiB2YWx1ZSAhPT0gJ29iamVjdCcgfHwgdmFsdWUgPT09IG51bGwpIHJldHVybiB1bmRlZmluZWQKICAgICAgdmFsdWUgPSAodmFsdWUgYXMgUmVjb3JkPHN0cmluZywgdW5rbm93bj4pW2tleV0KICAgIH0KICAgIHJldHVybiBBcnJheS5pc0FycmF5KHZhbHVlKSA/IHZhbHVlIDogdW5kZWZpbmVkCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gdW5kZWZpbmVkCiAgfQp9CgovKioKICog562+5ZCNIEdFVCDor7fmsYLov5znq6/nq6/ngrnlubbor7vlj5bmlofmnKzvvJvnvZHnu5zlpLHotKXmiJbpnZ4gMjAwIOaXtui/lOWbniB1bmRlZmluZWQKICog77yI5LiN6Zi75pat6LCD55So5pa577yJ44CCCiAqLwphc3luYyBmdW5jdGlvbiBmZXRjaFNpZ25lZEdldCgKICBmZXRjaGVyOiB0eXBlb2YgZmV0Y2gsCiAgdXJsOiBzdHJpbmcsCiAgYWs6IHN0cmluZywKICBzazogc3RyaW5nLAogIHN0OiBzdHJpbmcsCiAgLyoqIOetvuWQjeWQjui/veWKoOeahOWktO+8iOS4jeWPguS4jiBTREstSE1BQy1TSEEyNTYg562+5ZCN6K6h566X77yJ44CCICovCiAgZXh0cmFVbnNpZ25lZEhlYWRlcnM/OiBSZWFkb25seTxSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+PiwKKTogUHJvbWlzZTxzdHJpbmcgfCB1bmRlZmluZWQ+IHsKICBjb25zdCBzaWduZWQgPSBhd2FpdCBzaWduUmVxdWVzdEh1YXdlaShhaywgc2ssIHN0LCAnR0VUJywgdXJsLCBuZXcgVWludDhBcnJheSgpKQogIGNvbnN0IGhlYWRlcnMgPSBuZXcgSGVhZGVycygpCiAgc2lnbmVkLmZvckVhY2goKHYsIGspID0+IHsKICAgIGlmIChrICE9PSAnaG9zdCcpIGhlYWRlcnMuc2V0KGssIHYpCiAgfSkKICBpZiAoZXh0cmFVbnNpZ25lZEhlYWRlcnMgIT09IHVuZGVmaW5lZCkgewogICAgZm9yIChjb25zdCBbaywgdl0gb2YgT2JqZWN0LmVudHJpZXMoZXh0cmFVbnNpZ25lZEhlYWRlcnMpKSBoZWFkZXJzLnNldChrLCB2KQogIH0KICB0cnkgewogICAgY29uc3QgcmVzcG9uc2UgPSBhd2FpdCBmZXRjaGVyKHVybCwgewogICAgICBtZXRob2Q6ICdHRVQnLAogICAgICBoZWFkZXJzLAogICAgICBzaWduYWw6IEFib3J0U2lnbmFsLnRpbWVvdXQoRkVUQ0hfVElNRU9VVF9NUyksCiAgICB9KQogICAgaWYgKCFyZXNwb25zZS5vaykgcmV0dXJuIHVuZGVmaW5lZAogICAgcmV0dXJuIGF3YWl0IHJlc3BvbnNlLnRleHQoKQogIH0gY2F0Y2ggewogICAgcmV0dXJuIHVuZGVmaW5lZAogIH0KfQoKLyoqCiAqIOS7juS4pOS4qui/nOerr+err+eCueaLieWPluaooeWei+WIl+ihqOW5tuWQiOW5tuWOu+mHje+8mgogKiAxLiBvcGVuZ3cgZ2F0ZXdheS9jb25maWcg4oaSIHJlc3VsdC5tb2RlbHPvvIhiZW5lZml0IOaooeWei++8iQogKiAyLiBzbmFwLWFjY2VzcyAvdjEvbW9kZWwvYnVpbHRpbiDihpIgYnVpbHRpbk1vZGVsc++8iOW4uOinhOaooeWei++8iQogKiDlpLHotKXmiJbnqbrlh63mja7ml7bov5Tlm57nqbrmlbDnu4TvvIjkuI3pmLvmlq3vvInjgIIKICoKICog5ZCM5pe25oqKIGdhdGV3YXkvY29uZmlnIOS4i+WPkeeahCBiZW5lZml0IOaooeWeiyBpZCDpm4blkIjlhpnlhaXni6znq4vnvJPlrZgKICog77yI6KeBIHtAbGluayBzYXZlQmVuZWZpdENhY2hlfe+8ie+8jOS+myBjaGF0IOivt+axguWIpOWumuaYr+WQpuW4piBgbWFhc190eXBlOiBiZW5lZml0YOOAggogKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGZldGNoQ29kZUFydHNSZW1vdGVNb2RlbHMoCiAgY3JlZGVudGlhbDogQ29kZUFydHNDcmVkZW50aWFsLAogIGZldGNoZXI6IHR5cGVvZiBmZXRjaCA9IGRpcmVjdEZldGNoLAopOiBQcm9taXNlPFJlbW90ZU1vZGVsW10+IHsKICBjb25zdCB7IGFjY2Vzc19rZXlfaWQ6IGFrLCBzZWNyZXRfYWNjZXNzX2tleTogc2ssIHNlY3VyaXR5X3Rva2VuOiBzdCB9ID0gY3JlZGVudGlhbAogIGlmICghYWsgfHwgIXNrKSByZXR1cm4gW10KCiAgY29uc3QgbW9kZWxzOiBSZW1vdGVNb2RlbFtdID0gW10KICBjb25zdCBzZWVuID0gbmV3IFNldDxzdHJpbmc+KCkKICAvLyDmnaXoh6ogZ2F0ZXdheS9jb25maWcg55qEIGJlbmVmaXQg5qih5Z6LIGlkIOKAlOKAlCDosIPnlKjml7blv4XpobvluKYgbWFhc190eXBlOiBiZW5lZml044CCCiAgLy8KICAvLyDimqDvuI8g5Y+q6K6w5b2VKirmnKrooqvljrvmjonml6XmnJ/lkI7nvIAqKueahCBpZO+8iOWNsyBjaGF0IOivt+axguecn+ato+WPkeWHuueahOmCo+S4qiBpZO+8ieOAggogIC8vIOWOn+WboO+8mm5vcm1hbGl6ZU1vZGVsSWQg5Lya5oqKIGdhdGV3YXkg55qEIGBkZWVwc2Vlay12NC1mbGFzaC0wNzMxYCDmlLnlhpnmiJAKICAvLyBgZGVlcHNlZWstdjQtZmxhc2hg77yM6ICM5Lik6ICF5Zyo5ZCO56uv5pivKirkuI3lkIzmqKHlnosqKuOAgWJlbmVmaXQg5bGe5oCn55u45Y+NCiAgLy8g77yI5a6e5rWL77yaYC0wNzMxYCDkuI3luKYgbWFhc190eXBlIOKGkiA0MDTvvJvml6DlkI7nvIDnmoTkuI3luKYg4oaSIOaIkOWKn+OAgeW4puS4iiDihpIKICAvLyBgdW5zdXBwb3J0ZWQgbW9kZWxg77yJ44CC6K6w5b2V6KKr5pS55YaZ6L+H55qEIGlkIOS8muaKiuaXoOWQjue8gOaooeWei+mUmeivr+agh+iusOS4ugogIC8vIGJlbmVmaXTvvIzlr7zoh7TlroPlj43ogIzosIPnlKjlpLHotKXjgILml6LnhLbor6UgaWQg5oiR5Lus5qC55pys5LiN5Y+R6YCB77yM5a6D5Lmf5bCx5peg5LuOCiAgLy8g5Yaz5a6a5oiR5Lus5Y+R6YCB55qEIGlkIOeahCBiZW5lZml0IOWxnuaAp+OAggogIGNvbnN0IGJlbmVmaXRJZHM6IHN0cmluZ1tdID0gW10KCiAgbGV0IGdhdGV3YXlRdWVyaWVkID0gZmFsc2UKICAvLyAxLiBvcGVuZ3cgZ2F0ZXdheS9jb25maWcg4oCUIGJlbmVmaXQg5qih5Z6L77yIZ2xtLTUuMy1mbGFzaCDnrYnvvIkKICBjb25zdCBnYXRld2F5VGV4dCA9IGF3YWl0IGZldGNoU2lnbmVkR2V0KGZldGNoZXIsIE9QRU5HV19HQVRFV0FZX0NPTkZJR19VUkwsIGFrLCBzaywgc3QpCiAgaWYgKGdhdGV3YXlUZXh0ICE9PSB1bmRlZmluZWQpIHsKICAgIGdhdGV3YXlRdWVyaWVkID0gdHJ1ZQogICAgY29uc3QgYXJyID0gZXh0cmFjdEpzb25BcnJheShnYXRld2F5VGV4dCwgWydyZXN1bHQnLCAnbW9kZWxzJ10pCiAgICBpZiAoYXJyICE9PSB1bmRlZmluZWQpIHsKICAgICAgZm9yIChjb25zdCBpdGVtIG9mIGFycikgewogICAgICAgIGlmICh0eXBlb2YgaXRlbSA9PT0gJ29iamVjdCcgJiYgaXRlbSAhPT0gbnVsbCkgewogICAgICAgICAgY29uc3QgZW50cnkgPSBpdGVtIGFzIFJlY29yZDxzdHJpbmcsIHVua25vd24+CiAgICAgICAgICBjb25zdCByYXdJZCA9IHR5cGVvZiBlbnRyeVsnbW9kZWxfaWQnXSA9PT0gJ3N0cmluZycgPyBlbnRyeVsnbW9kZWxfaWQnXSA6ICcnCiAgICAgICAgICBjb25zdCBtaSA9IHBhcnNlTW9kZWxJbmZvKGVudHJ5LCBzZWVuKQogICAgICAgICAgaWYgKG1pKSB7CiAgICAgICAgICAgIC8vIOS7heW9k+W9kuS4gOWMluacquaUueWGmSBpZCDml7bmiY3orrDkuLogYmVuZWZpdO+8iOingeS4iuaWueivtOaYju+8iQogICAgICAgICAgICBpZiAocmF3SWQubGVuZ3RoID4gMCAmJiBub3JtYWxpemVNb2RlbElkKHJhd0lkKSA9PT0gcmF3SWQpIGJlbmVmaXRJZHMucHVzaChtaS5pZCkKICAgICAgICAgICAgbW9kZWxzLnB1c2gobWkpCiAgICAgICAgICB9CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgfQoKICAvLyAyLiBzbmFwLWFjY2VzcyAvdjEvbW9kZWwvYnVpbHRpbiDigJQg5bi46KeE5qih5Z6L77yIR0xNLTUuMuOAgW9wZW5wYW5ndeOAgWdsbS01LjItc2Z0LWhhcm1vbnkg562J77yJCiAgLy8gICAgQWdlbnQtVHlwZTogUHJvbXB0Q2VudGVyICsgWC1MYW5ndWFnZTogemgtY27vvIjkuI3lj4LkuI7nrb7lkI3vvInjgIIKICAvLyAgICDmm7/ku6Pml6cgc3RhdGlzdGljcy9wbHVnaW7vvIjlt7LkuI3lho3ov5Tlm54gbW9kZWxfbWV0cmljc++8ieOAggogIGNvbnN0IHNuYXBUZXh0ID0gYXdhaXQgZmV0Y2hTaWduZWRHZXQoZmV0Y2hlciwgU05BUF9NT0RFTF9CVUlMVElOX1VSTCwgYWssIHNrLCBzdCwgewogICAgJ0NvbnRlbnQtVHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJywKICAgICdBZ2VudC1UeXBlJzogJ1Byb21wdENlbnRlcicsCiAgICAnWC1MYW5ndWFnZSc6ICd6aC1jbicsCiAgfSkKICBpZiAoc25hcFRleHQgIT09IHVuZGVmaW5lZCkgewogICAgY29uc3QgYXJyID0gZXh0cmFjdEpzb25BcnJheShzbmFwVGV4dCwgWydidWlsdGluTW9kZWxzJ10pCiAgICBpZiAoYXJyICE9PSB1bmRlZmluZWQpIHsKICAgICAgZm9yIChjb25zdCBpdGVtIG9mIGFycikgewogICAgICAgIGlmICh0eXBlb2YgaXRlbSA9PT0gJ29iamVjdCcgJiYgaXRlbSAhPT0gbnVsbCkgewogICAgICAgICAgY29uc3QgbWkgPSBwYXJzZU1vZGVsSW5mbyhpdGVtIGFzIFJlY29yZDxzdHJpbmcsIHVua25vd24+LCBzZWVuLCB0cnVlKQogICAgICAgICAgaWYgKG1pKSBtb2RlbHMucHVzaChtaSkKICAgICAgICB9CiAgICAgIH0KICAgIH0KICB9CgogIC8vIOaMgeS5heWMliBiZW5lZml0IOmbhuWQiO+8mmNoYXQg6K+35rGC562+5ZCN5pe25o2u5q2k5Yaz5a6a5piv5ZCm5bimIG1hYXNfdHlwZeOAggogIC8vIOS7heWcqOe9keWFs+err+eCueato+W4uOWTjeW6lOaXtuabtOaWsO+8iOaciSBiZW5lZml0IOWGmeWFpeWIl+ihqO+8jOaXoCBiZW5lZml0IC8gNDAwMCDliJnlhpnlhaXnqbrliJfooajvvInvvIwKICAvLyDpgb/lhY3nvZHlhbPkuLTml7bnvZHnu5zmlYXpmpzmiornjrDmnInlj6/nlKjnvJPlrZjlhrLmjonjgIIKICBpZiAoZ2F0ZXdheVF1ZXJpZWQpIHsKICAgIHNldEJlbmVmaXRNZW1vcnlDYWNoZShiZW5lZml0SWRzKQogICAgc2F2ZUJlbmVmaXRDYWNoZShiZW5lZml0SWRzKQogIH0KCiAgcmV0dXJuIG1vZGVscwp9CgovKioKICog57yT5a2Y55uu5b2V77ya6buY6K6kIGB+Ly5jYWNoZS9kZXZlY29g77yM5Y+v55SoIGBEU0hfQ09ERUFSVFNfQ0FDSEVfRElSYCDopobnm5YKICog77yI5Y2V5rWL5YCf5q2k6ZqU56a777yM6YG/5YWN5rGh5p+T55yf5a6e55So5oi357yT5a2Y77yJ44CCCiAqLwpmdW5jdGlvbiBjYWNoZURpcigpOiBzdHJpbmcgfCB1bmRlZmluZWQgewogIGNvbnN0IG92ZXJyaWRlID0gcHJvY2Vzcy5lbnYuRFNIX0NPREVBUlRTX0NBQ0hFX0RJUgogIGlmIChvdmVycmlkZSAhPT0gdW5kZWZpbmVkICYmIG92ZXJyaWRlLmxlbmd0aCA+IDApIHJldHVybiBvdmVycmlkZQogIGNvbnN0IGhvbWUgPSBwcm9jZXNzLmVudi5VU0VSUFJPRklMRSA/PyBwcm9jZXNzLmVudi5IT01FCiAgaWYgKCFob21lKSByZXR1cm4gdW5kZWZpbmVkCiAgcmV0dXJuIGAke2hvbWV9Ly5jYWNoZS9kZXZlY29gCn0KCi8qKiDliqjmgIHmqKHlnovliJfooajnvJPlrZjot6/lvoTvvJp+Ly5jYWNoZS9kZXZlY28vY29kZWFydHNfbW9kZWxzLmpzb27jgIIgKi8KZnVuY3Rpb24gbW9kZWxzQ2FjaGVQYXRoKCk6IHN0cmluZyB8IHVuZGVmaW5lZCB7CiAgY29uc3QgZGlyID0gY2FjaGVEaXIoKQogIHJldHVybiBkaXIgPT09IHVuZGVmaW5lZCA/IHVuZGVmaW5lZCA6IGAke2Rpcn0vJHtDT0RFQVJUU19NT0RFTFNfQ0FDSEVfRklMRU5BTUV9YAp9CgovKiogYmVuZWZpdCDmqKHlnovpm4blkIjnvJPlrZjot6/lvoTvvJp+Ly5jYWNoZS9kZXZlY28vY29kZWFydHNfYmVuZWZpdF9tb2RlbHMuanNvbuOAgiAqLwpmdW5jdGlvbiBiZW5lZml0Q2FjaGVQYXRoKCk6IHN0cmluZyB8IHVuZGVmaW5lZCB7CiAgY29uc3QgZGlyID0gY2FjaGVEaXIoKQogIHJldHVybiBkaXIgPT09IHVuZGVmaW5lZCA/IHVuZGVmaW5lZCA6IGAke2Rpcn0vJHtDT0RFQVJUU19CRU5FRklUX0NBQ0hFX0ZJTEVOQU1FfWAKfQoKLyoqCiAqIOS/neWtmOWKqOaAgeaooeWei+WIl+ihqOWIsOe8k+WtmOaWh+S7tu+8iOWOn+WtkOWGmeWFpSB0bXArcmVuYW1l77yJ44CCCiAqCiAqIOKaoO+4jyDlv4XpobvnlKgqKumhtuWxgumdmeaAgeWvvOWFpSoq55qEIGBub2RlOmZzYO+8iOingeaWh+S7tuWktO+8ie+8jCoq5LiN6IO9KirnlKgKICogYHJlcXVpcmUoJ25vZGU6ZnMnKWDvvJrmnKzljIXmmK8gRVNN77yIcGFja2FnZS5qc29uIGAidHlwZSI6ICJtb2R1bGUiYO+8ie+8jAogKiBgcmVxdWlyZWAg5ZyoIEVTTSDkuIvmnKrlrprkuYnvvIzosIPnlKjkvJrmipsgUmVmZXJlbmNlRXJyb3Ig4oCU4oCUIOiiq+S4i+mdoueahCBjYXRjaAogKiDpnZnpu5jlkJ7mjonvvIzooajnjrDkuLrjgIzlhpnlhaUv6K+75Y+W5rC46L+c5peg5pWI44CN44CC55yf5a6e57y66Zm377yIMjAyNi0wOS0yM++8ie+8muejgeebmOe8k+WtmAogKiDnmoTor7vlj5bot6/lvoTmm77lm6AgYHJlcXVpcmVgIOaBkui/lOWbniB1bmRlZmluZWTvvIzkuo7mmK/mqKHlnovliJfooajkuI4gYmVuZWZpdCDpm4blkIgKICog5q+P5qyh6YO96KaB5Zue6YCA6Z2Z5oCB5YWc5bqV44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gc2F2ZU1vZGVsc0NhY2hlKG1vZGVsczogUmVtb3RlTW9kZWxbXSk6IHZvaWQgewogIGNvbnN0IHBhdGggPSBtb2RlbHNDYWNoZVBhdGgoKQogIGlmICghcGF0aCkgcmV0dXJuCiAgY29uc3QgZGlyID0gcGF0aC5zbGljZSgwLCBwYXRoLmxhc3RJbmRleE9mKCcvJykpCiAgdHJ5IHsKICAgIG1rZGlyU3luYyhkaXIsIHsgcmVjdXJzaXZlOiB0cnVlIH0pCiAgICBjb25zdCB0bXAgPSBwYXRoICsgJy50bXAnCiAgICB3cml0ZUZpbGVTeW5jKHRtcCwgSlNPTi5zdHJpbmdpZnkobW9kZWxzKSwgJ3V0Zi04JykKICAgIHJlbmFtZVN5bmModG1wLCBwYXRoKQogIH0gY2F0Y2ggewogICAgLy8g5YaZ5YWl5aSx6LSl6Z2Z6buY5b+955WlCiAgfQp9CgovKiog5Yqg6L2957yT5a2Y5paH5Lu25Lit55qE5Yqo5oCB5qih5Z6L5YiX6KGoOyDmlofku7bkuI3lrZjlnKjmiJbop6PmnpDlpLHotKXml7bov5Tlm54gdW5kZWZpbmVk44CCICovCmV4cG9ydCBmdW5jdGlvbiBsb2FkTW9kZWxzQ2FjaGUoKTogUmVtb3RlTW9kZWxbXSB8IHVuZGVmaW5lZCB7CiAgY29uc3QgcGF0aCA9IG1vZGVsc0NhY2hlUGF0aCgpCiAgaWYgKCFwYXRoKSByZXR1cm4gdW5kZWZpbmVkCiAgdHJ5IHsKICAgIGlmICghZXhpc3RzU3luYyhwYXRoKSkgcmV0dXJuIHVuZGVmaW5lZAogICAgY29uc3QgdGV4dCA9IHJlYWRGaWxlU3luYyhwYXRoLCAndXRmLTgnKQogICAgY29uc3QgbW9kZWxzOiBSZW1vdGVNb2RlbFtdID0gSlNPTi5wYXJzZSh0ZXh0KQogICAgcmV0dXJuIEFycmF5LmlzQXJyYXkobW9kZWxzKSAmJiBtb2RlbHMubGVuZ3RoID4gMCA/IG1vZGVscyA6IHVuZGVmaW5lZAogIH0gY2F0Y2ggewogICAgcmV0dXJuIHVuZGVmaW5lZAogIH0KfQoKLyoqCiAqIOWPluWHuuWPr+eUqOaooeWei+WIl+ihqO+8jOS8mOWFiOe6p++8muWGheWtmOe8k+WtmCDihpIg56OB55uY57yT5a2YIOKGkiDnqbrjgIIKICog55SxIGFkYXB0ZXIg55qEIGxpc3RNb2RlbHMg6LCD55So77yb5peg6L+c56uv5qih5Z6L5pe25LuN5Zue6YCA5YiwIGFkYXB0ZXIg55qE6Z2Z5oCB6buY6K6k5YiX6KGo44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gYXZhaWxhYmxlQ29kZUFydHNNb2RlbHMoKTogUmVtb3RlTW9kZWxbXSB8IHVuZGVmaW5lZCB7CiAgaWYgKG1lbW9yeUNhY2hlICE9PSB1bmRlZmluZWQpIHJldHVybiBtZW1vcnlDYWNoZQogIGNvbnN0IGRpc2sgPSBsb2FkTW9kZWxzQ2FjaGUoKQogIGlmIChkaXNrICE9PSB1bmRlZmluZWQpIHsKICAgIG1lbW9yeUNhY2hlID0gZGlzawogICAgcmV0dXJuIGRpc2sKICB9CiAgcmV0dXJuIHVuZGVmaW5lZAp9CgovKiog6K6+572u5YaF5a2Y57yT5a2Y77yI55SxIHNlcnZpY2Ug5ouJ5Y+W5oiQ5Yqf5ZCO6LCD55So77yJ44CCICovCmV4cG9ydCBmdW5jdGlvbiBzZXRNZW1vcnlDYWNoZShtb2RlbHM6IFJlbW90ZU1vZGVsW10gfCB1bmRlZmluZWQpOiB2b2lkIHsKICBtZW1vcnlDYWNoZSA9IG1vZGVscwp9CgovKioKICog5L+d5a2YIGJlbmVmaXQg5qih5Z6LIGlkIOmbhuWQiOWIsOe8k+WtmOaWh+S7tu+8iOWOn+WtkOWGmeWFpSB0bXArcmVuYW1l77yJ44CCCiAqIOaWh+S7tuS4jeWtmOWcqOaIluWGmeWFpeWksei0peaXtumdmem7mOW/veeVpSDigJTigJQg5Yik5a6a5Lya5Zue6YCA5Yiw6Z2Z5oCB5YWc5bqV6ZuG5ZCI44CCCiAqCiAqIOWQjOatpeWGmeWFpe+8iOS4jiB7QGxpbmsgbG9hZEJlbmVmaXRDYWNoZX0g5LiA6Ie077yJ77yaY2hhdCDor7fmsYLnrb7lkI3liY3opoHor7vlroPvvIwKICog5byC5q2l5YaZ5YWl5Lya6K6p44CM5Yia5ouJ5Y+W5a6M5bCx5Y+R5raI5oGv44CN55qE56qX5Y+j5pyf5YaF6K+75Yiw5pen5YC8L+epuuWAvOOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIHNhdmVCZW5lZml0Q2FjaGUoaWRzOiByZWFkb25seSBzdHJpbmdbXSk6IHZvaWQgewogIGNvbnN0IHBhdGggPSBiZW5lZml0Q2FjaGVQYXRoKCkKICBpZiAoIXBhdGgpIHJldHVybgogIGNvbnN0IGRpciA9IHBhdGguc2xpY2UoMCwgcGF0aC5sYXN0SW5kZXhPZignLycpKQogIHRyeSB7CiAgICBta2RpclN5bmMoZGlyLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KQogICAgY29uc3QgdG1wID0gcGF0aCArICcudG1wJwogICAgd3JpdGVGaWxlU3luYyh0bXAsIEpTT04uc3RyaW5naWZ5KGlkcyksICd1dGYtOCcpCiAgICByZW5hbWVTeW5jKHRtcCwgcGF0aCkKICB9IGNhdGNoIHsKICAgIC8vIOWGmeWFpeWksei0pemdmem7mOW/veeVpQogIH0KfQoKLyoqIOWKoOi9vee8k+WtmOaWh+S7tuS4reeahCBiZW5lZml0IOaooeWeiyBpZCDpm4blkIjvvJvmlofku7bkuI3lrZjlnKjmiJbop6PmnpDlpLHotKXml7bov5Tlm54gdW5kZWZpbmVk44CCICovCmV4cG9ydCBmdW5jdGlvbiBsb2FkQmVuZWZpdENhY2hlKCk6IHN0cmluZ1tdIHwgdW5kZWZpbmVkIHsKICBjb25zdCBwYXRoID0gYmVuZWZpdENhY2hlUGF0aCgpCiAgaWYgKCFwYXRoKSByZXR1cm4gdW5kZWZpbmVkCiAgdHJ5IHsKICAgIGlmICghZXhpc3RzU3luYyhwYXRoKSkgcmV0dXJuIHVuZGVmaW5lZAogICAgY29uc3QgdGV4dCA9IHJlYWRGaWxlU3luYyhwYXRoLCAndXRmLTgnKQogICAgY29uc3QgaWRzOiB1bmtub3duID0gSlNPTi5wYXJzZSh0ZXh0KQogICAgaWYgKCFBcnJheS5pc0FycmF5KGlkcykgfHwgaWRzLmxlbmd0aCA9PT0gMCkgcmV0dXJuIHVuZGVmaW5lZAogICAgcmV0dXJuIGlkcy5maWx0ZXIoKGlkKTogaWQgaXMgc3RyaW5nID0+IHR5cGVvZiBpZCA9PT0gJ3N0cmluZycpCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gdW5kZWZpbmVkCiAgfQp9CgovKiog6K6+572uIGJlbmVmaXQg6ZuG5ZCI5YaF5a2Y57yT5a2Y77yI55Sx6L+c56uv5ouJ5Y+W5oiQ5Yqf5ZCO6LCD55So77ybdW5kZWZpbmVkIOihqOekuua4hemZpO+8ieOAgiAqLwpleHBvcnQgZnVuY3Rpb24gc2V0QmVuZWZpdE1lbW9yeUNhY2hlKGlkczogc3RyaW5nW10gfCB1bmRlZmluZWQpOiB2b2lkIHsKICBiZW5lZml0TWVtb3J5Q2FjaGUgPSBpZHMKfQoKLyoqCiAqIOWIpOaWreafkOaooeWei+aYr+WQpuS4uiBiZW5lZml077yI5YWN6LS56aKd5bqm77yJ5qih5Z6LIOKAlOKAlCDlhrPlrpogY2hhdCDor7fmsYLmmK/lkKblv4XpobvluKYKICogYG1hYXNfdHlwZTogYmVuZWZpdGDjgIIKICoKICog5LyY5YWI57qn77ya5YaF5a2Y57yT5a2YIOKGkiDno4Hnm5jnvJPlrZjvvIjov5znq6/mi4nlj5bmiYDlvpfvvInihpIg6Z2Z5oCB5YWc5bqV6ZuG5ZCI44CCCiAqIOi/nOerr+mbhuWQiOS8mOWFiO+8jOS9v+WQjuerr+aWsOWiniBiZW5lZml0IOaooeWei+aXtioq5peg6ZyA5pS55Luj56CBKirljbPlj6/oh6rliqjor4bliKvjgIIKICoKICog4pqg77iPIOWIpOWumioq5LiN5pivKirjgIzlkI3lrZfph4zluKYgZmxhc2jjgI3ov5nnsbvnjJzmtYvvvJpgZGVlcHNlZWstdjQtZmxhc2hg77yI5peg5ZCO57yA77yJCiAqIOS4jiBgZ2xtLTUuMy1mbGFzaGAg5ZCN5a2X5b2i5oCB55u45ZCM77yMYmVuZWZpdCDlsZ7mgKfljbTnm7jlj43jgILllK/kuIDmnYPlqIHmnaXmupDmmK8KICogZ2F0ZXdheS9jb25maWcg55qE5qih5Z6L5riF5Y2VICsg5YWc5bqV6KGo44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gaXNDb2RlQXJ0c0JlbmVmaXRNb2RlbChtb2RlbDogc3RyaW5nKTogYm9vbGVhbiB7CiAgaWYgKGJlbmVmaXRNZW1vcnlDYWNoZSA9PT0gdW5kZWZpbmVkKSBiZW5lZml0TWVtb3J5Q2FjaGUgPSBsb2FkQmVuZWZpdENhY2hlKCkKICBpZiAoYmVuZWZpdE1lbW9yeUNhY2hlICE9PSB1bmRlZmluZWQgJiYgYmVuZWZpdE1lbW9yeUNhY2hlLmluY2x1ZGVzKG1vZGVsKSkgcmV0dXJuIHRydWUKICByZXR1cm4gQ09ERUFSVFNfQkVORUZJVF9GQUxMQkFDSy5pbmNsdWRlcyhtb2RlbCkKfQoKLyoqIOWKqOaAgeWwhuafkOS4quaooeWei+enu+WHuiBiZW5lZml0IOmbhuWQiO+8iOW9k+acjeWKoeerr+i/lOWbniBiZW5lZml0IG5vdCBmb3VuZOOAgTQwMDQg5oiWIFRNLjAwMDAxMDQxIOaXtu+8ieOAgiAqLwpleHBvcnQgZnVuY3Rpb24gZHJvcENvZGVBcnRzQmVuZWZpdE1vZGVsKG1vZGVsOiBzdHJpbmcpOiB2b2lkIHsKICBpZiAoYmVuZWZpdE1lbW9yeUNhY2hlID09PSB1bmRlZmluZWQpIGJlbmVmaXRNZW1vcnlDYWNoZSA9IGxvYWRCZW5lZml0Q2FjaGUoKSA/PyBbXQogIGJlbmVmaXRNZW1vcnlDYWNoZSA9IGJlbmVmaXRNZW1vcnlDYWNoZS5maWx0ZXIoKGlkKSA9PiBpZCAhPT0gbW9kZWwpCiAgc2F2ZUJlbmVmaXRDYWNoZShiZW5lZml0TWVtb3J5Q2FjaGUpCn0KCi8qKiDliqjmgIHlsIbmn5DkuKrmqKHlnovliqDlhaUgYmVuZWZpdCDpm4blkIjvvIjlvZPmnI3liqHnq6/miqUgNDA0IFRoZSBtb2RlbCBpcyBub3QgcmVnaXN0ZXJlZCDml7bvvInjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGFkZENvZGVBcnRzQmVuZWZpdE1vZGVsKG1vZGVsOiBzdHJpbmcpOiB2b2lkIHsKICBpZiAoYmVuZWZpdE1lbW9yeUNhY2hlID09PSB1bmRlZmluZWQpIGJlbmVmaXRNZW1vcnlDYWNoZSA9IGxvYWRCZW5lZml0Q2FjaGUoKSA/PyBbXQogIGlmICghYmVuZWZpdE1lbW9yeUNhY2hlLmluY2x1ZGVzKG1vZGVsKSkgewogICAgYmVuZWZpdE1lbW9yeUNhY2hlID0gWy4uLmJlbmVmaXRNZW1vcnlDYWNoZSwgbW9kZWxdCiAgICBzYXZlQmVuZWZpdENhY2hlKGJlbmVmaXRNZW1vcnlDYWNoZSkKICB9Cn0K
+import { directFetch } from './direct-fetch.js'
+import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
+import { signRequestHuawei } from './sign.js'
+import type { CodeArtsCredential } from './types.js'
+
+/**
+ * opengw 网关配置端点 — 返回 benefit（免费额度）模型列表（glm-5.3-flash 等）。
+ * 逆向自 CodeArts Agent IDE mitmproxy 抓包（2026-08）。
+ */
+export const OPENGW_GATEWAY_CONFIG_URL = 'https://opengw.developer.huaweicloud.com/api/v1/gateway/config'
+
+/**
+ * snap-access 内置模型列表端点 — 返回常规模型（GLM-5.2、openpangu、glm-5.2-sft-harmony 等）。
+ * 响应结构：{ count, builtinModels: [{ model_id, model_name, ... }] }。
+ * 用 AK/SK 签名 + Agent-Type: PromptCenter header。
+ * 替代旧 SNAP_STATISTICS_URL（statistics/plugin 已不再返回 model_metrics）。
+ */
+export const SNAP_MODEL_BUILTIN_URL = 'https://snap-access.cn-north-4.myhuaweicloud.com/v1/model/builtin'
+
+/** 远端动态模型列表缓存文件名（~/.cache/deveco/codearts_models.json）。 */
+const CODEARTS_MODELS_CACHE_FILENAME = 'codearts_models.json'
+
+/**
+ * benefit（免费额度）模型 id 集合的缓存文件名
+ * （~/.cache/deveco/codearts_benefit_models.json）。
+ *
+ * 与模型列表分开缓存：判定 `maas_type` 只关心 id 集合，且 chat 请求在每次
+ * 签名前都要查它，独立文件可避免解析整份模型元数据。
+ */
+const CODEARTS_BENEFIT_CACHE_FILENAME = 'codearts_benefit_models.json'
+
+/**
+ * 远端不可用时的 benefit 模型兜底集合。
+ *
+ * **为什么需要它**：benefit 模型调用必须带 `maas_type: benefit`（参与
+ * SDK-HMAC-SHA256 签名），否则后端返回
+ * `InferHub.002002009.404 The model is not registered`。该集合的权威来源是
+ * `opengw gateway/config` 的 `result.models`（见 {@link fetchCodeArtsRemoteModels}），
+ * 但首次启动、未登录或远端拉取失败时拿不到，故保留一份兜底。
+ *
+ * 实证（2026-09-23，对齐 deveco-code-rust fb1b4a2）：
+ * 1. IDE kernel 日志的 `inferhub-provider [header-debug] full headers` 显示
+ *    `deepseek-v4.1-flash` 的实际出站请求带 `"maas_type":"benefit"`；
+ * 2. 逐个对照两个端点的模型：`gateway/config` 的模型（glm-5.3-flash、
+ *    deepseek-v4.1-flash 等）不带该头一律 404 not registered、带上即成功；
+ *    而 `/v1/model/builtin` 的模型（GLM-5.2 等）带上反而 `unsupported model`。
+ *
+ * ⚠️ `deepseek-v4-flash` / `deepseek-v4-pro`（无日期后缀）**不在**此集合：
+ * 它们是后端另外注册的非 benefit 模型，带上 maas_type 会报 unsupported model。
+ * 尤其注意 gateway/config 返回的是它们的**带日期后缀**形态
+ * （`deepseek-v4-flash-0731`），归一化后落到这两个 id —— 绝不能连带标成 benefit。
+ */
+export const CODEARTS_BENEFIT_FALLBACK: readonly string[] = []
+
+/** 动态模型拉取超时（ms）。 */
+const FETCH_TIMEOUT_MS = 10_000
+
+/** 定时刷新远端模型列表的间隔（2 小时）。 */
+export const MODEL_REFRESH_INTERVAL_MS = 2 * 3_600_000
+
+export interface RemoteModel {
+  id: string
+  name: string
+  contextWindow?: number
+}
+
+/** 模块级内存缓存：远端拉取或磁盘加载后填充；availableCodeArtsModels 优先读取。 */
+let memoryCache: RemoteModel[] | undefined
+
+/** benefit 模型 id 集合的内存缓存：远端拉取或磁盘加载后填充。 */
+let benefitMemoryCache: string[] | undefined
+
+/**
+ * 去掉模型 id 末尾的日期版本后缀：deepseek-v4-flash-0731 → deepseek-v4-flash。
+ * 远端 gateway/config 返回带日期后缀的 model_id（-0731 = 7月31日版本），
+ * 但早期非 benefit 通道只认无后缀 id。
+ * 仅用于 gateway/config；`/v1/model/builtin` 返回的 `deepseek-v4.1-flash-1017`
+ * 等带日期后缀 id 在后端是独立注册模型（与无后缀版并存），不可截断。
+ */
+export function normalizeModelId(id: string): string {
+  if (id.length > 5) {
+    const suffix = id.slice(-5)
+    if (suffix.startsWith('-') && /^\d{4}$/.test(suffix.slice(1))) {
+      return id.slice(0, -5)
+    }
+  }
+  return id
+}
+
+function parseModelInfo(
+  m: Record<string, unknown>,
+  seen: Set<string>,
+  keepDateSuffix = false,
+): RemoteModel | undefined {
+  if (m['enable'] === false || m['display_enabled'] === false) return undefined
+  const rawId = m['model_id']
+  if (typeof rawId !== 'string' || rawId.length === 0) return undefined
+  const id = keepDateSuffix ? rawId : normalizeModelId(rawId)
+  // 过滤视觉（VL）多模态模型
+  // id 含 -VL- 或以 -VL 结尾（如 Qwen3-VL-235B），上下文小、不支持工具调用，
+  // 不适合当 agent 主模型，从列表隐藏；只通过 analyzeImage 等工具间接调用。
+  if (id.includes('-VL-') || id.endsWith('-VL')) return undefined
+  const rawName = m['model_name']
+  const name = typeof rawName === 'string' && rawName.length > 0
+    ? (keepDateSuffix ? rawName : normalizeModelId(rawName))
+    : id
+  if (seen.has(id)) return undefined
+  seen.add(id)
+  const rawCw = m['context_window']
+  const contextWindow = typeof rawCw === 'number' && Number.isFinite(rawCw) && rawCw > 0
+    ? rawCw
+    : undefined
+  return contextWindow !== undefined ? { id, name, contextWindow } : { id, name }
+}
+
+/** 从 JSON 响应中沿路径指针取数组。 */
+function extractJsonArray(text: string, path: string[]): unknown[] | undefined {
+  try {
+    let value: unknown = JSON.parse(text)
+    for (const key of path) {
+      if (typeof value !== 'object' || value === null) return undefined
+      value = (value as Record<string, unknown>)[key]
+    }
+    return Array.isArray(value) ? value : undefined
+  } catch {
+    return undefined
+  }
+}
+
+/**
+ * 签名 GET 请求远端端点并读取文本；网络失败或非 200 时返回 undefined
+ * （不阻断调用方）。
+ */
+async function fetchSignedGet(
+  fetcher: typeof fetch,
+  url: string,
+  ak: string,
+  sk: string,
+  st: string,
+  /** 签名后追加的头（不参与 SDK-HMAC-SHA256 签名计算）。 */
+  extraUnsignedHeaders?: Readonly<Record<string, string>>,
+): Promise<string | undefined> {
+  const signed = await signRequestHuawei(ak, sk, st, 'GET', url, new Uint8Array())
+  const headers = new Headers()
+  signed.forEach((v, k) => {
+    if (k !== 'host') headers.set(k, v)
+  })
+  if (extraUnsignedHeaders !== undefined) {
+    for (const [k, v] of Object.entries(extraUnsignedHeaders)) headers.set(k, v)
+  }
+  try {
+    const response = await fetcher(url, {
+      method: 'GET',
+      headers,
+      signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+    })
+    if (!response.ok) return undefined
+    return await response.text()
+  } catch {
+    return undefined
+  }
+}
+
+/**
+ * 从两个远端端点拉取模型列表并合并去重：
+ * 1. opengw gateway/config → result.models（benefit 模型）
+ * 2. snap-access /v1/model/builtin → builtinModels（常规模型）
+ * 失败或空凭据时返回空数组（不阻断）。
+ *
+ * 同时把 gateway/config 下发的 benefit 模型 id 集合写入独立缓存
+ * （见 {@link saveBenefitCache}），供 chat 请求判定是否带 `maas_type: benefit`。
+ */
+export async function fetchCodeArtsRemoteModels(
+  credential: CodeArtsCredential,
+  fetcher: typeof fetch = directFetch,
+): Promise<RemoteModel[]> {
+  const { access_key_id: ak, secret_access_key: sk, security_token: st } = credential
+  if (!ak || !sk) return []
+
+  const models: RemoteModel[] = []
+  const seen = new Set<string>()
+  // 来自 gateway/config 的 benefit 模型 id —— 调用时必须带 maas_type: benefit。
+  //
+  // ⚠️ 只记录**未被去掉日期后缀**的 id（即 chat 请求真正发出的那个 id）。
+  // 原因：normalizeModelId 会把 gateway 的 `deepseek-v4-flash-0731` 改写成
+  // `deepseek-v4-flash`，而两者在后端是**不同模型**、benefit 属性相反
+  // （实测：`-0731` 不带 maas_type → 404；无后缀的不带 → 成功、带上 →
+  // `unsupported model`）。记录被改写过的 id 会把无后缀模型错误标记为
+  // benefit，导致它反而调用失败。既然该 id 我们根本不发送，它也就无从
+  // 决定我们发送的 id 的 benefit 属性。
+  const benefitIds: string[] = []
+
+  let gatewayQueried = false
+  // 1. opengw gateway/config — benefit 模型（glm-5.3-flash 等）
+  const gatewayText = await fetchSignedGet(fetcher, OPENGW_GATEWAY_CONFIG_URL, ak, sk, st)
+  if (gatewayText !== undefined) {
+    gatewayQueried = true
+    const arr = extractJsonArray(gatewayText, ['result', 'models'])
+    if (arr !== undefined) {
+      for (const item of arr) {
+        if (typeof item === 'object' && item !== null) {
+          const entry = item as Record<string, unknown>
+          const rawId = typeof entry['model_id'] === 'string' ? entry['model_id'] : ''
+          const mi = parseModelInfo(entry, seen)
+          if (mi) {
+            // 仅当归一化未改写 id 时才记为 benefit（见上方说明）
+            if (rawId.length > 0 && normalizeModelId(rawId) === rawId) benefitIds.push(mi.id)
+            models.push(mi)
+          }
+        }
+      }
+    }
+  }
+
+  // 2. snap-access /v1/model/builtin — 常规模型（GLM-5.2、openpangu、glm-5.2-sft-harmony 等）
+  //    Agent-Type: PromptCenter + X-Language: zh-cn（不参与签名）。
+  //    替代旧 statistics/plugin（已不再返回 model_metrics）。
+  const snapText = await fetchSignedGet(fetcher, SNAP_MODEL_BUILTIN_URL, ak, sk, st, {
+    'Content-Type': 'application/json',
+    'Agent-Type': 'PromptCenter',
+    'X-Language': 'zh-cn',
+  })
+  if (snapText !== undefined) {
+    const arr = extractJsonArray(snapText, ['builtinModels'])
+    if (arr !== undefined) {
+      for (const item of arr) {
+        if (typeof item === 'object' && item !== null) {
+          const mi = parseModelInfo(item as Record<string, unknown>, seen, true)
+          if (mi) models.push(mi)
+        }
+      }
+    }
+  }
+
+  // 持久化 benefit 集合：chat 请求签名时据此决定是否带 maas_type。
+  // 仅在网关端点正常响应时更新（有 benefit 写入列表，无 benefit / 4000 则写入空列表），
+  // 避免网关临时网络故障把现有可用缓存冲掉。
+  if (gatewayQueried) {
+    setBenefitMemoryCache(benefitIds)
+    saveBenefitCache(benefitIds)
+  }
+
+  return models
+}
+
+/**
+ * 缓存目录：默认 `~/.cache/deveco`，可用 `DSH_CODEARTS_CACHE_DIR` 覆盖
+ * （单测借此隔离，避免污染真实用户缓存）。
+ */
+function cacheDir(): string | undefined {
+  const override = process.env.DSH_CODEARTS_CACHE_DIR
+  if (override !== undefined && override.length > 0) return override
+  const home = process.env.USERPROFILE ?? process.env.HOME
+  if (!home) return undefined
+  return `${home}/.cache/deveco`
+}
+
+/** 动态模型列表缓存路径：~/.cache/deveco/codearts_models.json。 */
+function modelsCachePath(): string | undefined {
+  const dir = cacheDir()
+  return dir === undefined ? undefined : `${dir}/${CODEARTS_MODELS_CACHE_FILENAME}`
+}
+
+/** benefit 模型集合缓存路径：~/.cache/deveco/codearts_benefit_models.json。 */
+function benefitCachePath(): string | undefined {
+  const dir = cacheDir()
+  return dir === undefined ? undefined : `${dir}/${CODEARTS_BENEFIT_CACHE_FILENAME}`
+}
+
+/**
+ * 保存动态模型列表到缓存文件（原子写入 tmp+rename）。
+ *
+ * ⚠️ 必须用**顶层静态导入**的 `node:fs`（见文件头），**不能**用
+ * `require('node:fs')`：本包是 ESM（package.json `"type": "module"`），
+ * `require` 在 ESM 下未定义，调用会抛 ReferenceError —— 被下面的 catch
+ * 静默吞掉，表现为「写入/读取永远无效」。真实缺陷（2026-09-23）：磁盘缓存
+ * 的读取路径曾因 `require` 恒返回 undefined，于是模型列表与 benefit 集合
+ * 每次都要回退静态兜底。
+ */
+export function saveModelsCache(models: RemoteModel[]): void {
+  const path = modelsCachePath()
+  if (!path) return
+  const dir = path.slice(0, path.lastIndexOf('/'))
+  try {
+    mkdirSync(dir, { recursive: true })
+    const tmp = path + '.tmp'
+    writeFileSync(tmp, JSON.stringify(models), 'utf-8')
+    renameSync(tmp, path)
+  } catch {
+    // 写入失败静默忽略
+  }
+}
+
+/** 加载缓存文件中的动态模型列表; 文件不存在或解析失败时返回 undefined。 */
+export function loadModelsCache(): RemoteModel[] | undefined {
+  const path = modelsCachePath()
+  if (!path) return undefined
+  try {
+    if (!existsSync(path)) return undefined
+    const text = readFileSync(path, 'utf-8')
+    const models: RemoteModel[] = JSON.parse(text)
+    return Array.isArray(models) && models.length > 0 ? models : undefined
+  } catch {
+    return undefined
+  }
+}
+
+/**
+ * 取出可用模型列表，优先级：内存缓存 → 磁盘缓存 → 空。
+ * 由 adapter 的 listModels 调用；无远端模型时仍回退到 adapter 的静态默认列表。
+ */
+export function availableCodeArtsModels(): RemoteModel[] | undefined {
+  if (memoryCache !== undefined) return memoryCache
+  const disk = loadModelsCache()
+  if (disk !== undefined) {
+    memoryCache = disk
+    return disk
+  }
+  return undefined
+}
+
+/** 设置内存缓存（由 service 拉取成功后调用）。 */
+export function setMemoryCache(models: RemoteModel[] | undefined): void {
+  memoryCache = models
+}
+
+/**
+ * 保存 benefit 模型 id 集合到缓存文件（原子写入 tmp+rename）。
+ * 文件不存在或写入失败时静默忽略 —— 判定会回退到静态兜底集合。
+ *
+ * 同步写入（与 {@link loadBenefitCache} 一致）：chat 请求签名前要读它，
+ * 异步写入会让「刚拉取完就发消息」的窗口期内读到旧值/空值。
+ */
+export function saveBenefitCache(ids: readonly string[]): void {
+  const path = benefitCachePath()
+  if (!path) return
+  const dir = path.slice(0, path.lastIndexOf('/'))
+  try {
+    mkdirSync(dir, { recursive: true })
+    const tmp = path + '.tmp'
+    writeFileSync(tmp, JSON.stringify(ids), 'utf-8')
+    renameSync(tmp, path)
+  } catch {
+    // 写入失败静默忽略
+  }
+}
+
+/** 加载缓存文件中的 benefit 模型 id 集合；文件不存在或解析失败时返回 undefined。 */
+export function loadBenefitCache(): string[] | undefined {
+  const path = benefitCachePath()
+  if (!path) return undefined
+  try {
+    if (!existsSync(path)) return undefined
+    const text = readFileSync(path, 'utf-8')
+    const ids: unknown = JSON.parse(text)
+    if (!Array.isArray(ids) || ids.length === 0) return undefined
+    return ids.filter((id): id is string => typeof id === 'string')
+  } catch {
+    return undefined
+  }
+}
+
+/** 设置 benefit 集合内存缓存（由远端拉取成功后调用；undefined 表示清除）。 */
+export function setBenefitMemoryCache(ids: string[] | undefined): void {
+  benefitMemoryCache = ids
+}
+
+/**
+ * 判断某模型是否为 benefit（免费额度）模型 —— 决定 chat 请求是否必须带
+ * `maas_type: benefit`。
+ *
+ * 优先级：内存缓存 → 磁盘缓存（远端拉取所得）→ 静态兜底集合。
+ * 远端集合优先，使后端新增 benefit 模型时**无需改代码**即可自动识别。
+ *
+ * ⚠️ 判定**不是**「名字里带 flash」这类猜测：`deepseek-v4-flash`（无后缀）
+ * 与 `glm-5.3-flash` 名字形态相同，benefit 属性却相反。唯一权威来源是
+ * gateway/config 的模型清单 + 兜底表。
+ */
+export function isCodeArtsBenefitModel(model: string): boolean {
+  if (benefitMemoryCache === undefined) benefitMemoryCache = loadBenefitCache()
+  if (benefitMemoryCache !== undefined && benefitMemoryCache.includes(model)) return true
+  return CODEARTS_BENEFIT_FALLBACK.includes(model)
+}
+
+/** 动态将某个模型移出 benefit 集合（当服务端返回 benefit not found、4004 或 TM.00001041 时）。 */
+export function dropCodeArtsBenefitModel(model: string): void {
+  if (benefitMemoryCache === undefined) benefitMemoryCache = loadBenefitCache() ?? []
+  benefitMemoryCache = benefitMemoryCache.filter((id) => id !== model)
+  saveBenefitCache(benefitMemoryCache)
+}
+
+/** 动态将某个模型加入 benefit 集合（当服务端报 404 The model is not registered 时）。 */
+export function addCodeArtsBenefitModel(model: string): void {
+  if (benefitMemoryCache === undefined) benefitMemoryCache = loadBenefitCache() ?? []
+  if (!benefitMemoryCache.includes(model)) {
+    benefitMemoryCache = [...benefitMemoryCache, model]
+    saveBenefitCache(benefitMemoryCache)
+  }
+}

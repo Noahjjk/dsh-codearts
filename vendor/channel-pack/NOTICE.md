@@ -1,1 +1,45 @@
-IyB2ZW5kb3IvY2hhbm5lbC1wYWNrIOKAlCDkuIrmuLjlhY3otLnmuKDpgZPljIXnmoTmnaXmupDkuI7lho3mnoTlu7rvvIjlt7Loo4HliLAgQ29kZUFydHPvvIkKCuacrOebruW9leWfuuS6jiBbSmV077yIaUpldExp77yJXShodHRwczovL2dpdGVlLmNvbS9pSmV0TGkpIOWPkeW4g+eahCBNSVQg5rig6YGT5a6e546wCuWQuOaUtuW5tuijgeWJqu+8jOeUsSBgZHNoLW91ci1mcmVlLW1vZGVsYCDnmoQgSG9zdCDljYrouqvlnKjni6znq4sgZmliZXIg5LiK5oyC6L2944CCCgoqKuacrOaPkuS7tueOsOWcqOWPquS/neeVmeWNjuS4uuS6kSBDb2RlQXJ0cyDkuIDmnaHmuKDpgZPjgIIqKiDkuIrmuLjljIXph4znmoTlhbbkvZnmuKDpgZMK77yITG9ic3RlckFJ44CBUW9kZXLjgIFRb2RlciDkuK3lm73niYjjgIFUUkFF44CBQ2xpbmXjgIFMb29teeOAgVJhY2Nvb27jgIFNaW5pTWF4IENvZGXjgIEKWkNvZGXjgIFHZW1pbmnjgIFPcGVuQ29kZe+8ieeahOmAgumFjeWZqOOAgeeZu+W9lea1geeoi+OAgeenr+WIhuWNj+iuruS4juWHreaNruWIt+aWsOW3suaVtOS9k+enu+mZpO+8mwrmnKzmnLogT3BlbkFJIOe9keWFs+OAgea1j+iniOWZqOmbhuaIkOOAgWNhcHRjaGEg6L295L2T562J5LuF5pyN5Yqh5LqO6YKj5Lqb5rig6YGT55qE5qih5Z2X5Lmf5LiA5bm25Yig6Zmk44CCCgotIOS4iua4uOS9nOiAhe+8mkpldO+8iGh0dHBzOi8vZ2l0ZWUuY29tL2lKZXRMae+8iQotIOWQuOaUtueahOaPkOS6pO+8mmAzNDVmMGEwN2IyMjcxM2MwYWUxODljYTdkOGI5N2VjNGY2NDYyNmM2YO+8iDIwMjYtMTAtMDbvvIkKLSDorrjlj6/or4HvvJpNSVTvvIjop4EgYExJQ0VOU0Vg77yM5LiO5LiK5ri45LiA6Ie077yJCgojIyDnm67lvZXlhoXlrrkKCnwg6Lev5b6EIHwg6K+05piOIHwKfCAtLS0gfCAtLS0gfAp8IGBzcmMvYCB8IOijgeWJquWQjueahCBUeXBlU2NyaXB0IOa6kOegge+8iOWPquWJqSBDb2RlQXJ0cyDlj4rlhbblhbHkuqvlupXluqfvvInvvIzkvr/kuo7lrqHorqHkuI7lho3mnoTlu7ogfAp8IGBwYWNrLmpzYCB8ICoq5o+S5Lu26L+Q6KGM5pe25a6e6ZmF5Yqg6L2955qE5Luj56CBKirvvJrnlLEgYHNyYy9gIOe7jyBgc2NyaXB0cy9idWlsZC1jaGFubmVsLXBhY2subWpzYCDmiZPmiJDljZXmlofku7bvvIh1bmRpY2kg5YaF6IGU77yMYEBkZWVwc2Vlay1haS8qYCDkv53mjIHlpJbpg6jvvIkgfAp8IGBwYWNrYWdlLmpzb25g44CBYHRzY29uZmlnLmpzb25gIHwg5YaN5p6E5bu65omA6ZyA55qE5YWD5pWw5o2uIHwKCuWuv+S4u+aPkOS+m+eahOS+nei1lu+8iGBAZGVlcHNlZWstYWkvZHNoLWxsbWDjgIFgQGRlZXBzZWVrLWFpL2RzaC1jcmVkZW50aWFsc2DjgIEKYEBkZWVwc2Vlay1haS9jb3JkaXNg44CBYEBkZWVwc2Vlay1haS9zY2hlbWFzdGVyeWDvvInkuI3lnKjmraTnm67lvZXvvIzmjIkgTm9kZSDop6PmnpDop4TliJkK5LuO5a6J6KOF5a6D55qEIHByb2ZpbGUg55qEIGBub2RlX21vZHVsZXNgIOWPlu+8m+e8uuWwkeaXtua4oOmBk+WMheaVtOS9k+mZjee6p++8iGAvc3VtbWFyeS5jaGFubmVsc2AK5oql5ZGKIGBzdGF0ZTogImZhaWxlZCJgIOS4juWOn+WboO+8ieOAggoKIyMg5YaN5p6E5bu6CgpgYGBiYXNoCiMgZXNidWlsZCAvIGpvc2UgLyB1bmRpY2kg5pS+5Zyo5LuT5bqT5aSW77yM5LiN5byV5YWl5o+S5Lu26L+Q6KGM5L6d6LWWCm5wbSBpbnN0YWxsIC0tcHJlZml4IC90bXAvb2ZtLWJ1aWxkIC0tbm8tcGFja2FnZS1sb2NrIC0taWdub3JlLXNjcmlwdHMgZXNidWlsZEAwLjI1LjEyIGpvc2VANi4yLjEzIHVuZGljaUA4LjEyLjIKIyBlc2J1aWxkIOS7jiB2ZW5kb3IvY2hhbm5lbC1wYWNrL25vZGVfbW9kdWxlcyDop6PmnpAgam9zZS91bmRpY2nvvIzmlYXlhYjpk77ov4fljrsKT0ZNX0VTQlVJTERfRElSPS90bXAvb2ZtLWJ1aWxkIG5vZGUgc2NyaXB0cy9idWlsZC1jaGFubmVsLXBhY2subWpzCmBgYAoKIyMg5L+d55WZ5LiL5p2l55qE5YWx5Lqr5bqV5bqnCgotIGBzcmMvY2hhbm5lbC1wYWNrLXN0b3JlLnRzYO+8mui0puWPt+e0ouW8leS4juaooeWei+m7keWQjeWNleeahOaMgeS5heWMlu+8iGAkRFNIX0hPTUUvY2hhbm5lbC1wYWNrL3N0YXRlLmpzb25g77yJ77ybCi0gYHNyYy9hY2NvdW50LXBvb2wudHNg77ya6LSm5Y+35rGg5LiO6YCJ5Y+344CB6ZmQ5rWB5qCH6K6w77ybCi0gYHNyYy9kaXJlY3QtZmV0Y2gudHNgIC8gYHNyYy9jaGFubmVsLWZldGNoLnRzYO+8muWHuue9keS8oOi+k++8iOWQq+S7o+eQhuS4juaPkuS7tuWHuuWPo++8ie+8mwotIGBzcmMvdG9rZW4tbGVkZ2VyLnRzYCAvIGBzcmMvZGVhZC1tb2RlbC1zdG9yZS50c2AgLyBgc3JjL3NldHRpbmdzLWNvbXBhdC50c2DvvJrot6jniYjmnKzlhbzlrrnnmoTorrDotKbkuI7lvIDlhbPlrZjlgqjjgIIKCuWOn+WFiOeUseS4iua4uOaPkOS+m+eahOa1j+iniOWZqOWNiui6q++8iGBwbHVnaW4tc3JjL2NsaWVudGDvvInkuI7lhbborr7nva7pobXkuIDnm7TkuI3lnKjmnKznm67lvZXvvIwK55WM6Z2i55SxIGBkc2gtb3VyLWZyZWUtbW9kZWxgIOiHquW3seeahOmhtemdouWPluS7o++8iOa4oOmBk+aTjeS9nOe7jyBgL2FwaS9jaGFubmVsLXBhY2tgIFJQQyDlrozmiJDvvInjgIIK
+# vendor/channel-pack — 上游免费渠道包的来源与再构建（已裁到 CodeArts）
+
+本目录基于 [Jet（iJetLi）](https://gitee.com/iJetLi) 发布的 MIT 渠道实现
+吸收并裁剪，由 `dsh-our-free-model` 的 Host 半身在独立 fiber 上挂载。
+
+**本插件现在只保留华为云 CodeArts 一条渠道。** 上游包里的其余渠道
+（LobsterAI、Qoder、Qoder 中国版、TRAE、Cline、Loomy、Raccoon、MiniMax Code、
+ZCode、Gemini、OpenCode）的适配器、登录流程、积分协议与凭据刷新已整体移除；
+本机 OpenAI 网关、浏览器集成、captcha 载体等仅服务于那些渠道的模块也一并删除。
+
+- 上游作者：Jet（https://gitee.com/iJetLi）
+- 吸收的提交：`345f0a07b22713c0ae189ca7d8b97ec4f64626c6`（2026-10-06）
+- 许可证：MIT（见 `LICENSE`，与上游一致）
+
+## 目录内容
+
+| 路径 | 说明 |
+| --- | --- |
+| `src/` | 裁剪后的 TypeScript 源码（只剩 CodeArts 及其共享底座），便于审计与再构建 |
+| `pack.js` | **插件运行时实际加载的代码**：由 `src/` 经 `scripts/build-channel-pack.mjs` 打成单文件（undici 内联，`@deepseek-ai/*` 保持外部） |
+| `package.json`、`tsconfig.json` | 再构建所需的元数据 |
+
+宿主提供的依赖（`@deepseek-ai/dsh-llm`、`@deepseek-ai/dsh-credentials`、
+`@deepseek-ai/cordis`、`@deepseek-ai/schemastery`）不在此目录，按 Node 解析规则
+从安装它的 profile 的 `node_modules` 取；缺少时渠道包整体降级（`/summary.channels`
+报告 `state: "failed"` 与原因）。
+
+## 再构建
+
+```bash
+# esbuild / jose / undici 放在仓库外，不引入插件运行依赖
+npm install --prefix /tmp/ofm-build --no-package-lock --ignore-scripts esbuild@0.25.12 jose@6.2.13 undici@8.12.2
+# esbuild 从 vendor/channel-pack/node_modules 解析 jose/undici，故先链过去
+OFM_ESBUILD_DIR=/tmp/ofm-build node scripts/build-channel-pack.mjs
+```
+
+## 保留下来的共享底座
+
+- `src/channel-pack-store.ts`：账号索引与模型黑名单的持久化（`$DSH_HOME/channel-pack/state.json`）；
+- `src/account-pool.ts`：账号池与选号、限流标记；
+- `src/direct-fetch.ts` / `src/channel-fetch.ts`：出网传输（含代理与插件出口）；
+- `src/token-ledger.ts` / `src/dead-model-store.ts` / `src/settings-compat.ts`：跨版本兼容的记账与开关存储。
+
+原先由上游提供的浏览器半身（`plugin-src/client`）与其设置页一直不在本目录，
+界面由 `dsh-our-free-model` 自己的页面取代（渠道操作经 `/api/channel-pack` RPC 完成）。

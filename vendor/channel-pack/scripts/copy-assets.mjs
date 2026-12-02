@@ -1,1 +1,27 @@
-Ly8g5oqK5a6/5Li75L6n6ZyA6KaB55qE6Z2Z5oCB6LWE5rqQ5aSN5Yi25YiwIGxpYi/jgIIKLy8KLy8gYHRzY2Ag5Y+q57yW6K+RIC50c++8jOS4jeS8muaQrOi/kCBgLndhc21g44CC6ICMIHBhY2thZ2UuanNvbiDnmoQgZmlsZXMg5Y+q5Y+R5biDIGBsaWJg77yMCi8vIOWboOatpCBXQVNNIOW/hemhu+iQveWIsCBsaWIvIOaJjeiDvemaj+aPkuS7tuWIhuWPkeOAggppbXBvcnQgeyBjb3B5RmlsZSwgbWtkaXIgfSBmcm9tICdub2RlOmZzL3Byb21pc2VzJwppbXBvcnQgeyBleGlzdHNTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgZGlybmFtZSwgcmVzb2x2ZSB9IGZyb20gJ25vZGU6cGF0aCcKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ25vZGU6dXJsJwoKY29uc3Qgc2NyaXB0RGlyID0gZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpCmNvbnN0IHBhY2thZ2VSb290ID0gcmVzb2x2ZShzY3JpcHREaXIsICcuLicpCgovKiog5rqQIOKGkiDnm67moIfvvIjnm7jlr7kgcGFja2FnZVJvb3TvvInjgIIgKi8KY29uc3QgQVNTRVRTID0gWwogIFsnc3JjL3FvZGVyLWF1dGgtd2FzbS53YXNtJywgJ2xpYi9xb2Rlci1hdXRoLXdhc20ud2FzbSddLApdCgpmb3IgKGNvbnN0IFtmcm9tLCB0b10gb2YgQVNTRVRTKSB7CiAgY29uc3Qgc291cmNlID0gcmVzb2x2ZShwYWNrYWdlUm9vdCwgZnJvbSkKICBpZiAoIWV4aXN0c1N5bmMoc291cmNlKSkgewogICAgdGhyb3cgbmV3IEVycm9yKGDnvLrlsJHmnoTlu7rotYTmupAgJHtmcm9tfe+8iFFvZGVyIOWKoOWvhuaOqOeQhumcgOimgeWug++8m+ingSBSRUFETUXvvIlgKQogIH0KICBjb25zdCB0YXJnZXQgPSByZXNvbHZlKHBhY2thZ2VSb290LCB0bykKICBhd2FpdCBta2RpcihkaXJuYW1lKHRhcmdldCksIHsgcmVjdXJzaXZlOiB0cnVlIH0pCiAgYXdhaXQgY29weUZpbGUoc291cmNlLCB0YXJnZXQpCiAgY29uc29sZS5sb2coYFdyb3RlICR7dGFyZ2V0fWApCn0K
+// 把宿主侧需要的静态资源复制到 lib/。
+//
+// `tsc` 只编译 .ts，不会搬运 `.wasm`。而 package.json 的 files 只发布 `lib`，
+// 因此 WASM 必须落到 lib/ 才能随插件分发。
+import { copyFile, mkdir } from 'node:fs/promises'
+import { existsSync } from 'node:fs'
+import { dirname, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const scriptDir = dirname(fileURLToPath(import.meta.url))
+const packageRoot = resolve(scriptDir, '..')
+
+/** 源 → 目标（相对 packageRoot）。 */
+const ASSETS = [
+  ['src/qoder-auth-wasm.wasm', 'lib/qoder-auth-wasm.wasm'],
+]
+
+for (const [from, to] of ASSETS) {
+  const source = resolve(packageRoot, from)
+  if (!existsSync(source)) {
+    throw new Error(`缺少构建资源 ${from}（Qoder 加密推理需要它；见 README）`)
+  }
+  const target = resolve(packageRoot, to)
+  await mkdir(dirname(target), { recursive: true })
+  await copyFile(source, target)
+  console.log(`Wrote ${target}`)
+}

@@ -1,1 +1,7 @@
-IyBQcm9qZWN0IFdvcmtmbG93CgojIyBSZWxlYXNlIFNpZ25pbmcKCi0gRG8gbm90IGJsb2NrIG9yIGRlbGF5IGEgcmV2aWV3ZWQgcHVsbCByZXF1ZXN0IHdoaWxlIHdhaXRpbmcgZm9yIGNhbmRpZGF0ZS1ib3VuZCByZWxlYXNlIHJlY29yZHMgb3IgYSBwcmUtbWVyZ2Ugc2lnbmF0dXJlLgotIE1lcmdlIHRoZSBwdWxsIHJlcXVlc3Qgd2hlbiBpdHMgY29kZSBjaGVja3MgYXJlIGNvbXBsZXRlLiBMZXQgdGhlIEdpdEh1YiBBY3Rpb25zIGByZWxlYXNlLXNpZ25gIHdvcmtmbG93IHJlYnVpbGQgYW5kIHNpZ24gdGhlIHJlbGVhc2UgcmVjb3JkcyBvbiBgbWFpbmAgYWZ0ZXIgdGhlIG1lcmdlLCBhbmQgdmVyaWZ5IHRoYXQgd29ya2Zsb3cgcmF0aGVyIHRoYW4gcmUtc2lnbmluZyB0aGUgc3F1YXNoIGNvbW1pdCBtYW51YWxseS4KLSBOZXZlciBjcmVhdGUgYSB0YWcsIHB1Ymxpc2ggYSBHaXRIdWIgUmVsZWFzZSwgcHVibGlzaCBpbnN0YWxsZXJzLCBvciBidW1wIHRoZSByZWxlYXNlIHZlcnNpb24gdW5sZXNzIHRoZSB1c2VyIGV4cGxpY2l0bHkgYXNrcyBmb3IgYSByZWxlYXNlLgo=
+# Project Workflow
+
+## Release Signing
+
+- Do not block or delay a reviewed pull request while waiting for candidate-bound release records or a pre-merge signature.
+- Merge the pull request when its code checks are complete. Let the GitHub Actions `release-sign` workflow rebuild and sign the release records on `main` after the merge, and verify that workflow rather than re-signing the squash commit manually.
+- Never create a tag, publish a GitHub Release, publish installers, or bump the release version unless the user explicitly asks for a release.

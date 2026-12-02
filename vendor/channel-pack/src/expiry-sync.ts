@@ -1,1 +1,212 @@
-aW1wb3J0IHR5cGUgeyBBY2NvdW50UG9vbCB9IGZyb20gJy4vYWNjb3VudC1wb29sLmpzJwppbXBvcnQgdHlwZSB7IFByb3ZpZGVyQWNjb3VudEVudHJ5IH0gZnJvbSAnLi90eXBlcy5qcycKaW1wb3J0IHsgUkVGUkVTSF9MRUFEX01TIH0gZnJvbSAnLi9yZWZyZXNoLmpzJwoKLyoqCiAqIOi0puWPt+axoOOAjOacieaViOacn+OAjeeahOWFseS6q+WbnuWGmeS4jiBsZWFkLXRpbWUg5Yik5o2u44CCCiAqCiAqICMjIOS4uuS7gOS5iOmcgOimgei/meS4quaooeWdl++8iGlzc3VlICFJS0lSVFQg55qE55yf5a6e57y66Zm377yJCiAqCiAqIFVJIOi0puWPt+WNoeeJh+eahOOAjOacieaViOacn++8muW3sui/h+acn+OAjeivu+eahOaYryoq6LSm5Y+35rGg55qEIGBleHBpcmVzQXRgKioKICog77yIYHBsdWdpbi1zcmMvY2xpZW50L2NoYW5uZWwtcGFjay5qc2Ag55qEIGBhY2NvdW50LmV4cGlyZXNBdCA8PSBEYXRlLm5vdygpYO+8ie+8jAogKiDogIzkuI3mmK/lh63mja7ph4wgYWNjZXNzX3Rva2VuIOeahOecn+WuniBgZXhwYOOAguS6juaYr+WPquimgeWHreaNruiiq+abtOaWsOi/h+iAjCoq57Si5byV5rKh6Lef5LiKKirvvIwKICog5bCx5Lya5Ye6546w44CM5pi+56S65bey6L+H5pyf44CB5L2G5Y+R5raI5oGv5a6M5YWo5q2j5bi444CN55qE5pWw5o2u5rqQ5YiG5Y+J44CCCiAqCiAqIOi/meadoeWIhuWPieacieS4pOadoeS6p+eUn+i3r+W+hO+8jOmDveecn+WunuWPkeeUn+i/h++8mgogKgogKiDmnKzmqKHlnZfmioogcmFjY29vbiDlt7Lnu4/pqozor4Hov4fnmoTlhpnms5Xmir3miJDkuIDku73lrp7njrDvvIzorqnkuZ3kuKogcHJvdmlkZXIg5YWx55SoIOKAlOKAlAogKiDkuI4gQUdFTlRTLm1k44CM5beu5byC5pS25pWb5Yiw5Lqn5ZOB6YWN572u44CB57y66Zm35Y+q5L+u5LiA6YGN44CN55qE5LiA6LSv5YGa5rOV5LiA6Ie044CCCiAqLwoKLyoqIOaxoOWGheadoeebrueahOeOsOWAvO+8iOeUqOS6juOAjOWPmOS6huaJjeWGmeebmOOAjeeahOefrei3r++8ieOAgiAqLwpleHBvcnQgaW50ZXJmYWNlIEV4cGlyeUN1cnJlbnRWYWx1ZSB7CiAgZXhwaXJlc0F0PzogbnVtYmVyCiAgcmVmcmVzaGFibGU/OiBib29sZWFuCn0KCi8qKgogKiDlm57lhpnmnInmlYjmnJ/miYDpnIDnmoQqKuacgOWwjyoq6LSm5Y+35rGg6IO95Yqb44CCCiAqCiAqIOWIu+aEj+S4jeS+nei1luaVtOS4qiBgQWNjb3VudFBvb2xgIOexu++8muacrOaooeWdl+WPquWBmuOAjOWPjeafpSArIOaJk+ihpeS4geOAjeS4pOS7tuS6i++8jAogKiDkuI7otKblj7fmsaDnmoTnvJPlrZjjgIHokL3nm5jjgIHmqKHlnovpu5HlkI3ljZXnrYnml6DlhbPjgILmlLbnqoTliLDmjqXlj6PkuZ/orqnljZXmtYvlj6/ku6Xnm7TmjqUKICog5Lyg5LiA5Liq57uT5p6E5pu/6Lqr77yM6ICM5LiN5b+F5YWI5p6E6YCg55yf5rGg44CCCiAqLwpleHBvcnQgaW50ZXJmYWNlIEV4cGlyeVN5bmNQb29sIHsKICB1cGRhdGVBY2NvdW50KAogICAgaWQ6IHN0cmluZywKICAgIHBhdGNoOiBQYXJ0aWFsPFBpY2s8UHJvdmlkZXJBY2NvdW50RW50cnksICdleHBpcmVzQXQnIHwgJ3JlZnJlc2hhYmxlJz4+LAogICk6IFByb21pc2U8dm9pZD4KICBmaW5kQWNjb3VudElkQnlDcmVkZW50aWFsKHByb3ZpZGVyOiBzdHJpbmcsIGlkZW50aXR5OiBzdHJpbmcpOiBQcm9taXNlPHN0cmluZz4KfQoKLyoqIOS7juWQhOWutuWHreaNruWPlui/h+acn+S/oeaBr+eahOiDveWKm++8iOWQhCBwcm92aWRlciDlh63mja7nsbvlnovkuI3lkIzvvIzmlYXku6Xmj5Dlj5blmajms6jlhaXvvInjgIIgKi8KZXhwb3J0IGludGVyZmFjZSBFeHBpcnlBY2Nlc3NvcnM8VENyZWRlbnRpYWw+IHsKICAvKiogYWNjZXNzX3Rva2VuIOeahOi/h+acn+aXtuWIu++8iOavq+enku+8ie+8m2B1bmRlZmluZWRgIOihqOekuuWHreaNrumHjOivu+S4jeWIsOOAgiAqLwogIGV4cGlyZXNBdE9mOiAoY3JlZGVudGlhbDogVENyZWRlbnRpYWwpID0+IG51bWJlciB8IHVuZGVmaW5lZAogIC8qKgogICAqIOWHreaNruaYr+WQpuS7jeWPr+e7reacn+OAggogICAqCiAgICog4pqg77iPICoq5LiN5o+Q5L6b5pe25Y+q5ZCM5q2lIGBleHBpcmVzQXRg44CB57ud5LiN56KwIGByZWZyZXNoYWJsZWAqKuOAgkxvb215IOW/hemhu+i1sOi/meadoe+8mgogICAqIOWug+eahCBgaXNMb29teVJlZnJlc2hhYmxlYCAqKuaBkuS4uiBgZmFsc2VgKirvvIjmnI3liqHnq6/msqHmnInku7vkvZUgcmVmcmVzaCDnq6/ngrnvvIwKICAgKiDov5nmmK/or5rlrp7moIforrDvvInvvIzoi6XorqnlhbHkuqvlrp7njrDmja7mraTmiormsaDph4zlhpkgYGZhbHNlYO+8jOWPjeiAjOS8muaKiui0puWPt+axoOaUueaIkAogICAqIOS4juivpeS6p+WTgeWunumZheihjOS4uuS4jeespueahOeKtuaAgeOAggogICAqLwogIHJlZnJlc2hhYmxlT2Y/OiAoY3JlZGVudGlhbDogVENyZWRlbnRpYWwpID0+IGJvb2xlYW4KICAvKioKICAgKiBgQWNjb3VudFBvb2wuZmluZEFjY291bnRJZEJ5Q3JlZGVudGlhbGAg55qE5Yet5o2u6Lqr5Lu944CCCiAgICoKICAgKiDimqDvuI8g6K+l5Y+C5pWw55qE6K+t5LmJ5piv44CMKirlh63mja7lhoXlrrkqKuOAje+8iOmAmuW4uOaYryBhY2Nlc3NfdG9rZW7vvInogIwqKuS4jeaYryByZWYg5ZCNKirvvIwKICAgKiDkvKAgcmVmIOWQjeS8muaBkuWMuemFjeWksei0peS4lCoq6Z2Z6buY5peg5oql6ZSZKirvvIhyYWNjb29uIOi4qei/h++8jOingeWFtuaWueazleazqOmHiu+8ieOAggogICAqLwogIGlkZW50aXR5T2Y6IChjcmVkZW50aWFsOiBUQ3JlZGVudGlhbCkgPT4gc3RyaW5nCn0KCi8qKiDlrrnlt67vvJrmr6vnp5Lml7bpl7TmiLPmnaXoh6ogSldUIOeahOenkue6pyBgZXhwYO+8jOaNoueul+WQjuWPr+iDveaciSAxIOenkuWGheeahOiIjeWFpeOAgiAqLwpjb25zdCBFWFBJUllfVE9MRVJBTkNFX01TID0gMTAwMAoKLyoqCiAqIOacrOi9ruaYr+WQpumcgOimgeS4uuivpeWHreaNruWPkeS4gOasoee7reacn+ivt+axgu+8iGxlYWQtdGltZSDor63kuYnvvInjgIIKICoKICog5LiO5Y2V5Yet5o2u5pe25LujIGBjb21wdXRlRmlyc3RSZWZyZXNoRGVsYXlNc2Ag55qEIGBleHBpcmVzQXQgLSBub3cgPD0gUkVGUkVTSF9MRUFEX01TYAogKiDlkIzkuIDliKTmja7vvJoqKui3nei/h+acn+S4jei2syAxIOWwj+aXtu+8iOaIluW3sui/h+acn+OAgeaIluivu+S4jeWIsOi/h+acn+aXtumXtO+8ieaJjeWItyoq44CCCiAqCiAqICMjIOS4uuS7gOS5iOWIpOaNrueUqCoq5Yet5o2u55qEKirov4fmnJ/ml7bpl7TogIzkuI3mmK/otKblj7fmsaDnmoQgYGV4cGlyZXNBdGAKICoKICog5rGg5YC85q2j5piv5pys57y66Zm36YeM5Y+v6IO96ZmI5pen55qE6YKj5Lu95pWw5o2u77yI5oyJ6ZyA57ut5pyf5LiN5Zue5YaZ44CB6ICB54mI5pys5LuO5pyq5Zue5YaZ77yJ44CCCiAqIOaLv+Wug+W9k+WIpOaNruS8muiuqeOAjOWHreaNruWFtuWunuW/q+i/h+acn+OAjeeahOi0puWPt+iiq+i3s+i/h++8m+iAjOWHreaNruacrOS9k+aYr+adg+WogeWAvO+8jAogKiDor7vlroPlj6rmmK/kuIDmrKHmnKzlnLDlrZjlgqjorr/pl67vvIzkuI3oirHnvZHnu5zkuZ/kuI3oirHmqKHlnovpop3luqbjgIIKICoKICogQHBhcmFtIGV4cGlyZXNBdE1zIOWHreaNriBhY2Nlc3NfdG9rZW4g55qE6L+H5pyf5pe25Yi777ybYHVuZGVmaW5lZGAg5LiA5b6L6KeG5Li66ZyA6KaB5Yi344CCCiAqLwpleHBvcnQgZnVuY3Rpb24gc2hvdWxkUmVmcmVzaE5vdyhleHBpcmVzQXRNczogbnVtYmVyIHwgdW5kZWZpbmVkLCBub3dNcyA9IERhdGUubm93KCkpOiBib29sZWFuIHsKICBpZiAoZXhwaXJlc0F0TXMgPT09IHVuZGVmaW5lZCB8fCAhTnVtYmVyLmlzRmluaXRlKGV4cGlyZXNBdE1zKSkgcmV0dXJuIHRydWUKICByZXR1cm4gZXhwaXJlc0F0TXMgLSBub3dNcyA8PSBSRUZSRVNIX0xFQURfTVMKfQoKLyoqCiAqIOaKiuWHreaNrueahOi/h+acn+S/oeaBr+WQjOatpeWbnui0puWPt+axoO+8iFVJIOivu+eahOWwseaYr+i/memHjO+8ieOAggogKgogKiDkuInmnaHku44gcmFjY29vbiDml6LmnInlrp7njrDnu6fmib/kuIvmnaXnmoTnoazop4Tnn6nvvIzmlLnliqjml7blv4Xpobvkv53mjIHvvJoKICoKICogMS4gKirlpLHotKXlj6rorrDml6Xlv5fjgIHnu53kuI3kuIrmipsqKu+8muiwg+eUqOeCueaYr+OAjOWHreaNruW3sue7j+e7reacn+aIkOWKn+OAjeS5i+WQju+8jAogKiAgICDmraTml7blm6DkuLrlhpnntKLlvJXlpLHotKXogIzmiqXplJnvvIzkvJrorqnnlKjmiLfku6XkuLrnu63mnJ/lpLHotKXjgIHnlJroh7Pop6blj5Hml6DosJPnmoTph43mlrDnmbvlvZXjgIIKICogICAg57Si5byV5piv5bGV56S65bGC5pWw5o2u77yM5LiN6K+l5Y+N5Zms5Yet5o2u5pys6Lqr44CCCiAqIDIuICoq5LyY5YWI55So6LCD55So5pa557uZ55qEIGBhY2NvdW50SWRgKirvvJpgcmVmcmVzaEFsbGAg5omL6YeM5pys5p2l5bCx5pyJIGVudHJ577yMCiAqICAgIOaXoOmcgOWPjeafpe+8m+WPquacieWcqOe8uuWkseaXtuaJjemAgOWMluS4uuaMieWHreaNrui6q+S7vemBjeWOhui0puWPt+axoOavlOWvueOAggogKiAzLiAqKueOsOWAvOS4gOiHtOaXtuS4jeWGmeebmCoq77ya6LSm5Y+35YiX6KGo5piv5pW05L2T6JC955uY55qE77yM5ZCm5YiZ5a6a5pe25Zmo5q+PIDMwIOWIhumSnwogKiAgICDkvJrmioogMzkg5p2h6K6w5b2V5YWo6YeP6YeN5YaZ5LiA6YGN77yM55m96ICXIEkvT+OAggogKgogKiDimqDvuI8gYGV4cGlyZXNBdGAg5Y+W5LiN5Yiw5pe2KirkuI3opobnm5YqKuaxoOWGheaXp+WAvO+8mmB1cGRhdGVBY2NvdW50YCDlgZrnmoTmmK8KICogYHsgLi4uZW50cnksIC4uLnBhdGNoIH1g77yM5oqK5a2X5q615YaZ5oiQIGB1bmRlZmluZWRgIOWQjuiQveebmOS8muiiqyBgSlNPTi5zdHJpbmdpZnlgCiAqIOaVtOS4quS4ouW8g++8jFVJIOS6juaYr+aYvuekuuOAjOacquefpeOAjeKAlOKAlCDkv53nlZnml6fkv6Hmga/mr5TmirnmjonlroPmm7TmnInku7flgLzjgIIKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzeW5jQWNjb3VudEV4cGlyeTxUQ3JlZGVudGlhbD4ocGFyYW1zOiB7CiAgLyoqIOi0puWPt+axoO+8m+acquaPkOS+m+aXtumdmem7mOi3s+i/h++8iOWFvOWuueS4jeS8oCBwb29sIOeahOaXouacieiwg+eUqOaWue+8ieOAgiAqLwogIHBvb2w6IEV4cGlyeVN5bmNQb29sIHwgdW5kZWZpbmVkCgogIHByb3ZpZGVyOiBzdHJpbmcKICAvKiog5bey5LuO5Yet5o2u566X5aW955qE6L+H5pyf5L+h5oGv44CCICovCiAgY3JlZGVudGlhbDogVENyZWRlbnRpYWwKICBhY2Nlc3NvcnM6IEV4cGlyeUFjY2Vzc29yczxUQ3JlZGVudGlhbD4KICAvKiog6LCD55So5pa55bey55+l55qE6LSm5Y+3IGlk77yb57y65aSx5pe25oyJ5Yet5o2u6Lqr5Lu95Y+N5p+l44CCICovCiAgYWNjb3VudElkPzogc3RyaW5nCiAgLyoqIOaxoOWGheeOsOWAvO+8jOaPkOS+m+aXtuWQr+eUqOOAjOWPmOS6huaJjeWGmeebmOOAjeefrei3r+OAgiAqLwogIGN1cnJlbnQ/OiBFeHBpcnlDdXJyZW50VmFsdWUKICAvKiog5pel5b+X5YmN57yA77yM5aaCIGAnW2NsaW5lXSdg44CCICovCiAgdGFnOiBzdHJpbmcKICB3YXJuPzogKG1lc3NhZ2U6IHN0cmluZykgPT4gdm9pZAp9KTogUHJvbWlzZTx2b2lkPiB7CiAgY29uc3QgeyBwb29sLCBwcm92aWRlciwgY3JlZGVudGlhbCwgYWNjZXNzb3JzLCBhY2NvdW50SWQsIGN1cnJlbnQsIHRhZyB9ID0gcGFyYW1zCiAgaWYgKHBvb2wgPT09IHVuZGVmaW5lZCkgcmV0dXJuCiAgdHJ5IHsKICAgIGxldCBpZCA9IGFjY291bnRJZAogICAgaWYgKGlkID09PSB1bmRlZmluZWQgfHwgaWQubGVuZ3RoID09PSAwKSB7CiAgICAgIGlkID0gYXdhaXQgcG9vbC5maW5kQWNjb3VudElkQnlDcmVkZW50aWFsKHByb3ZpZGVyLCBhY2Nlc3NvcnMuaWRlbnRpdHlPZihjcmVkZW50aWFsKSkKICAgIH0KICAgIGlmIChpZCA9PT0gdW5kZWZpbmVkIHx8IGlkLmxlbmd0aCA9PT0gMCkgcmV0dXJuCgogICAgY29uc3QgZXhwaXJlc0F0ID0gYWNjZXNzb3JzLmV4cGlyZXNBdE9mKGNyZWRlbnRpYWwpCiAgICBjb25zdCByZWZyZXNoYWJsZSA9IGFjY2Vzc29ycy5yZWZyZXNoYWJsZU9mPy4oY3JlZGVudGlhbCkKICAgIGlmIChleHBpcmVzQXQgPT09IHVuZGVmaW5lZCAmJiByZWZyZXNoYWJsZSA9PT0gdW5kZWZpbmVkKSByZXR1cm4KICAgIGNvbnN0IGV4cGlyeUNoYW5nZWQgPSBleHBpcmVzQXQgIT09IHVuZGVmaW5lZAogICAgICAmJiAoY3VycmVudD8uZXhwaXJlc0F0ID09PSB1bmRlZmluZWQKICAgICAgICB8fCBNYXRoLmFicyhjdXJyZW50LmV4cGlyZXNBdCAtIGV4cGlyZXNBdCkgPiBFWFBJUllfVE9MRVJBTkNFX01TKQogICAgY29uc3QgcmVmcmVzaGFibGVDaGFuZ2VkID0gcmVmcmVzaGFibGUgIT09IHVuZGVmaW5lZAogICAgICAmJiAoY3VycmVudCA9PT0gdW5kZWZpbmVkIHx8IGN1cnJlbnQucmVmcmVzaGFibGUgIT09IHJlZnJlc2hhYmxlKQogICAgaWYgKCFleHBpcnlDaGFuZ2VkICYmICFyZWZyZXNoYWJsZUNoYW5nZWQpIHJldHVybgoKICAgIGF3YWl0IHBvb2wudXBkYXRlQWNjb3VudChpZCwgewogICAgICAuLi4oZXhwaXJlc0F0ID09PSB1bmRlZmluZWQgPyB7fSA6IHsgZXhwaXJlc0F0IH0pLAogICAgICAuLi4ocmVmcmVzaGFibGUgPT09IHVuZGVmaW5lZCA/IHt9IDogeyByZWZyZXNoYWJsZSB9KSwKICAgIH0pCiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIHBhcmFtcy53YXJuPy4oCiAgICAgIGAke3RhZ30g5Yet5o2u5aSE55CG5oiQ5Yqf5L2G5Zue5YaZ6LSm5Y+35rGg55qE5pyJ5pWI5pyf5aSx6LSl77yI5LiN5b2x5ZON5L2/55So77yJ77yaYAogICAgICArIGAke2Vycm9yIGluc3RhbmNlb2YgRXJyb3IgPyBlcnJvci5tZXNzYWdlIDogU3RyaW5nKGVycm9yKX1gLAogICAgKQogIH0KfQoKLyoqCiAqIGByZWZyZXNoQWxsYCDnmoTljZXotKblj7fnvJbmjpLvvJrpnIDopoHliLflsLHliLfjgIHkuI3pnIDopoHlsLHmiormsaDlgLzlr7notKbjgIIKICoKICog44CM5LiN6ZyA6KaB57ut5pyf44CN55qE5YiG5pSvKirkuI3mmK8qKuS4gOWPpSBgY29udGludWVgIOWwseWujOS6iyDigJTigJQg5a2Y6YeP6LSm5Y+355qE5Yet5o2u5pep5bey5ZyoCiAqIOWIq+WkhO+8iElERSAvIOS4iuS4gOi9ruWumuaXtue7reacn++8iee7reWlveS6hu+8jOWPquacieaxoOmHjOi/mOaYr+aXp+WAvO+8m+iLpei3s+i/h+aXtuWvuei0pue8uuWkse+8jAogKiBVSSDkvJoqKuawuOi/nCoq5pi+56S644CM5bey6L+H5pyf44CN77yM5q2j5piv5pysIGlzc3VlIOmHjOacgOmavuiHquaEiOeahOmCo+S4gOWNiuOAggogKgogKiBAcmV0dXJucyDmmK/lkKbnnJ/nmoTlj5HkuobkuIDmrKHnu63mnJ/or7fmsYLvvIjkvpvosIPnlKjmlrnorqHmlbAv5pel5b+X77yJ44CCCiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gcmVmcmVzaEFjY291bnRXaXRoUmVjb25jaWxlPFRDcmVkZW50aWFsPihwYXJhbXM6IHsKICBwb29sOiBFeHBpcnlTeW5jUG9vbAogIHByb3ZpZGVyOiBzdHJpbmcKICB0YWc6IHN0cmluZwogIGFjY291bnRJZDogc3RyaW5nCiAgY3JlZGVudGlhbDogVENyZWRlbnRpYWwKICBhY2Nlc3NvcnM6IEV4cGlyeUFjY2Vzc29yczxUQ3JlZGVudGlhbD4KICAvKiog5rGg5YaF546w5YC877yI6YCa5bi45bCx5pivIGBlbnRyeWAg5pys6Lqr77yJ44CCICovCiAgY3VycmVudD86IEV4cGlyeUN1cnJlbnRWYWx1ZQogIC8qKiDmiafooYznnJ/mraPnmoTnu63mnJ/lubYqKuiQveebmOWHreaNrioq77yb5aSx6LSl5bqU5oqb6ZSZ44CCICovCiAgcmVmcmVzaDogKGNyZWRlbnRpYWw6IFRDcmVkZW50aWFsKSA9PiBQcm9taXNlPFRDcmVkZW50aWFsPgogIC8qKiDnu63mnJ/miJDlip/lkI7lhpnlm57lh63mja7lrZjlgqjjgIIgKi8KICBzYXZlOiAoY3JlZGVudGlhbDogVENyZWRlbnRpYWwpID0+IFByb21pc2U8dm9pZD4KICB3YXJuPzogKG1lc3NhZ2U6IHN0cmluZykgPT4gdm9pZAogIGluZm8/OiAobWVzc2FnZTogc3RyaW5nKSA9PiB2b2lkCn0pOiBQcm9taXNlPGJvb2xlYW4+IHsKICBjb25zdCB7IHBvb2wsIHByb3ZpZGVyLCB0YWcsIGFjY291bnRJZCwgY3JlZGVudGlhbCwgYWNjZXNzb3JzLCBjdXJyZW50LCByZWZyZXNoLCBzYXZlIH0gPSBwYXJhbXMKICBjb25zdCBleHBpcmVzQXQgPSBhY2Nlc3NvcnMuZXhwaXJlc0F0T2YoY3JlZGVudGlhbCkKCiAgaWYgKCFzaG91bGRSZWZyZXNoTm93KGV4cGlyZXNBdCkpIHsKICAgIC8vIOWHreaNruS7jeWcqOacieaViOacn+WGhe+8muWPquaKiuaxoOWAvOWvuei0pu+8jOS4jeWPkeivt+axguOAggogICAgYXdhaXQgc3luY0FjY291bnRFeHBpcnkoewogICAgICBwb29sLAogICAgICBwcm92aWRlciwKICAgICAgY3JlZGVudGlhbCwKICAgICAgYWNjZXNzb3JzLAogICAgICBhY2NvdW50SWQsCiAgICAgIGN1cnJlbnQsCiAgICAgIHRhZywKICAgICAgd2FybjogcGFyYW1zLndhcm4sCiAgICB9KQogICAgcmV0dXJuIGZhbHNlCiAgfQoKICBjb25zdCByZWZyZXNoZWQgPSBhd2FpdCByZWZyZXNoKGNyZWRlbnRpYWwpCiAgLy8g4pqg77iPIOe7reacn+WTjeW6lOe8uuiuv+mXruS7pOeJjOaXtioq57ud5LiN6IO9KirmioogYHVuZGVmaW5lZGAg6JC955uY77ya6YKj5Lya5oqK5LiA5Lu95aW95Yet5o2uCiAgLy8g6KaG55uW5oiQIGAidW5kZWZpbmVkImAg5a2X56ym5Liy77yM6LSm5Y+355u05o6l5oql5bqf77yI5Y+q6IO96YeN5paw55m75b2V77yJ44CCCiAgaWYgKHJlZnJlc2hlZCA9PT0gdW5kZWZpbmVkKSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoYCR7dGFnfSDnu63mnJ/lk43lupTnvLrlsJHorr/pl67ku6TniYzvvIzlh63mja7mnKrmm7TmlrBgKQogIH0KICBhd2FpdCBzYXZlKHJlZnJlc2hlZCkKICBhd2FpdCBzeW5jQWNjb3VudEV4cGlyeSh7CiAgICBwb29sLAogICAgcHJvdmlkZXIsCiAgICBjcmVkZW50aWFsOiByZWZyZXNoZWQsCiAgICBhY2Nlc3NvcnMsCiAgICBhY2NvdW50SWQsCiAgICBjdXJyZW50LAogICAgdGFnLAogICAgd2FybjogcGFyYW1zLndhcm4sCiAgfSkKICBwYXJhbXMuaW5mbz8uKGAke3RhZ30g6LSm5Y+3ICR7YWNjb3VudElkfSDlt7Lnu63mnJ9gKQogIHJldHVybiB0cnVlCn0K
+import type { AccountPool } from './account-pool.js'
+import type { ProviderAccountEntry } from './types.js'
+import { REFRESH_LEAD_MS } from './refresh.js'
+
+/**
+ * 账号池「有效期」的共享回写与 lead-time 判据。
+ *
+ * ## 为什么需要这个模块（issue !IKIRTT 的真实缺陷）
+ *
+ * UI 账号卡片的「有效期：已过期」读的是**账号池的 `expiresAt`**
+ * （`plugin-src/client/channel-pack.js` 的 `account.expiresAt <= Date.now()`），
+ * 而不是凭据里 access_token 的真实 `exp`。于是只要凭据被更新过而**索引没跟上**，
+ * 就会出现「显示已过期、但发消息完全正常」的数据源分叉。
+ *
+ * 这条分叉有两条产生路径，都真实发生过：
+ *
+ * 本模块把 raccoon 已经验证过的写法抽成一份实现，让九个 provider 共用 ——
+ * 与 AGENTS.md「差异收敛到产品配置、缺陷只修一遍」的一贯做法一致。
+ */
+
+/** 池内条目的现值（用于「变了才写盘」的短路）。 */
+export interface ExpiryCurrentValue {
+  expiresAt?: number
+  refreshable?: boolean
+}
+
+/**
+ * 回写有效期所需的**最小**账号池能力。
+ *
+ * 刻意不依赖整个 `AccountPool` 类：本模块只做「反查 + 打补丁」两件事，
+ * 与账号池的缓存、落盘、模型黑名单等无关。收窄到接口也让单测可以直接
+ * 传一个结构替身，而不必先构造真池。
+ */
+export interface ExpirySyncPool {
+  updateAccount(
+    id: string,
+    patch: Partial<Pick<ProviderAccountEntry, 'expiresAt' | 'refreshable'>>,
+  ): Promise<void>
+  findAccountIdByCredential(provider: string, identity: string): Promise<string>
+}
+
+/** 从各家凭据取过期信息的能力（各 provider 凭据类型不同，故以提取器注入）。 */
+export interface ExpiryAccessors<TCredential> {
+  /** access_token 的过期时刻（毫秒）；`undefined` 表示凭据里读不到。 */
+  expiresAtOf: (credential: TCredential) => number | undefined
+  /**
+   * 凭据是否仍可续期。
+   *
+   * ⚠️ **不提供时只同步 `expiresAt`、绝不碰 `refreshable`**。Loomy 必须走这条：
+   * 它的 `isLoomyRefreshable` **恒为 `false`**（服务端没有任何 refresh 端点，
+   * 这是诚实标记），若让共享实现据此把池里写 `false`，反而会把账号池改成
+   * 与该产品实际行为不符的状态。
+   */
+  refreshableOf?: (credential: TCredential) => boolean
+  /**
+   * `AccountPool.findAccountIdByCredential` 的凭据身份。
+   *
+   * ⚠️ 该参数的语义是「**凭据内容**」（通常是 access_token）而**不是 ref 名**，
+   * 传 ref 名会恒匹配失败且**静默无报错**（raccoon 踩过，见其方法注释）。
+   */
+  identityOf: (credential: TCredential) => string
+}
+
+/** 容差：毫秒时间戳来自 JWT 的秒级 `exp`，换算后可能有 1 秒内的舍入。 */
+const EXPIRY_TOLERANCE_MS = 1000
+
+/**
+ * 本轮是否需要为该凭据发一次续期请求（lead-time 语义）。
+ *
+ * 与单凭据时代 `computeFirstRefreshDelayMs` 的 `expiresAt - now <= REFRESH_LEAD_MS`
+ * 同一判据：**距过期不足 1 小时（或已过期、或读不到过期时间）才刷**。
+ *
+ * ## 为什么判据用**凭据的**过期时间而不是账号池的 `expiresAt`
+ *
+ * 池值正是本缺陷里可能陈旧的那份数据（按需续期不回写、老版本从未回写）。
+ * 拿它当判据会让「凭据其实快过期」的账号被跳过；而凭据本体是权威值，
+ * 读它只是一次本地存储访问，不花网络也不花模型额度。
+ *
+ * @param expiresAtMs 凭据 access_token 的过期时刻；`undefined` 一律视为需要刷。
+ */
+export function shouldRefreshNow(expiresAtMs: number | undefined, nowMs = Date.now()): boolean {
+  if (expiresAtMs === undefined || !Number.isFinite(expiresAtMs)) return true
+  return expiresAtMs - nowMs <= REFRESH_LEAD_MS
+}
+
+/**
+ * 把凭据的过期信息同步回账号池（UI 读的就是这里）。
+ *
+ * 三条从 raccoon 既有实现继承下来的硬规矩，改动时必须保持：
+ *
+ * 1. **失败只记日志、绝不上抛**：调用点是「凭据已经续期成功」之后，
+ *    此时因为写索引失败而报错，会让用户以为续期失败、甚至触发无谓的重新登录。
+ *    索引是展示层数据，不该反噬凭据本身。
+ * 2. **优先用调用方给的 `accountId`**：`refreshAll` 手里本来就有 entry，
+ *    无需反查；只有在缺失时才退化为按凭据身份遍历账号池比对。
+ * 3. **现值一致时不写盘**：账号列表是整体落盘的，否则定时器每 30 分钟
+ *    会把 39 条记录全量重写一遍，白耗 I/O。
+ *
+ * ⚠️ `expiresAt` 取不到时**不覆盖**池内旧值：`updateAccount` 做的是
+ * `{ ...entry, ...patch }`，把字段写成 `undefined` 后落盘会被 `JSON.stringify`
+ * 整个丢弃，UI 于是显示「未知」—— 保留旧信息比抹掉它更有价值。
+ */
+export async function syncAccountExpiry<TCredential>(params: {
+  /** 账号池；未提供时静默跳过（兼容不传 pool 的既有调用方）。 */
+  pool: ExpirySyncPool | undefined
+
+  provider: string
+  /** 已从凭据算好的过期信息。 */
+  credential: TCredential
+  accessors: ExpiryAccessors<TCredential>
+  /** 调用方已知的账号 id；缺失时按凭据身份反查。 */
+  accountId?: string
+  /** 池内现值，提供时启用「变了才写盘」短路。 */
+  current?: ExpiryCurrentValue
+  /** 日志前缀，如 `'[cline]'`。 */
+  tag: string
+  warn?: (message: string) => void
+}): Promise<void> {
+  const { pool, provider, credential, accessors, accountId, current, tag } = params
+  if (pool === undefined) return
+  try {
+    let id = accountId
+    if (id === undefined || id.length === 0) {
+      id = await pool.findAccountIdByCredential(provider, accessors.identityOf(credential))
+    }
+    if (id === undefined || id.length === 0) return
+
+    const expiresAt = accessors.expiresAtOf(credential)
+    const refreshable = accessors.refreshableOf?.(credential)
+    if (expiresAt === undefined && refreshable === undefined) return
+    const expiryChanged = expiresAt !== undefined
+      && (current?.expiresAt === undefined
+        || Math.abs(current.expiresAt - expiresAt) > EXPIRY_TOLERANCE_MS)
+    const refreshableChanged = refreshable !== undefined
+      && (current === undefined || current.refreshable !== refreshable)
+    if (!expiryChanged && !refreshableChanged) return
+
+    await pool.updateAccount(id, {
+      ...(expiresAt === undefined ? {} : { expiresAt }),
+      ...(refreshable === undefined ? {} : { refreshable }),
+    })
+  } catch (error) {
+    params.warn?.(
+      `${tag} 凭据处理成功但回写账号池的有效期失败（不影响使用）：`
+      + `${error instanceof Error ? error.message : String(error)}`,
+    )
+  }
+}
+
+/**
+ * `refreshAll` 的单账号编排：需要刷就刷、不需要就把池值对账。
+ *
+ * 「不需要续期」的分支**不是**一句 `continue` 就完事 —— 存量账号的凭据早已在
+ * 别处（IDE / 上一轮定时续期）续好了，只有池里还是旧值；若跳过时对账缺失，
+ * UI 会**永远**显示「已过期」，正是本 issue 里最难自愈的那一半。
+ *
+ * @returns 是否真的发了一次续期请求（供调用方计数/日志）。
+ */
+export async function refreshAccountWithReconcile<TCredential>(params: {
+  pool: ExpirySyncPool
+  provider: string
+  tag: string
+  accountId: string
+  credential: TCredential
+  accessors: ExpiryAccessors<TCredential>
+  /** 池内现值（通常就是 `entry` 本身）。 */
+  current?: ExpiryCurrentValue
+  /** 执行真正的续期并**落盘凭据**；失败应抛错。 */
+  refresh: (credential: TCredential) => Promise<TCredential>
+  /** 续期成功后写回凭据存储。 */
+  save: (credential: TCredential) => Promise<void>
+  warn?: (message: string) => void
+  info?: (message: string) => void
+}): Promise<boolean> {
+  const { pool, provider, tag, accountId, credential, accessors, current, refresh, save } = params
+  const expiresAt = accessors.expiresAtOf(credential)
+
+  if (!shouldRefreshNow(expiresAt)) {
+    // 凭据仍在有效期内：只把池值对账，不发请求。
+    await syncAccountExpiry({
+      pool,
+      provider,
+      credential,
+      accessors,
+      accountId,
+      current,
+      tag,
+      warn: params.warn,
+    })
+    return false
+  }
+
+  const refreshed = await refresh(credential)
+  // ⚠️ 续期响应缺访问令牌时**绝不能**把 `undefined` 落盘：那会把一份好凭据
+  // 覆盖成 `"undefined"` 字符串，账号直接报废（只能重新登录）。
+  if (refreshed === undefined) {
+    throw new Error(`${tag} 续期响应缺少访问令牌，凭据未更新`)
+  }
+  await save(refreshed)
+  await syncAccountExpiry({
+    pool,
+    provider,
+    credential: refreshed,
+    accessors,
+    accountId,
+    current,
+    tag,
+    warn: params.warn,
+  })
+  params.info?.(`${tag} 账号 ${accountId} 已续期`)
+  return true
+}

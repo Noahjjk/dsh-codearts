@@ -1,1 +1,131 @@
-LyoqCiAqIOOAjOmUgeWumuawuOS5heenr+WIhuOAjeW8gOWFs+ihqOeahCoq54us56uLKirmjIHkuYXljJbmlofmoaPjgIIKICoKICogIyMg5Li65LuA5LmI5LiN5LiO6LSm5Y+35rGg5ZCM5pS+5LiA5Lu9IHN0YXRlLmpzb27vvIjnnJ/lrp7po47pmanvvIznlKjmiLcgMjAyNi0wOS0yOSDlrprmoYjvvIkKICoKICogYCREU0hfSE9NRS9jaGFubmVsLXBhY2svc3RhdGUuanNvbmAg5pivICoqZHNoIGhvbWUg57qn44CB5YWo5bGA5YWx5LqrKirnmoTvvJrlkIzmnLrkuIrlpJrkuKoKICogcHJvZmlsZSDnlKjnmoTmmK/lkIzkuIDkuKogaG9tZe+8jOS6juaYr+S4gOWPsOacuuWZqOS4iueahCBgZGVza3RvcGAg5LiOIGB3ZWJgIC8gYHR1aWAgLwogKiBgaGVhZGxlc3NgIOivu+WIsOeahOaYryoq5ZCM5LiA5Lu9KirotKblj7fmsaDmlofmoaPjgIIKICoKICog6ICM5pys5o+S5Lu255qE5a2Y5YKo5pivKirmlbTkvZPmm7/mjaIqKuivreS5ie+8iGBzdG9yZS5zYXZlKOWFqOmHjyBzdGF0ZSlg77yJ44CC5LqO5piv77yaCiAqCiAqIOKaoO+4jyDlkI7mnpzkuI3mmK/mmL7npLrpl67popjvvIzogIzmmK8qKuihjOS4uioq6Zeu6aKY77ya6Kej6ZSB5ZCO6YCJ5Y+357un57ut5raI6ICX5rC45LmF56ev5YiG77yMCiAqIOiAjOenr+WIhueDp+aOiSoq5LiN5Y+v5pKk5ZueKirjgILov5nkuI7mnKzmlofku7blj43lpI3orrDlvZXnmoTpgqPnsbvnvLrpmbfvvIgi5pW05L2T5YaZ5YWl5ryP5bim5a2X5q61CiAqIOWwseS8muiiq+mdmem7mOaKueaOiSLvvInlkIzmupDvvIzljLrliKvlj6rmmK/ov5nmrKHmvI/luKbnmoTkuIDmlrnmmK8qKuWPpuS4gOadoeW3peS9nOWMuumHjOaIkeS7rOaXoOazlQogKiDkv67mlLnnmoTml6fniYjmnKzku6PnoIEqKu+8iOeUqOaIt+WIu+aEj+aKiiBkZXNrdG9wIOS4jiB3ZWIg5YiG5oiQ5Lik5Liq5LqS5LiN5b2x5ZON55qE5bel5L2c5Yy677yJ44CCCiAqCiAqIOKHkiDnu5PorrrvvJoqKuaKiumUgeWumuihqOaLhuWIsOacrOaWh+S7tui/meS7veeLrOeri+aWh+ahoyoq77yM5pen5Luj56CB5LuO5LiN6K+75YaZ5a6D77yM5Lik5Liq5bel5L2c5Yy6CiAqIOWboOatpOWcqOi/meS4gOeCueS4iuecn+ato+S6kuS4jeW5suaJsOOAggogKgogKiAjIyDkuI7ml6fniYggc3RhdGUuanNvbiDnmoTlhbzlrrnvvIjljZXlkJHov4Hnp7vvvIzlj6rorqQi5paH5Lu25LiN5a2Y5ZyoIu+8iQogKgogKiDor6XlrZfmrrXml6nlhYjkvY/lnKggc3RhdGUuanNvbiDnmoQgYGxvb215UGVybWFuZW50TG9ja2VkYCDph4zvvIzogIHnlKjmiLfno4Hnm5jkuIrlj6rmnInlroPjgIIKICog5pWF5pys5paH5qGjKirkuI3lrZjlnKgqKuaXtuivu+iAgeWtl+aute+8iOS/neS9j+WNh+e6p+WJjeeahOeKtuaAge+8ie+8m+S4gOaXpuacrOaWh+aho+WtmOWcqO+8jOWug+WwseaYrwogKiAqKuWUr+S4gOadg+WogSoq77yM5LiN5YaN5Zue55yL6ICB5a2X5q61IOKAlOKAlCDlkKbliJnnlKjmiLflnKggZGVza3RvcCDph4zop6PplIEgTG9vbXkg5ZCO77yM5Lya6KKrCiAqIOiAgeWtl+autemHjOmCo+S4qumZiOaXp+eahCBgdHJ1ZWAg6YeN5paw5ouJ5Zue6ZSB5a6a5oCB77yI5YaZ5L6n5ZCM5pe25ZCM5q2l6ICB5a2X5q6177yM6KeBIEFjY291bnRQb29s77yJ44CCCiAqLwoKaW1wb3J0IHsgZXhpc3RzU3luYywgbWtkaXJTeW5jLCByZWFkRmlsZVN5bmMsIHJlbmFtZVN5bmMsIHdyaXRlRmlsZVN5bmMgfSBmcm9tICdub2RlOmZzJwppbXBvcnQgeyBqb2luIH0gZnJvbSAnbm9kZTpwYXRoJwppbXBvcnQgdHlwZSB7IENvbnRleHQgfSBmcm9tICdAZGVlcHNlZWstYWkvY29yZGlzJwppbXBvcnQgdHlwZSB7IFBlcm1hbmVudExvY2tNYXAgfSBmcm9tICcuL2NoYW5uZWwtcGFjay1zdG9yZS5qcycKaW1wb3J0IHsgc2FuaXRpemVQZXJtYW5lbnRMb2NrcyB9IGZyb20gJy4vY2hhbm5lbC1wYWNrLXN0b3JlLmpzJwppbXBvcnQgeyByZXNvbHZlQ2hhbm5lbFBhY2tIb21lIH0gZnJvbSAnLi9jaGFubmVsLXBhY2stc3RvcmUuanMnCgovKiog54us56uL5paH5qGj55qE5paH5Lu25ZCN77yI5LiOIHN0YXRlLmpzb24g5ZCM55uu5b2V77yJ44CCICovCmV4cG9ydCBjb25zdCBQRVJNQU5FTlRfTE9DS1NfRklMRSA9ICdwZXJtYW5lbnQtbG9ja3MuanNvbicKCi8qKiDplIHlrprooajlkI7nq6/nmoTnp43nsbvvvJrmlofku7bvvIjmraPluLjvvInmiJblhoXlrZjvvIjml6Dms5XlrprkvY0gaG9tZSDml7bnmoTmmL7lvI/pmY3nuqfvvInjgIIgKi8KZXhwb3J0IHR5cGUgUGVybWFuZW50TG9ja1N0b3JlS2luZCA9ICdmaWxlJyB8ICdtZW1vcnknCgovKiog6K+75Y+W57uT5p6c77ya5Yy65YiG44CM5paH5qGj5LiN5a2Y5Zyo44CN5LiO44CM5a2Y5Zyo5L2G5piv56m66KGo44CN4oCU4oCUIOingeaWh+S7tuWktOeahOi/geenu+WIpOaNruOAgiAqLwpleHBvcnQgdHlwZSBQZXJtYW5lbnRMb2NrUmVhZCA9CiAgfCB7IGV4aXN0czogZmFsc2U7IGxvY2tzOiBQZXJtYW5lbnRMb2NrTWFwIH0KICB8IHsgZXhpc3RzOiB0cnVlOyBsb2NrczogUGVybWFuZW50TG9ja01hcCB9CgovKioKICog54us56uL5paH5qGj55qE6K+75YaZ5o6l5Y+j77yI5ZCM5q2l6K+744CB5byC5q2l5YaZ77yM5LiOIGBDaGFubmVsUGFja1N0b3JlYCDlkIzmrL7nuqblrprvvInjgIIKICovCmV4cG9ydCBpbnRlcmZhY2UgUGVybWFuZW50TG9ja1N0b3JlIHsKICByZWFkb25seSBraW5kOiBQZXJtYW5lbnRMb2NrU3RvcmVLaW5kCiAgLyoqIOi9veWFpemUgeWumuihqO+8m+aWh+aho+S4jeWtmOWcqOaXtiBgZXhpc3RzOiBmYWxzZWDvvIjorqnosIPnlKjmlrnlhrPlrprlpoLkvZXov4Hnp7vvvInjgIIgKi8KICBsb2FkKCk6IFBlcm1hbmVudExvY2tSZWFkCiAgLyoqIOaVtOS9k+WGmeWFpemUgeWumuihqO+8iOWOn+WtkOWGme+8ieOAgiAqLwogIHNhdmUobG9ja3M6IFBlcm1hbmVudExvY2tNYXApOiBQcm9taXNlPHZvaWQ+Cn0KCi8qKiDku4XlhoXlrZjlkI7nq6/vvJrml6Dms5XlrprkvY0gZHNoIGhvbWUg5pe255qE5pi+5byP6ZmN57qn77yI5LiOIE1lbW9yeVN0b3JlIOWQjOetlu+8ieOAgiAqLwpjbGFzcyBNZW1vcnlMb2NrU3RvcmUgaW1wbGVtZW50cyBQZXJtYW5lbnRMb2NrU3RvcmUgewogIHJlYWRvbmx5IGtpbmQgPSAnbWVtb3J5JyBhcyBjb25zdAogIHByaXZhdGUgbG9ja3M6IFBlcm1hbmVudExvY2tNYXAgPSB7fQogIHByaXZhdGUgd3JpdHRlbiA9IGZhbHNlCgogIGxvYWQoKTogUGVybWFuZW50TG9ja1JlYWQgewogICAgcmV0dXJuIHsgZXhpc3RzOiB0aGlzLndyaXR0ZW4sIGxvY2tzOiB7IC4uLnRoaXMubG9ja3MgfSB9CiAgfQoKICBhc3luYyBzYXZlKGxvY2tzOiBQZXJtYW5lbnRMb2NrTWFwKTogUHJvbWlzZTx2b2lkPiB7CiAgICB0aGlzLmxvY2tzID0geyAuLi5sb2NrcyB9CiAgICB0aGlzLndyaXR0ZW4gPSB0cnVlCiAgfQp9CgovKiog5paH5Lu25ZCO56uv77yaYCREU0hfSE9NRS9jaGFubmVsLXBhY2svcGVybWFuZW50LWxvY2tzLmpzb25g77yI5Y6f5a2Q5YaZ77yadG1wICsgcmVuYW1l77yJ44CCICovCmNsYXNzIEZpbGVMb2NrU3RvcmUgaW1wbGVtZW50cyBQZXJtYW5lbnRMb2NrU3RvcmUgewogIHJlYWRvbmx5IGtpbmQgPSAnZmlsZScgYXMgY29uc3QKCiAgY29uc3RydWN0b3IoCiAgICBwcml2YXRlIHJlYWRvbmx5IHBhdGg6IHN0cmluZywKICAgIHByaXZhdGUgcmVhZG9ubHkgbG9nZ2VyOiB7IHdhcm4obWVzc2FnZTogc3RyaW5nKTogdm9pZCB9IHwgdW5kZWZpbmVkLAogICkge30KCiAgbG9hZCgpOiBQZXJtYW5lbnRMb2NrUmVhZCB7CiAgICB0cnkgewogICAgICBpZiAoIWV4aXN0c1N5bmModGhpcy5wYXRoKSkgcmV0dXJuIHsgZXhpc3RzOiBmYWxzZSwgbG9ja3M6IHt9IH0KICAgICAgY29uc3QgcGFyc2VkID0gSlNPTi5wYXJzZShyZWFkRmlsZVN5bmModGhpcy5wYXRoLCAndXRmLTgnKSkgYXMgdW5rbm93bgogICAgICByZXR1cm4geyBleGlzdHM6IHRydWUsIGxvY2tzOiBzYW5pdGl6ZVBlcm1hbmVudExvY2tzKGxvY2tzRmllbGRPZihwYXJzZWQpKSB9CiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICAvLyDmjZ/lnY/ml7bmjInjgIzmlofmoaPlrZjlnKjkvYbnqbrooajjgI3lpITnkIbvvJoqKuS4jSoq5Zue6JC95Yiw6ICB55qEIHN0YXRlLmpzb24g5a2X5q61IOKAlOKAlAogICAgICAvLyDpgqPmnaHot6/lvoTkvJrmiornlKjmiLflt7Lop6PpmaTnmoTplIHlrprph43mlrDmiZPlvIDvvIjkv53lrojmlrnlkJHlnKjov5nph4zmmK/lj43nmoTvvInjgIIKICAgICAgdGhpcy5sb2dnZXI/Lndhcm4oYFtjaGFubmVsLXBhY2tdIOivu+WPliAke3RoaXMucGF0aH0g5aSx6LSl77yM5oyJ5pyq6ZSB5a6a5aSE55CGOiAke1N0cmluZyhlcnJvcil9YCkKICAgICAgcmV0dXJuIHsgZXhpc3RzOiB0cnVlLCBsb2Nrczoge30gfQogICAgfQogIH0KCiAgYXN5bmMgc2F2ZShsb2NrczogUGVybWFuZW50TG9ja01hcCk6IFByb21pc2U8dm9pZD4gewogICAgbWtkaXJTeW5jKGpvaW4odGhpcy5wYXRoLCAnLi4nKSwgeyByZWN1cnNpdmU6IHRydWUgfSkKICAgIGNvbnN0IHRtcCA9IGAke3RoaXMucGF0aH0udG1wYAogICAgLy8g5bimIHNjaGVtYSDmoIforrDvvJrkuI7mnKzku5PlupPlhbblroPnirbmgIHmlofmoaPlkIzmg6/kvovvvIzkvr/kuo7lsIbmnaXmvJTov5vml7bliKTliKvjgIIKICAgIHdyaXRlRmlsZVN5bmModG1wLCBKU09OLnN0cmluZ2lmeSh7IHNjaGVtYTogU0NIRU1BLCBsb2NrcyB9LCBudWxsLCAyKSwgJ3V0Zi04JykKICAgIHJlbmFtZVN5bmModG1wLCB0aGlzLnBhdGgpCiAgfQp9Cgpjb25zdCBTQ0hFTUEgPSAnY2hhbm5lbC1wYWNrL3Blcm1hbmVudC1sb2Nrcy92MScKCi8qKgogKiDlj5blh7rmlofmoaPph4znmoTplIHlrprooajlrZfmrrXvvIzlkIzml7blhbzlrrkqKuijuOihqCoq5b2i5oCB44CCCiAqLwpmdW5jdGlvbiBsb2Nrc0ZpZWxkT2YocGFyc2VkOiB1bmtub3duKTogdW5rbm93biB7CiAgaWYgKHR5cGVvZiBwYXJzZWQgIT09ICdvYmplY3QnIHx8IHBhcnNlZCA9PT0gbnVsbCB8fCBBcnJheS5pc0FycmF5KHBhcnNlZCkpIHJldHVybiBwYXJzZWQKICBjb25zdCByZWNvcmQgPSBwYXJzZWQgYXMgUmVjb3JkPHN0cmluZywgdW5rbm93bj4KICBpZiAocmVjb3JkLmxvY2tzICE9PSB1bmRlZmluZWQpIHJldHVybiByZWNvcmQubG9ja3MKICAvLyDpobblsYLlkKvlt7Lnn6UgcHJvdmlkZXIg6ZSu5oiW5Li656m65a+56LGh5pe26KeG5Li66KO46KGoCiAgaWYgKHJlY29yZC5zY2hlbWEgPT09IHVuZGVmaW5lZCkgcmV0dXJuIHJlY29yZAogIHJldHVybiB7fQp9CgovKioKICog5Yib5bu66ZSB5a6a6KGo5ZCO56uv44CCCiAqCiAqIGhvbWUg55qE6Kej5p6Q5LiO6LSm5Y+35rGgKirlkIzkuIDkuKrlh73mlbAqKu+8iGByZXNvbHZlQ2hhbm5lbFBhY2tIb21lYO+8ie+8jOS/neivgeS4pOS7veaWh+ahowogKiDmsLjov5zokL3lnKjlkIzkuIDnm67lvZUg4oCU4oCUIOWQpuWImeS8muWHuueOsOOAjOi0puWPt+axoOWcqCBBIOWkhOOAgemUgeWumuihqOWcqCBCIOWkhOOAjeeahOWIhuijguOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIGNyZWF0ZVBlcm1hbmVudExvY2tTdG9yZShjdHg6IENvbnRleHQpOiBQZXJtYW5lbnRMb2NrU3RvcmUgewogIGNvbnN0IGhvbWUgPSByZXNvbHZlQ2hhbm5lbFBhY2tIb21lKGN0eCkKICBpZiAoaG9tZSA9PT0gdW5kZWZpbmVkKSB7CiAgICBjdHgubG9nZ2VyPy53YXJuPy4oJ1tjaGFubmVsLXBhY2tdIOaXoOazleWumuS9jSBEU0ggaG9tZe+8jOawuOS5heenr+WIhumUgeWumuW8gOWFs+S7heWtmOWcqOS6juWGheWtmOS4rScpCiAgICByZXR1cm4gbmV3IE1lbW9yeUxvY2tTdG9yZSgpCiAgfQogIHJldHVybiBuZXcgRmlsZUxvY2tTdG9yZShqb2luKGhvbWUsICdjaGFubmVsLXBhY2snLCBQRVJNQU5FTlRfTE9DS1NfRklMRSksIGN0eC5sb2dnZXIpCn0K
+/**
+ * 「锁定永久积分」开关表的**独立**持久化文档。
+ *
+ * ## 为什么不与账号池同放一份 state.json（真实风险，用户 2026-09-29 定案）
+ *
+ * `$DSH_HOME/channel-pack/state.json` 是 **dsh home 级、全局共享**的：同机上多个
+ * profile 用的是同一个 home，于是一台机器上的 `desktop` 与 `web` / `tui` /
+ * `headless` 读到的是**同一份**账号池文档。
+ *
+ * 而本插件的存储是**整体替换**语义（`store.save(全量 state)`）。于是：
+ *
+ * ⚠️ 后果不是显示问题，而是**行为**问题：解锁后选号继续消耗永久积分，
+ * 而积分烧掉**不可撤回**。这与本文件反复记录的那类缺陷（"整体写入漏带字段
+ * 就会被静默抹掉"）同源，区别只是这次漏带的一方是**另一条工作区里我们无法
+ * 修改的旧版本代码**（用户刻意把 desktop 与 web 分成两个互不影响的工作区）。
+ *
+ * ⇒ 结论：**把锁定表拆到本文件这份独立文档**，旧代码从不读写它，两个工作区
+ * 因此在这一点上真正互不干扰。
+ *
+ * ## 与旧版 state.json 的兼容（单向迁移，只认"文件不存在"）
+ *
+ * 该字段早先住在 state.json 的 `loomyPermanentLocked` 里，老用户磁盘上只有它。
+ * 故本文档**不存在**时读老字段（保住升级前的状态）；一旦本文档存在，它就是
+ * **唯一权威**，不再回看老字段 —— 否则用户在 desktop 里解锁 Loomy 后，会被
+ * 老字段里那个陈旧的 `true` 重新拉回锁定态（写侧同时同步老字段，见 AccountPool）。
+ */
+
+import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+import type { Context } from '@deepseek-ai/cordis'
+import type { PermanentLockMap } from './channel-pack-store.js'
+import { sanitizePermanentLocks } from './channel-pack-store.js'
+import { resolveChannelPackHome } from './channel-pack-store.js'
+
+/** 独立文档的文件名（与 state.json 同目录）。 */
+export const PERMANENT_LOCKS_FILE = 'permanent-locks.json'
+
+/** 锁定表后端的种类：文件（正常）或内存（无法定位 home 时的显式降级）。 */
+export type PermanentLockStoreKind = 'file' | 'memory'
+
+/** 读取结果：区分「文档不存在」与「存在但是空表」—— 见文件头的迁移判据。 */
+export type PermanentLockRead =
+  | { exists: false; locks: PermanentLockMap }
+  | { exists: true; locks: PermanentLockMap }
+
+/**
+ * 独立文档的读写接口（同步读、异步写，与 `ChannelPackStore` 同款约定）。
+ */
+export interface PermanentLockStore {
+  readonly kind: PermanentLockStoreKind
+  /** 载入锁定表；文档不存在时 `exists: false`（让调用方决定如何迁移）。 */
+  load(): PermanentLockRead
+  /** 整体写入锁定表（原子写）。 */
+  save(locks: PermanentLockMap): Promise<void>
+}
+
+/** 仅内存后端：无法定位 dsh home 时的显式降级（与 MemoryStore 同策）。 */
+class MemoryLockStore implements PermanentLockStore {
+  readonly kind = 'memory' as const
+  private locks: PermanentLockMap = {}
+  private written = false
+
+  load(): PermanentLockRead {
+    return { exists: this.written, locks: { ...this.locks } }
+  }
+
+  async save(locks: PermanentLockMap): Promise<void> {
+    this.locks = { ...locks }
+    this.written = true
+  }
+}
+
+/** 文件后端：`$DSH_HOME/channel-pack/permanent-locks.json`（原子写：tmp + rename）。 */
+class FileLockStore implements PermanentLockStore {
+  readonly kind = 'file' as const
+
+  constructor(
+    private readonly path: string,
+    private readonly logger: { warn(message: string): void } | undefined,
+  ) {}
+
+  load(): PermanentLockRead {
+    try {
+      if (!existsSync(this.path)) return { exists: false, locks: {} }
+      const parsed = JSON.parse(readFileSync(this.path, 'utf-8')) as unknown
+      return { exists: true, locks: sanitizePermanentLocks(locksFieldOf(parsed)) }
+    } catch (error) {
+      // 损坏时按「文档存在但空表」处理：**不**回落到老的 state.json 字段 ——
+      // 那条路径会把用户已解除的锁定重新打开（保守方向在这里是反的）。
+      this.logger?.warn(`[channel-pack] 读取 ${this.path} 失败，按未锁定处理: ${String(error)}`)
+      return { exists: true, locks: {} }
+    }
+  }
+
+  async save(locks: PermanentLockMap): Promise<void> {
+    mkdirSync(join(this.path, '..'), { recursive: true })
+    const tmp = `${this.path}.tmp`
+    // 带 schema 标记：与本仓库其它状态文档同惯例，便于将来演进时判别。
+    writeFileSync(tmp, JSON.stringify({ schema: SCHEMA, locks }, null, 2), 'utf-8')
+    renameSync(tmp, this.path)
+  }
+}
+
+const SCHEMA = 'channel-pack/permanent-locks/v1'
+
+/**
+ * 取出文档里的锁定表字段，同时兼容**裸表**形态。
+ */
+function locksFieldOf(parsed: unknown): unknown {
+  if (typeof parsed !== 'object' || parsed === null || Array.isArray(parsed)) return parsed
+  const record = parsed as Record<string, unknown>
+  if (record.locks !== undefined) return record.locks
+  // 顶层含已知 provider 键或为空对象时视为裸表
+  if (record.schema === undefined) return record
+  return {}
+}
+
+/**
+ * 创建锁定表后端。
+ *
+ * home 的解析与账号池**同一个函数**（`resolveChannelPackHome`），保证两份文档
+ * 永远落在同一目录 —— 否则会出现「账号池在 A 处、锁定表在 B 处」的分裂。
+ */
+export function createPermanentLockStore(ctx: Context): PermanentLockStore {
+  const home = resolveChannelPackHome(ctx)
+  if (home === undefined) {
+    ctx.logger?.warn?.('[channel-pack] 无法定位 DSH home，永久积分锁定开关仅存在于内存中')
+    return new MemoryLockStore()
+  }
+  return new FileLockStore(join(home, 'channel-pack', PERMANENT_LOCKS_FILE), ctx.logger)
+}

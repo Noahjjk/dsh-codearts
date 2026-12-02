@@ -1,1 +1,110 @@
-LyoqIOWcqOWHreaNrui/h+acn+WJjeaPkOWJjei/meS5iOmVv+aXtumXtOinpuWPkeWIt+aWsO+8iDEg5bCP5pe277yb5a+56b2Q55yf5a6e5o+S5Lu255qEIDM2ZTXvvInjgIIgKi8KZXhwb3J0IGNvbnN0IFJFRlJFU0hfTEVBRF9NUyA9IDNfNjAwXzAwMAovKiog5pmu6YCa5Yi35paw5aSx6LSl5ZCO55qE6YeN6K+V6Ze06ZqU77yIMTAg5YiG6ZKf77yb5a+56b2QIFJFTkVXX1RPS0VOX0lOVEVSVkFMX1dIRU5fTEFTVF9USU1FX0ZBSUxFRO+8ieOAgiAqLwpleHBvcnQgY29uc3QgUkVGUkVTSF9SRVRSWV9NUyA9IDYwMF8wMDAKLyoqIOW8guW4uOe9kee7nO+8iGZldGNoIGZhaWxlZCDnrYnvvInlkI7nmoTph43or5Xpl7TpmpTvvIgxIOWIhumSn++8m+Wvuem9kCDigKZfQllfQUJOT1JNQUxfTkVUV09SS++8ieOAgiAqLwpleHBvcnQgY29uc3QgUkVGUkVTSF9BQk5PUk1BTF9ORVRXT1JLX1JFVFJZX01TID0gNjBfMDAwCgovKiog5Yik5a6a5piv5ZCm5Li644CM5byC5bi4572R57uc44CN57G76ZSZ6K+v77yI5a+56b2Q55yf5a6e5o+S5Lu255qEIGlzQWJub3JtYWxOZXR3b3Jr77yJ44CCICovCmZ1bmN0aW9uIGlzQWJub3JtYWxOZXR3b3JrRXJyb3IoZXJyb3I6IHVua25vd24pOiBib29sZWFuIHsKICBjb25zdCBtZXNzYWdlID0gZXJyb3IgaW5zdGFuY2VvZiBFcnJvciA/IGVycm9yLm1lc3NhZ2UgOiBTdHJpbmcoZXJyb3IpCiAgcmV0dXJuIC9mZXRjaCBmYWlsZWR8RU5PVEZPVU5EfEVDT05OUkVGVVNFRHxwcm94eXx1bnJlc29sdmVkIGhvc3R8Z2V0YWRkcmluZm8vaS50ZXN0KG1lc3NhZ2UpCn0KCi8qKgogKiDliKTlrpogcmVmcmVzaF90b2tlbiDmmK/lkKblt7LlpLHmlYjvvIjnu4jmgIHvvJrlgZzmraLosIPluqblubbmj5DnpLrph43mlrDnmbvlvZXvvInjgIIKICovCmZ1bmN0aW9uIGlzUmVmcmVzaFRva2VuRXhwaXJlZChlcnJvcjogdW5rbm93bik6IGJvb2xlYW4gewogIGlmICghKGVycm9yIGluc3RhbmNlb2YgRXJyb3IpKSByZXR1cm4gZmFsc2UKICBpZiAoZXJyb3IubmFtZSA9PT0gJ1JlZnJlc2hUb2tlbkV4cGlyZWRFcnJvcicpIHJldHVybiB0cnVlCiAgcmV0dXJuIC9yZWZyZXNoW18gXT90b2tlbi9pLnRlc3QoZXJyb3IubWVzc2FnZSkKfQoKLyoqCiAqIOiuoeeul+mmluasoeWIt+aWsOinpuWPkeWJjeeahOavq+enkuaVsO+8iOWvuem9kOecn+WunuaPkuS7tiBnZXRGaXJzdFJlZnJlc2hUaW1l77yJ77yaCiAqIC0g5peg5pyJ5pWI6L+H5pyf5pe26Ze05oiW6Led6L+H5pyfIOKJpDFoIOKGkiAw77yI56uL5Y2z5Yi35paw77yJ77ybCiAqIC0g5ZCm5YiZ6Kem5Y+R54K5ID0gbm93ICsgMWjvvIzlho3lj6DliqAgMC01OSDnp5Lpmo/mnLrlgY/np7vjgIIKICovCmV4cG9ydCBmdW5jdGlvbiBjb21wdXRlRmlyc3RSZWZyZXNoRGVsYXlNcyhleHBpcmVzQXRNczogbnVtYmVyLCBub3dNcyA9IERhdGUubm93KCkpOiBudW1iZXIgewogIGlmICghTnVtYmVyLmlzRmluaXRlKGV4cGlyZXNBdE1zKSkgcmV0dXJuIDAKICBjb25zdCBsZWFkVHJpZ2dlciA9IG5vd01zICsgUkVGUkVTSF9MRUFEX01TCiAgaWYgKGxlYWRUcmlnZ2VyID49IGV4cGlyZXNBdE1zKSByZXR1cm4gMAogIGNvbnN0IHRyaWdnZXIgPSBuZXcgRGF0ZShsZWFkVHJpZ2dlcikKICB0cmlnZ2VyLnNldFNlY29uZHMoTWF0aC5mbG9vcig2MCAqIE1hdGgucmFuZG9tKCkpKQogIGNvbnN0IGRlbGF5ID0gdHJpZ2dlci5nZXRUaW1lKCkgLSBub3dNcwogIHJldHVybiBkZWxheSA+IDAgPyBkZWxheSA6IDAKfQoKLyoqIOmdmem7mOWIt+aWsOiwg+W6puWZqO+8muS4gOasoeinpuWPkSArIOWksei0pemHjeivle+8iOWkseaViOWImeWBnOatou+8ieOAgiAqLwpleHBvcnQgY2xhc3MgUmVmcmVzaFNjaGVkdWxlciB7CiAgcHJpdmF0ZSB0aW1lcjogUmV0dXJuVHlwZTx0eXBlb2Ygc2V0VGltZW91dD4gfCB1bmRlZmluZWQKICBwcml2YXRlIHBlbmRpbmcgPSBmYWxzZQogIC8qKiDosIPluqbku6Plj7fvvJpzdG9wKCkvYXJtKCkg6YO95Lya5o6o6L+b5a6D77yM55So5LqO6K6p5Zyo6YCUIHJ1bigpIOaUvuW8g+Wksei0peWQjueahOmHjeivleatpuijheOAgiAqLwogIHByaXZhdGUgZ2VuZXJhdGlvbiA9IDAKCiAgY29uc3RydWN0b3IoCiAgICBwcml2YXRlIHJlYWRvbmx5IHJlZnJlc2g6ICgpID0+IFByb21pc2U8dm9pZD4sCiAgICBwcml2YXRlIHJlYWRvbmx5IG9uRXJyb3I6IChlcnJvcjogdW5rbm93bikgPT4gdm9pZCA9ICgpID0+IHt9LAogICkge30KCiAgLyoqIOS4uuWcqCBgZXhwaXJlc0F0TXNgIOi/h+acn+eahOWHreaNruWuieaOkuS4i+asoeWIt+aWsO+8m2Bub3dNc2Ag5LuF5L6b5rWL6K+V5rOo5YWl44CCICovCiAgYXJtKGV4cGlyZXNBdE1zOiBudW1iZXIsIG5vd01zID0gRGF0ZS5ub3coKSk6IHZvaWQgewogICAgLy8g5YWI5o6o6L+b5Luj5Y+377ya5L2/5Lu75L2V5Zyo6YCUIHJ1bigpIOeahOWksei0pei3r+W+hOaUvuW8g+mHjeivle+8jOW5tumalOemu+aXp+WumuaXtuWZqOOAggogICAgdGhpcy5nZW5lcmF0aW9uKysKICAgIGlmICh0aGlzLnRpbWVyICE9PSB1bmRlZmluZWQpIHsKICAgICAgY2xlYXJUaW1lb3V0KHRoaXMudGltZXIpCiAgICAgIHRoaXMudGltZXIgPSB1bmRlZmluZWQKICAgIH0KICAgIGNvbnN0IGRlbGF5ID0gY29tcHV0ZUZpcnN0UmVmcmVzaERlbGF5TXMoZXhwaXJlc0F0TXMsIG5vd01zKQogICAgdGhpcy50aW1lciA9IHNldFRpbWVvdXQoKCkgPT4gewogICAgICB2b2lkIHRoaXMucnVuKCkKICAgIH0sIGRlbGF5KQogICAgdGhpcy50aW1lci51bnJlZj8uKCkKICB9CgogIC8qKiDlj5bmtojku7vkvZXlvoXlpITnkIbnmoTliLfmlrDvvIjlubborqnlnKjpgJQgcnVuKCkg5aSx6LSl5ZCO5LiN5YaN6YeN6K+V77yJ44CCICovCiAgc3RvcCgpOiB2b2lkIHsKICAgIC8vIOWFiOaOqOi/m+S7o+WPt++8mueZu+WHuuWcuuaZr+S4i+WPlua2iOWcqOmAlOWIt+aWsOWksei0peWQjueahOmHjeivleatpuijheOAggogICAgdGhpcy5nZW5lcmF0aW9uKysKICAgIGlmICh0aGlzLnRpbWVyICE9PSB1bmRlZmluZWQpIHsKICAgICAgY2xlYXJUaW1lb3V0KHRoaXMudGltZXIpCiAgICAgIHRoaXMudGltZXIgPSB1bmRlZmluZWQKICAgIH0KICB9CgogIC8qKiDnq4vljbPmiafooYzkuIDmrKHliLfmlrDvvIjkvpvlkK/liqjml7blt7LlpITkuo7liLDmnJ/nqpflj6PlhoXnmoTlh63mja7kvb/nlKjvvInjgIIgKi8KICBhc3luYyByZWZyZXNoT25jZSgpOiBQcm9taXNlPHZvaWQ+IHsKICAgIHRoaXMuc3RvcCgpCiAgICBhd2FpdCB0aGlzLnJ1bigpCiAgfQoKICBwcml2YXRlIGFzeW5jIHJ1bigpOiBQcm9taXNlPHZvaWQ+IHsKICAgIGlmICh0aGlzLnBlbmRpbmcpIHJldHVybgogICAgdGhpcy5wZW5kaW5nID0gdHJ1ZQogICAgY29uc3QgZ2VuZXJhdGlvbiA9IHRoaXMuZ2VuZXJhdGlvbgogICAgdHJ5IHsKICAgICAgYXdhaXQgdGhpcy5yZWZyZXNoKCkKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIHRoaXMub25FcnJvcihlcnJvcikKICAgICAgaWYgKGdlbmVyYXRpb24gIT09IHRoaXMuZ2VuZXJhdGlvbikgewogICAgICAgIC8vIOWcqOmAlOacn+mXtOiiqyBzdG9wKCkvYXJtKCkg5omT5pat77ya5pS+5byD5pys5qyh5aSx6LSl5ZCO55qE6YeN6K+V77yM6YG/5YWN55m75Ye65ZCO6LCD5bqm5Zmo5aSN5rS744CCCiAgICAgICAgcmV0dXJuCiAgICAgIH0KICAgICAgaWYgKGlzUmVmcmVzaFRva2VuRXhwaXJlZChlcnJvcikpIHsKICAgICAgICAvLyByZWZyZXNoX3Rva2VuIOW3suWkseaViO+8iOe7iOaAge+8ie+8muWBnOatouiwg+W6pu+8jOaPkOekuumHjeaWsOeZu+W9leOAggogICAgICAgIHJldHVybgogICAgICB9CiAgICAgIC8vIOWcqOmAlOacn+mXtOWPr+iDveW3suaWsCBhcm0oKe+8iHRoaXMudGltZXIg5bey5oyH5ZCR5paw5a6a5pe25ZmoIFQy77yJ77ya5YWI5riF6Zmk77yM6YG/5YWN6KaG55uW5ZCOIFQyIOaypuS4uuWtpOWEv+WumuaXtuWZqOOAggogICAgICBpZiAodGhpcy50aW1lciAhPT0gdW5kZWZpbmVkKSB7CiAgICAgICAgY2xlYXJUaW1lb3V0KHRoaXMudGltZXIpCiAgICAgIH0KICAgICAgY29uc3QgcmV0cnkgPSBpc0Fibm9ybWFsTmV0d29ya0Vycm9yKGVycm9yKSA/IFJFRlJFU0hfQUJOT1JNQUxfTkVUV09SS19SRVRSWV9NUyA6IFJFRlJFU0hfUkVUUllfTVMKICAgICAgdGhpcy50aW1lciA9IHNldFRpbWVvdXQoKCkgPT4gewogICAgICAgIHZvaWQgdGhpcy5ydW4oKQogICAgICB9LCByZXRyeSkKICAgICAgdGhpcy50aW1lci51bnJlZj8uKCkKICAgIH0gZmluYWxseSB7CiAgICAgIHRoaXMucGVuZGluZyA9IGZhbHNlCiAgICB9CiAgfQp9Cg==
+/** 在凭据过期前提前这么长时间触发刷新（1 小时；对齐真实插件的 36e5）。 */
+export const REFRESH_LEAD_MS = 3_600_000
+/** 普通刷新失败后的重试间隔（10 分钟；对齐 RENEW_TOKEN_INTERVAL_WHEN_LAST_TIME_FAILED）。 */
+export const REFRESH_RETRY_MS = 600_000
+/** 异常网络（fetch failed 等）后的重试间隔（1 分钟；对齐 …_BY_ABNORMAL_NETWORK）。 */
+export const REFRESH_ABNORMAL_NETWORK_RETRY_MS = 60_000
+
+/** 判定是否为「异常网络」类错误（对齐真实插件的 isAbnormalNetwork）。 */
+function isAbnormalNetworkError(error: unknown): boolean {
+  const message = error instanceof Error ? error.message : String(error)
+  return /fetch failed|ENOTFOUND|ECONNREFUSED|proxy|unresolved host|getaddrinfo/i.test(message)
+}
+
+/**
+ * 判定 refresh_token 是否已失效（终态：停止调度并提示重新登录）。
+ */
+function isRefreshTokenExpired(error: unknown): boolean {
+  if (!(error instanceof Error)) return false
+  if (error.name === 'RefreshTokenExpiredError') return true
+  return /refresh[_ ]?token/i.test(error.message)
+}
+
+/**
+ * 计算首次刷新触发前的毫秒数（对齐真实插件 getFirstRefreshTime）：
+ * - 无有效过期时间或距过期 ≤1h → 0（立即刷新）；
+ * - 否则触发点 = now + 1h，再叠加 0-59 秒随机偏移。
+ */
+export function computeFirstRefreshDelayMs(expiresAtMs: number, nowMs = Date.now()): number {
+  if (!Number.isFinite(expiresAtMs)) return 0
+  const leadTrigger = nowMs + REFRESH_LEAD_MS
+  if (leadTrigger >= expiresAtMs) return 0
+  const trigger = new Date(leadTrigger)
+  trigger.setSeconds(Math.floor(60 * Math.random()))
+  const delay = trigger.getTime() - nowMs
+  return delay > 0 ? delay : 0
+}
+
+/** 静默刷新调度器：一次触发 + 失败重试（失效则停止）。 */
+export class RefreshScheduler {
+  private timer: ReturnType<typeof setTimeout> | undefined
+  private pending = false
+  /** 调度代号：stop()/arm() 都会推进它，用于让在途 run() 放弃失败后的重试武装。 */
+  private generation = 0
+
+  constructor(
+    private readonly refresh: () => Promise<void>,
+    private readonly onError: (error: unknown) => void = () => {},
+  ) {}
+
+  /** 为在 `expiresAtMs` 过期的凭据安排下次刷新；`nowMs` 仅供测试注入。 */
+  arm(expiresAtMs: number, nowMs = Date.now()): void {
+    // 先推进代号：使任何在途 run() 的失败路径放弃重试，并隔离旧定时器。
+    this.generation++
+    if (this.timer !== undefined) {
+      clearTimeout(this.timer)
+      this.timer = undefined
+    }
+    const delay = computeFirstRefreshDelayMs(expiresAtMs, nowMs)
+    this.timer = setTimeout(() => {
+      void this.run()
+    }, delay)
+    this.timer.unref?.()
+  }
+
+  /** 取消任何待处理的刷新（并让在途 run() 失败后不再重试）。 */
+  stop(): void {
+    // 先推进代号：登出场景下取消在途刷新失败后的重试武装。
+    this.generation++
+    if (this.timer !== undefined) {
+      clearTimeout(this.timer)
+      this.timer = undefined
+    }
+  }
+
+  /** 立即执行一次刷新（供启动时已处于到期窗口内的凭据使用）。 */
+  async refreshOnce(): Promise<void> {
+    this.stop()
+    await this.run()
+  }
+
+  private async run(): Promise<void> {
+    if (this.pending) return
+    this.pending = true
+    const generation = this.generation
+    try {
+      await this.refresh()
+    } catch (error) {
+      this.onError(error)
+      if (generation !== this.generation) {
+        // 在途期间被 stop()/arm() 打断：放弃本次失败后的重试，避免登出后调度器复活。
+        return
+      }
+      if (isRefreshTokenExpired(error)) {
+        // refresh_token 已失效（终态）：停止调度，提示重新登录。
+        return
+      }
+      // 在途期间可能已新 arm()（this.timer 已指向新定时器 T2）：先清除，避免覆盖后 T2 沦为孤儿定时器。
+      if (this.timer !== undefined) {
+        clearTimeout(this.timer)
+      }
+      const retry = isAbnormalNetworkError(error) ? REFRESH_ABNORMAL_NETWORK_RETRY_MS : REFRESH_RETRY_MS
+      this.timer = setTimeout(() => {
+        void this.run()
+      }, retry)
+      this.timer.unref?.()
+    } finally {
+      this.pending = false
+    }
+  }
+}

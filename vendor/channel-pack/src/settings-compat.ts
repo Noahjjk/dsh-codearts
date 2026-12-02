@@ -1,1 +1,113 @@
-LyoqCiAqIOi3qCBEU0gg54mI5pys55qEIGBjdHguc2V0dGluZ3NgIOWlkee6pumAgumFjeOAggogKgogKiAjIyDlpZHnuqblj5jmm7QKICoKICogLSAqKuKJpDAuMS42KirvvJpgY3R4LnNldHRpbmdzYCDmmK8gU2V0dGluZ3NQcm92aWRlcu+8jOaPkuS7tueUqAogKiAgIGByZWdpc3Rlcihucywgc2NoZW1hKWAg5rOo5YaMKirku7vmhI8qKuWRveWQjeepuumXtOW5tuaLv+WIsCBvd25lciBzY29wZeOAggogKiAtICoqMC4xLjctcmMuMSoq77ya5o2i5oiQIGBTZXR0aW5nc0Zvcm1zYCDigJTigJQgKirmsqHmnIkgYHJlZ2lzdGVyYCoq77yMCiAqICAg6KGo5Y2V5ZG95ZCN56m66Ze05Y+q6IO95pivICoqcHJvZmlsZSDmnaHnm64gaWQqKu+8jOS4lOWPquaKleW9seivpeadoeebriBDb25maWcg5LitCiAqICAg5qCH5LqGIGAudm9sYXRpbGUoKWAg55qE5a2X5q6177yb5YaZ5YWl6LWwIGB1cGRhdGUvcmVwbGFjZS9tdXRhdGVg77yI5pyA57uI6JC95YiwCiAqICAgcHJvZmlsZSDnmoQgYGNvcmRpcy5wYXRjaC55bWxg77yJ44CCCiAqCiAqIOWboOatpOaXp+WGmeazlSBgc2V0dGluZ3MucmVnaXN0ZXIoLi4uKWAg5ZyoIDAuMS43IOS4iuaBkuS4uuOAjOacjeWKoeS4jeWPr+eUqOOAje+8jAogKiDogIwgcHJvdmlkZXIg55qEIGBzZXR0aW5nc05zYCDkuZ/lv4XpobvmlLnmiJAqKuacrOaPkuS7tueahOadoeebriBpZCoq77yI5a6Y5pa56YCC6YWN5Zmo5ZCM5YGa5rOV77yaCiAqIGBjdHguZmliZXIuZW50cnk/Lm9wdGlvbnMuaWQgPz8gTlNg77yJ4oCU4oCUIDIwMjYtMTAtMDEg6LW35pys5o+S5Lu25bey5LiN5YaN5ZCRIERTSCDlo7DmmI4KICog5Y+v6YWN572uIHByb3ZpZGVy77yM5pWF5b2T5YmN5Y+q5pyJIHtAbGluayBzZXR0aW5nc05hbWVzcGFjZUZvcn0g5om/6L296L+Z5p2h6K+t5LmJ6ICM5rKh5pyJ6LCD55So5pa5CiAqIO+8iOingSBgbGxtLXJlZ2lzdGVyLWNvbXBhdC50c2Ag5qih5Z2X5aS077yJ44CCCiAqLwoKaW1wb3J0IHR5cGUgeyBDb250ZXh0IH0gZnJvbSAnQGRlZXBzZWVrLWFpL2NvcmRpcycKCi8qKgogKiBgY3R4LnNldHRpbmdzYCDnmoTmnIDlsI/nu5PmnoTmjqXlj6PjgIIKICoKICog5Yi75oSP5YWo6YOo5Y+v6YCJ77ya5Lik5Liq54mI5pys5ZCE6Ieq5Y+q5a6e546w5YW25Lit5LiA6YOo5YiG77yM6LCD55So5pa55b+F6aG75oyJ6IO95Yqb5o6i5rWL77yMCiAqIOS4jeiDveWBh+WumuS7u+S4gOaWueazleWtmOWcqOOAggogKi8KZXhwb3J0IGludGVyZmFjZSBTZXR0aW5nc1NlcnZpY2VMaWtlIHsKICAvKiog6ICB5aWR57qm77ya5rOo5YaM5ZG95ZCN56m66Ze077yIMC4xLjcg6LW35LiN5a2Y5Zyo77yJ44CCICovCiAgcmVnaXN0ZXI/OiAobnM6IHN0cmluZywgc2NoZW1hOiB1bmtub3duKSA9PiB1bmtub3duCiAgLyoqIDAuMS4377ya5aOw5piO5pys5o+S5Lu25a6e5L6L55qE6KGo5Y2V562W55Wl77yI5LiN5pS55Y+YIENvbmZpZ++8ieOAgiAqLwogIGNvbmZpZ3VyZT86IChwcmVzZW50YXRpb246IHsgYXV0bz86IGJvb2xlYW4gfSwgb3duZXI/OiB1bmtub3duKSA9PiAoKSA9PiB2b2lkCiAgLyoqIOS4pOS4queJiOacrOmDveacie+8jOS9huWPluWAvOivreS5ieS4jeWQjO+8iOiAge+8muS7u+aEjyBuYW1lc3BhY2XvvJvmlrDvvJpwcm9maWxlIOadoeebriBpZO+8ieOAgiAqLwogIGRlc2NyaWJlPzogKG9wdGlvbnM/OiB7IHJlZGFjdFNlY3JldHM/OiBib29sZWFuIH0pID0+IEFycmF5PHsgbnM6IHN0cmluZzsgdmFsdWU/OiB1bmtub3duIH0+Cn0KCi8qKgogKiDlronlhajor7vlj5bkuIDkuKrmnI3liqHvvJrmm7/ouqsgY3R477yI5aSn6YeP5Y2V5rWL5Y+qIG1vY2sg5LqGIGBsbG1g77yJ5Y+v6IO96L+eIGBnZXRgIOmDveayoeacieOAggogKgogKiBAcGFyYW0gY3R4IC0g5Lu75oSPIGN0eCDlvaLnirbvvIjnnJ8gY29yZGlzIENvbnRleHQg5oiW5rWL6K+V5pu/6Lqr77yJ44CCCiAqIEBwYXJhbSBrZXkgLSDmnI3liqHlkI3jgIIKICogQHJldHVybnMg5pyN5Yqh5YC877ybYGdldGAg57y65aSx5pe26L+U5ZueIHVuZGVmaW5lZOOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIHJlYWRTZXJ2aWNlKGN0eDogdW5rbm93biwga2V5OiBzdHJpbmcpOiB1bmtub3duIHsKICBjb25zdCBnZXQgPSAoY3R4IGFzIHsgZ2V0PzogdW5rbm93biB9IHwgdW5kZWZpbmVkKT8uZ2V0CiAgaWYgKHR5cGVvZiBnZXQgIT09ICdmdW5jdGlvbicpIHJldHVybiB1bmRlZmluZWQKICByZXR1cm4gKGdldCBhcyAodGhpczogdW5rbm93biwgbmFtZTogc3RyaW5nKSA9PiB1bmtub3duKS5jYWxsKGN0eCwga2V5KQp9CgovKiog5Y+WIHNldHRpbmdzIOacjeWKoe+8iOWPr+iDveS4jeWtmOWcqO+8mmhlYWRsZXNzIC8g5Y2V5rWL5pu/6Lqr77yJ44CCICovCmV4cG9ydCBmdW5jdGlvbiBzZXR0aW5nc09mKGN0eDogQ29udGV4dCk6IFNldHRpbmdzU2VydmljZUxpa2UgfCB1bmRlZmluZWQgewogIHJldHVybiByZWFkU2VydmljZShjdHgsICdzZXR0aW5ncycpIGFzIFNldHRpbmdzU2VydmljZUxpa2UgfCB1bmRlZmluZWQKfQoKLyoqCiAqIOaYr+WQpuS7jeaYr+OAjOaPkuS7tuWPr+azqOWGjOS7u+aEj+WRveWQjeepuumXtOOAjeeahOiAgeWlkee6puOAggogKgogKiDliKTmja7lj6rnnIsgYHJlZ2lzdGVyYCDmmK/lkKbkuLrlh73mlbAg4oCU4oCUIOi/meato+aYryAwLjEuNyDnp7vpmaTnmoTpgqPkuKrmlrnms5XjgIIKICovCmV4cG9ydCBmdW5jdGlvbiBoYXNMZWdhY3lOYW1lc3BhY2VSZWdpc3RyYXRpb24oCiAgc2V0dGluZ3M6IFNldHRpbmdzU2VydmljZUxpa2UgfCB1bmRlZmluZWQsCik6IGJvb2xlYW4gewogIHJldHVybiB0eXBlb2Ygc2V0dGluZ3M/LnJlZ2lzdGVyID09PSAnZnVuY3Rpb24nCn0KCi8qKgogKiDmnKzmj5Lku7blnKggcHJvZmlsZSDkuK3nmoTmnaHnm64gaWTvvIgwLjEuNyDotbflroPlsLHmmK8gc2V0dGluZ3Mg5ZG95ZCN56m66Ze077yJ44CCCiAqCiAqIGBmaWJlci5lbnRyeWAg5ZyoIGNvcmRpcyA0LjAuMiDnmoTnsbvlnovph4zlsJrmnKrmmrTpnLLvvIzmlYXmjInnu5PmnoTor7vlj5blubblnKjnvLrlpLHml7YKICog6L+U5ZueIHVuZGVmaW5lZCDigJTigJQg6LCD55So5pa55b+F6aG76IO95o6l5Y+X44CM5ou/5LiN5Yiw44CN44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gb3duRW50cnlJZChjdHg6IENvbnRleHQpOiBzdHJpbmcgfCB1bmRlZmluZWQgewogIGNvbnN0IGZpYmVyID0gKGN0eCBhcyB1bmtub3duIGFzIHsgZmliZXI/OiB7IGVudHJ5PzogeyBvcHRpb25zPzogeyBpZD86IHVua25vd24gfSB9IH0gfSkuZmliZXIKICBjb25zdCBpZCA9IGZpYmVyPy5lbnRyeT8ub3B0aW9ucz8uaWQKICByZXR1cm4gdHlwZW9mIGlkID09PSAnc3RyaW5nJyAmJiBpZC5sZW5ndGggPiAwID8gaWQgOiB1bmRlZmluZWQKfQoKLyoqCiAqIOino+aekCBgcmVnaXN0ZXJDb25maWd1cmFibGVQcm92aWRlcnNgIOeahCBgc2V0dGluZ3NOc2DjgIIKICoKICogLSDogIHlpZHnuqbvvJrmsr/nlKjlkIQgcHJvdmlkZXIg6Ieq5bex55qEIGBsbG0tPGlkPmAg5ZG95ZCN56m66Ze077yI5LiOIOKJpDAuMS42IOWujOWFqOS4gOiHtO+8ie+8mwogKiAtIDAuMS43K++8muaMh+WQkSoq5pys5o+S5Lu255qEIHByb2ZpbGUg5p2h55uuIGlkKirvvIjlkIzkuIDmj5Lku7bnmoTlha3kuKogcHJvdmlkZXIg5YWx55So5a6D77yMCiAqICAg5Zug5Li65LiA5Liq5o+S5Lu25a6e5L6L5Y+q5a+55bqU5LiA5Liq5p2h55uu77yJ44CC5ou/5LiN5Yiw5p2h55uuIGlkIOaXtumAgOWbnuaXp+WQje+8jOatpOaXtuivpQogKiAgIHByb3ZpZGVyIOWcqOaooeWei+iuvue9rumhteS8muaYvuekuuS4uuOAjOacqumFjee9ruOAje+8jOS9hioq5LiN5b2x5ZON6Lev55Sx5LiO5pS25Y+RKirjgIIKICovCmV4cG9ydCBmdW5jdGlvbiBzZXR0aW5nc05hbWVzcGFjZUZvcihjdHg6IENvbnRleHQsIGxlZ2FjeU5zOiBzdHJpbmcpOiBzdHJpbmcgewogIGlmIChoYXNMZWdhY3lOYW1lc3BhY2VSZWdpc3RyYXRpb24oc2V0dGluZ3NPZihjdHgpKSkgcmV0dXJuIGxlZ2FjeU5zCiAgcmV0dXJuIG93bkVudHJ5SWQoY3R4KSA/PyBsZWdhY3lOcwp9CgovKioKICog5YWz6ZetIDAuMS43IOiHquWKqOeUn+aIkOeahOaPkuS7tumFjee9rumhteOAggogKgogKiDmnKzmj5Lku7boh6rluKYgQ2hhbm5lbCBQYWNrIOiuvue9rumhte+8iGBzZXR0aW5ncy5zZWN0aW9uYCDnmoQgYGNoYW5uZWwtcGFja2Ag5p2h55uu77yJ77yMCiAqIOS4jemcgOimgeWGjeeUsSBDb25maWcgc2NoZW1hIOWPjea4suafk+S4gOS4quihqOWNleOAguiAgeWlkee6puayoeaciei/meS4quaWueazle+8jOmdmem7mOi3s+i/h+OAggogKgogKiBgY29uZmlndXJlKClgIOi/lOWbniBkaXNwb3Nlcu+8jOaVheaMguWIsOacrOaPkuS7tueahCBlZmZlY3Qg5LiK77ya5o+S5Lu26YeN6L295pe2562W55Wl6ZqPCiAqIOaXp+WunuS+i+S4gOi1t+aSpOmUgO+8jOS4jeS8muWcqOS4pOS4quWunuS+i+mXtOeVmeS4i+aCrOaMgueahCBwcmVzZW50YXRpb27jgIIKICovCmV4cG9ydCBmdW5jdGlvbiBzdXBwcmVzc0F1dG9TZXR0aW5nc1BhZ2UoY3R4OiBDb250ZXh0KTogdm9pZCB7CiAgY29uc3Qgc2V0dGluZ3MgPSBzZXR0aW5nc09mKGN0eCkKICBpZiAodHlwZW9mIHNldHRpbmdzPy5jb25maWd1cmUgIT09ICdmdW5jdGlvbicpIHJldHVybgogIGNvbnN0IGNvbmZpZ3VyZSA9IHNldHRpbmdzLmNvbmZpZ3VyZS5iaW5kKHNldHRpbmdzKQogIGNvbnN0IG93bmVyID0gKGN0eCBhcyB1bmtub3duIGFzIHsgZmliZXI/OiB1bmtub3duIH0pLmZpYmVyCiAgY29uc3QgZWZmZWN0ID0gKGN0eCBhcyB1bmtub3duIGFzIHsgZWZmZWN0PzogKGJvZHk6ICgpID0+IHVua25vd24sIGxhYmVsPzogc3RyaW5nKSA9PiB1bmtub3duIH0pLmVmZmVjdAogIGNvbnN0IHJlZ2lzdGVyID0gKCk6IHVua25vd24gPT4gY29uZmlndXJlKHsgYXV0bzogZmFsc2UgfSwgb3duZXIpCiAgdHJ5IHsKICAgIGlmICh0eXBlb2YgZWZmZWN0ID09PSAnZnVuY3Rpb24nKSBlZmZlY3QuY2FsbChjdHgsIHJlZ2lzdGVyLCAnY2hhbm5lbC1wYWNrOiBzZXR0aW5ncyBwcmVzZW50YXRpb24nKQogICAgZWxzZSByZWdpc3RlcigpCiAgfSBjYXRjaCB7CiAgICAvLyDlt7LphY3nva7ov4fvvIjlkIzkuIDlrp7kvovph43lpI3osIPnlKjvvInkuI3mmK/plJnor6/jgIIKICB9Cn0K
+/**
+ * 跨 DSH 版本的 `ctx.settings` 契约适配。
+ *
+ * ## 契约变更
+ *
+ * - **≤0.1.6**：`ctx.settings` 是 SettingsProvider，插件用
+ *   `register(ns, schema)` 注册**任意**命名空间并拿到 owner scope。
+ * - **0.1.7-rc.1**：换成 `SettingsForms` —— **没有 `register`**，
+ *   表单命名空间只能是 **profile 条目 id**，且只投影该条目 Config 中
+ *   标了 `.volatile()` 的字段；写入走 `update/replace/mutate`（最终落到
+ *   profile 的 `cordis.patch.yml`）。
+ *
+ * 因此旧写法 `settings.register(...)` 在 0.1.7 上恒为「服务不可用」，
+ * 而 provider 的 `settingsNs` 也必须改成**本插件的条目 id**（官方适配器同做法：
+ * `ctx.fiber.entry?.options.id ?? NS`）—— 2026-10-01 起本插件已不再向 DSH 声明
+ * 可配置 provider，故当前只有 {@link settingsNamespaceFor} 承载这条语义而没有调用方
+ * （见 `llm-register-compat.ts` 模块头）。
+ */
+
+import type { Context } from '@deepseek-ai/cordis'
+
+/**
+ * `ctx.settings` 的最小结构接口。
+ *
+ * 刻意全部可选：两个版本各自只实现其中一部分，调用方必须按能力探测，
+ * 不能假定任一方法存在。
+ */
+export interface SettingsServiceLike {
+  /** 老契约：注册命名空间（0.1.7 起不存在）。 */
+  register?: (ns: string, schema: unknown) => unknown
+  /** 0.1.7：声明本插件实例的表单策略（不改变 Config）。 */
+  configure?: (presentation: { auto?: boolean }, owner?: unknown) => () => void
+  /** 两个版本都有，但取值语义不同（老：任意 namespace；新：profile 条目 id）。 */
+  describe?: (options?: { redactSecrets?: boolean }) => Array<{ ns: string; value?: unknown }>
+}
+
+/**
+ * 安全读取一个服务：替身 ctx（大量单测只 mock 了 `llm`）可能连 `get` 都没有。
+ *
+ * @param ctx - 任意 ctx 形状（真 cordis Context 或测试替身）。
+ * @param key - 服务名。
+ * @returns 服务值；`get` 缺失时返回 undefined。
+ */
+export function readService(ctx: unknown, key: string): unknown {
+  const get = (ctx as { get?: unknown } | undefined)?.get
+  if (typeof get !== 'function') return undefined
+  return (get as (this: unknown, name: string) => unknown).call(ctx, key)
+}
+
+/** 取 settings 服务（可能不存在：headless / 单测替身）。 */
+export function settingsOf(ctx: Context): SettingsServiceLike | undefined {
+  return readService(ctx, 'settings') as SettingsServiceLike | undefined
+}
+
+/**
+ * 是否仍是「插件可注册任意命名空间」的老契约。
+ *
+ * 判据只看 `register` 是否为函数 —— 这正是 0.1.7 移除的那个方法。
+ */
+export function hasLegacyNamespaceRegistration(
+  settings: SettingsServiceLike | undefined,
+): boolean {
+  return typeof settings?.register === 'function'
+}
+
+/**
+ * 本插件在 profile 中的条目 id（0.1.7 起它就是 settings 命名空间）。
+ *
+ * `fiber.entry` 在 cordis 4.0.2 的类型里尚未暴露，故按结构读取并在缺失时
+ * 返回 undefined —— 调用方必须能接受「拿不到」。
+ */
+export function ownEntryId(ctx: Context): string | undefined {
+  const fiber = (ctx as unknown as { fiber?: { entry?: { options?: { id?: unknown } } } }).fiber
+  const id = fiber?.entry?.options?.id
+  return typeof id === 'string' && id.length > 0 ? id : undefined
+}
+
+/**
+ * 解析 `registerConfigurableProviders` 的 `settingsNs`。
+ *
+ * - 老契约：沿用各 provider 自己的 `llm-<id>` 命名空间（与 ≤0.1.6 完全一致）；
+ * - 0.1.7+：指向**本插件的 profile 条目 id**（同一插件的六个 provider 共用它，
+ *   因为一个插件实例只对应一个条目）。拿不到条目 id 时退回旧名，此时该
+ *   provider 在模型设置页会显示为「未配置」，但**不影响路由与收发**。
+ */
+export function settingsNamespaceFor(ctx: Context, legacyNs: string): string {
+  if (hasLegacyNamespaceRegistration(settingsOf(ctx))) return legacyNs
+  return ownEntryId(ctx) ?? legacyNs
+}
+
+/**
+ * 关闭 0.1.7 自动生成的插件配置页。
+ *
+ * 本插件自带 Channel Pack 设置页（`settings.section` 的 `channel-pack` 条目），
+ * 不需要再由 Config schema 反渲染一个表单。老契约没有这个方法，静默跳过。
+ *
+ * `configure()` 返回 disposer，故挂到本插件的 effect 上：插件重载时策略随
+ * 旧实例一起撤销，不会在两个实例间留下悬挂的 presentation。
+ */
+export function suppressAutoSettingsPage(ctx: Context): void {
+  const settings = settingsOf(ctx)
+  if (typeof settings?.configure !== 'function') return
+  const configure = settings.configure.bind(settings)
+  const owner = (ctx as unknown as { fiber?: unknown }).fiber
+  const effect = (ctx as unknown as { effect?: (body: () => unknown, label?: string) => unknown }).effect
+  const register = (): unknown => configure({ auto: false }, owner)
+  try {
+    if (typeof effect === 'function') effect.call(ctx, register, 'channel-pack: settings presentation')
+    else register()
+  } catch {
+    // 已配置过（同一实例重复调用）不是错误。
+  }
+}
