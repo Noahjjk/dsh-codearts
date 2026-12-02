@@ -1,5 +1,5 @@
 /**
- * Our Free Model — 浏览器半身（**只有 CodeArts**）。
+ * CodeArts — 插件浏览器半身（只做 CodeArts）。
  *
  * 一个设置页，做四件事：
  *   1. 列出 CodeArts 账号（登录 / 停用 / 删除 / 拖拽排序 / 测试 / 续期）；
@@ -10,27 +10,27 @@
  * 数据分两路：
  *   - 账号/积分/模型/用量走 Channel Pack 的 `/api/channel-pack` RPC
  *     （`connection.rpc.call`，与账号池是同一份凭据存储）；
- *   - 插件状态（包是否挂载、失败原因）走本插件自己的 `/api/our-free-model/summary`。
+ *   - 插件状态（包是否挂载、失败原因）走本插件自己的 `/api/codearts/summary`。
  *
  * 手写 ModuleLoader bundle：无构建步骤，除 shell 提供的 `react` 外无依赖。
  * 所有颜色取自主题变量，跟随明暗切换。
  */
 window.__ModuleLoader__.load({
-  id: 'dsh-our-free-model',
+  id: 'dsh-codearts',
   factory: require => {
     const module = { exports: {} }
     const exports = module.exports
     const React = require('react')
     const { createElement: h, Fragment, useState, useEffect, useMemo, useRef, useCallback } = React
 
-    const NS = 'settings.ourFreeModel'
+    const NS = 'settings.codearts'
     const inject = ['slots', 'locale']
     const PROVIDER = 'codearts'
 
     // ── copy ──────────────────────────────────────────────────────────────────
     const DICT = {
       zh: {
-        'meta.title': 'Our Free Model',
+        'meta.title': 'dsh-codearts',
         nav: 'CodeArts',
         title: '华为云 CodeArts',
         subtitle: '账号池 · 每日积分 · 模型开关',
@@ -102,7 +102,7 @@ window.__ModuleLoader__.load({
         'usage.autoCheckinHint': '打开后每天首次启动 DSH 时自动领取一次积分。',
       },
       en: {
-        'meta.title': 'Our Free Model',
+        'meta.title': 'dsh-codearts',
         nav: 'CodeArts',
         title: 'Huawei Cloud CodeArts',
         subtitle: 'Account pool · daily credits · model switches',
@@ -306,7 +306,7 @@ window.__ModuleLoader__.load({
 
     // ── helpers ───────────────────────────────────────────────────────────────
     const API = (() => {
-      try { return new URL('api/our-free-model', document.baseURI).pathname } catch { return '/api/our-free-model' }
+      try { return new URL('api/codearts', document.baseURI).pathname } catch { return '/api/codearts' }
     })()
 
     async function api(path, options) {
@@ -908,27 +908,27 @@ window.__ModuleLoader__.load({
     }
 
     function apply(ctx) {
-      ctx.effect(() => ctx.locale.register(NS, { zh: DICT.zh, en: DICT.en }), 'our-free-model: dictionaries')
+      ctx.effect(() => ctx.locale.register(NS, { zh: DICT.zh, en: DICT.en }), 'codearts: dictionaries')
       ctx.effect(() => {
         const style = document.createElement('style')
-        style.setAttribute('data-plugin', 'dsh-our-free-model')
+        style.setAttribute('data-plugin', 'dsh-codearts')
         style.textContent = CSS
         document.head.appendChild(style)
         return () => style.remove()
-      }, 'our-free-model: styles')
+      }, 'codearts: styles')
 
       ctx.slots.inject('settings.section', () => ctx.slots.register({
         name: 'settings.section',
-        id: 'our-free-model',
+        id: 'codearts',
         order: 35,
-        label: () => 'CodeArts',
+        label: () => 'dsh-codearts',
         locale: NS,
       }, props => h(SettingsPage, { ...props, locale: localeTag(ctx), ctx })))
     }
 
     exports.apply = apply
     exports.inject = inject
-    exports.name = 'our-free-model'
+    exports.name = 'codearts'
     // Headless test seams (same stub React the shell uses).
     exports.__test = { DICT, creditText, ago, expiryText, SettingsPage, AutoClaimCard, AccountSection, ModelSection, UsageSection, CSS, useChannelRpc, sameTransport }
     return module.exports

@@ -1,5 +1,5 @@
 /**
- * Our Free Model — CodeArts 半身（Host）。
+ * CodeArts — 插件 Host 半身。
  *
  * 本插件已被裁到**只保留华为云 CodeArts 一条渠道**：
  *   - 模型推理走 `vendor/channel-pack` 里的 `codearts` 适配器（挂在独立 fiber 上）；
@@ -19,7 +19,7 @@ import fs from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { DATA_DIR_NAME, resolveDshHome } from './src/store.js'
 
-export const name = 'our-free-model'
+export const name = 'codearts'
 
 /** The installed package directory. */
 const PKG_URL = new URL('./', import.meta.url)
@@ -56,16 +56,16 @@ export function apply(ctx, config = {}) {
 
   ctx.inject(['credentials', 'commands', 'llm'], scoped => {
     let stopped = false
-    scoped.effect(() => () => { stopped = true }, 'our-free-model: channel pack')
+    scoped.effect(() => () => { stopped = true }, 'codearts: channel pack')
     void import('./vendor/channel-pack/pack.js').then(pack => {
       if (stopped) return
       pack.apply(scoped, {})
       channelPack = { state: 'ready', error: '' }
-      logger.info?.('our-free-model: CodeArts channel mounted')
+      logger.info?.('codearts: CodeArts channel mounted')
     }).catch(error => {
       if (stopped) return
       channelPack = { state: 'failed', error: String(error?.message ?? error).slice(0, 300) }
-      logger.warn?.(`our-free-model: CodeArts channel unavailable (${channelPack.error})`)
+      logger.warn?.(`codearts: CodeArts channel unavailable (${channelPack.error})`)
     })
   })
 
@@ -77,15 +77,15 @@ export function apply(ctx, config = {}) {
   ctx.inject(['webServer'], scoped => {
     const server = scoped.webServer
     scoped.effect(
-      () => server.register({ kind: 'prefix', path: '/api/our-free-model', auth: 'required', handler: route }),
-      'our-free-model: api routes',
+      () => server.register({ kind: 'prefix', path: '/api/codearts', auth: 'required', handler: route }),
+      'codearts: api routes',
     )
-    logger.info?.('our-free-model: settings API mounted at /api/our-free-model')
+    logger.info?.('codearts: settings API mounted at /api/codearts')
   })
 }
 
 /**
- * `/api/our-free-model/*` 的唯一实现。
+ * `/api/codearts/*` 的唯一实现。
  *
  * 只保留三个端点 —— 页面要的全部信息都能从它们得到：
  *   - `GET /summary`：包状态、版本、数据目录；
@@ -105,7 +105,7 @@ export function createSummaryRoute(deps) {
   }
   return async function handler(req, res) {
     const url = new URL(req.url ?? '/', 'http://localhost')
-    const marker = '/api/our-free-model'
+    const marker = '/api/codearts'
     const at = url.pathname.indexOf(marker)
     const rest = (at >= 0 ? url.pathname.slice(at + marker.length) : url.pathname).replace(/\/+$/, '') || '/'
     if (rest === '/' || rest === '/summary' || rest === '/meta') return send(res, 200, payload())

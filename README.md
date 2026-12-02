@@ -1,4 +1,4 @@
-# dsh-our-free-model
+# dsh-codearts
 
 DeepSeek Harness 插件：**只做华为云 CodeArts 一条渠道**。
 
@@ -6,7 +6,7 @@ DeepSeek Harness 插件：**只做华为云 CodeArts 一条渠道**。
 （DeepSeek / GLM / openPangu 等），并附带：
 
 - **账号池**：多账号登录、启停、排序、测试、续期（`refresh_token` + DPoP 静默续期）；
-- **每日积分**：一键领取 CodeArts「每日签到得积分」活动，含自动签到开关；
+- **每日积分**：顶部「自动领取每日积分」开关，启用后由后台领取并展示结果；
 - **实时积分**：每个账号的剩余积分、资源包明细；
 - **模型开关**：哪些模型出现在对话的模型选择器里（含已失效模型的恢复入口）；
 - **Token 用量**：按日聚合的请求 / 输入 / 输出 / 缓存读数。
@@ -15,7 +15,7 @@ DeepSeek Harness 插件：**只做华为云 CodeArts 一条渠道**。
 
 | 路径 | 说明 |
 | --- | --- |
-| `index.js` | Host 半身：挂载 `vendor/channel-pack`，并暴露 `/api/our-free-model/summary` |
+| `index.js` | Host 半身：挂载 `vendor/channel-pack`，并暴露 `/api/codearts/summary` |
 | `client.js` | 浏览器半身：一个 CodeArts 设置页（账号 / 积分 / 模型 / 用量） |
 | `vendor/channel-pack/` | 裁剪后的渠道包源码与产物（`src/` 可再构建，`pack.js` 是运行时实际加载的单文件） |
 | `scripts/build-channel-pack.mjs` | 由 `vendor/channel-pack/src` 重新打包 `pack.js` |
@@ -23,11 +23,11 @@ DeepSeek Harness 插件：**只做华为云 CodeArts 一条渠道**。
 ## 安装
 
 ```bash
-dsh plugin --profile desktop add Noahjjk/dsh-our-free-model-codearts
+dsh plugin --profile desktop add github:Noahjjk/dsh-codearts
 # 或在 DSH GUI 的插件市场里用仓库地址安装
 ```
 
-装好后打开「设置 → CodeArts」，用华为云账号登录一次即可。
+装好后打开「设置 → dsh-codearts」，用华为云账号登录一次即可。
 
 ## 再构建渠道包
 
