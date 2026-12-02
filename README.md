@@ -20,6 +20,15 @@ DeepSeek Harness 插件：**只做华为云 CodeArts 一条渠道**。
 | `vendor/channel-pack/` | 裁剪后的渠道包源码与产物（`src/` 可再构建，`pack.js` 是运行时实际加载的单文件） |
 | `scripts/build-channel-pack.mjs` | 由 `vendor/channel-pack/src` 重新打包 `pack.js` |
 
+## 安装
+
+```bash
+dsh plugin --profile desktop add Noahjjk/dsh-our-free-model-codearts
+# 或在 DSH GUI 的插件市场里用仓库地址安装
+```
+
+装好后打开「设置 → CodeArts」，用华为云账号登录一次即可。
+
 ## 再构建渠道包
 
 ```bash
