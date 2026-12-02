@@ -723,7 +723,20 @@ window.__ModuleLoader__.load({
           : null,
         // ── 账号列表 ──
         h('section', { className: 'ofm_sec' },
-          h('div', { className: 'ofm_sech' }, h('h3', null, t('acct.title'))),
+          h('div', { className: 'ofm_sech' },
+            h('h3', null, t('acct.title')),
+            h('span', { className: 'ofm_sp' },
+              h('button', {
+                type: 'button', className: 'ofm_btn primary',
+                disabled: busy !== '' || !available,
+                'aria-busy': busy === 'add',
+                onClick: () => void addAccount(),
+              }, busy === 'add' ? t('acct.adding') : t('acct.add')),
+              h('button', {
+                type: 'button', className: 'ofm_btn',
+                disabled: busy !== '' || !available,
+                onClick: () => { void loadAccounts(); void loadBalances() },
+              }, t('credit.refresh')))),
           accounts === undefined
             ? h('div', { className: 'ofm_skeleton' })
             : list.length === 0
@@ -921,7 +934,7 @@ window.__ModuleLoader__.load({
         name: 'settings.section',
         id: 'codearts',
         order: 35,
-        label: () => 'dsh-codearts',
+        label: () => 'CodeArts',
         locale: NS,
       }, props => h(SettingsPage, { ...props, locale: localeTag(ctx), ctx })))
     }

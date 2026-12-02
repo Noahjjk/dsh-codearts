@@ -27,7 +27,7 @@ dsh plugin --profile desktop add github:Noahjjk/dsh-codearts
 # 或在 DSH GUI 的插件市场里用仓库地址安装
 ```
 
-装好后打开「设置 → dsh-codearts」，用华为云账号登录一次即可。
+装好后打开「设置 → CodeArts」，用华为云账号登录一次即可。
 
 ## 再构建渠道包
 
