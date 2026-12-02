@@ -36,7 +36,6 @@ window.__ModuleLoader__.load({
         subtitle: '账号池 · 每日积分 · 模型开关',
         refresh: '刷新',
         loading: '正在加载…',
-        refreshPlain: '刷新',
         loadFailed: '无法连接插件后端',
         retry: '重试',
         packPending: '渠道包正在挂载…',
@@ -90,16 +89,6 @@ window.__ModuleLoader__.load({
         'model.dead': '已失效',
         'model.restore': '恢复显示',
         'model.empty': '没有读到模型目录',
-
-        'usage.title': '用量',
-        'usage.today': '今日',
-        'usage.requests': '请求',
-        'usage.input': '输入',
-        'usage.output': '输出',
-        'usage.cache': '缓存读',
-        'usage.empty': '还没有记录',
-        'usage.autoCheckin': '每日首次启动自动签到',
-        'usage.autoCheckinHint': '打开后每天首次启动 DSH 时自动领取一次积分。',
       },
       en: {
         'meta.title': 'dsh-codearts',
@@ -108,7 +97,6 @@ window.__ModuleLoader__.load({
         subtitle: 'Account pool · daily credits · model switches',
         refresh: 'Refresh',
         loading: 'Loading…',
-        refreshPlain: 'Refresh',
         loadFailed: 'Cannot reach the plugin backend',
         retry: 'Retry',
         packPending: 'Channel pack is mounting…',
@@ -162,16 +150,6 @@ window.__ModuleLoader__.load({
         'model.dead': 'Retired',
         'model.restore': 'Restore',
         'model.empty': 'No model catalog returned',
-
-        'usage.title': 'Usage',
-        'usage.today': 'Today',
-        'usage.requests': 'Requests',
-        'usage.input': 'Input',
-        'usage.output': 'Output',
-        'usage.cache': 'Cache read',
-        'usage.empty': 'No records yet',
-        'usage.autoCheckin': 'Auto check-in on first start of the day',
-        'usage.autoCheckinHint': 'Claims credits once a day, the first time DSH starts.',
       },
     }
 
@@ -213,7 +191,6 @@ window.__ModuleLoader__.load({
       .ofm_sec{border:1px solid var(--ofm-line);border-radius:12px;padding:16px 18px;margin:0 0 14px;background:var(--ofm-bg)}
       .ofm_sech{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 4px}
       .ofm_sech h3{margin:0;font-size:14px;font-weight:660;letter-spacing:.01em;color:var(--ofm-fg)}
-      .ofm_secsub{margin:0 0 12px;color:var(--ofm-fg2);font-size:12.5px}
       .ofm_sp{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 
       /* 置顶主卡片：自动领取每日积分 */
@@ -278,10 +255,6 @@ window.__ModuleLoader__.load({
       .ofm_badge.err{color:var(--ofm-err);border-color:currentColor}
 
       /* stats */
-      .ofm_grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,100%),1fr));gap:10px;margin:12px 0 0}
-      .ofm_stat{border:1px solid var(--ofm-line-soft);border-radius:10px;padding:9px 11px;background:var(--dsw-alias-bg-layer-2,transparent)}
-      .ofm_stat b{display:block;font-size:16px;font-weight:660;color:var(--ofm-fg);letter-spacing:-.01em}
-      .ofm_stat span{color:var(--ofm-fg2);font-size:12px}
 
       /* models */
       .ofm_list{display:flex;flex-direction:column;gap:2px;margin:10px 0 0}
@@ -816,55 +789,6 @@ window.__ModuleLoader__.load({
                 : null))))
     }
 
-    // ── usage section ─────────────────────────────────────────────────────────
-    function UsageSection(props) {
-      const { rpc, available, t, onError } = props
-      const [snapshot, setSnapshot] = useState(undefined)
-
-      const load = useCallback(async () => {
-        if (!available) return
-        try {
-          const value = await rpc('usage.tokenLedger', {}, 30_000)
-          setSnapshot(value?.snapshot ?? null)
-        } catch (error) { setSnapshot(null); onError(error) }
-      }, [available, rpc, onError])
-      useEffect(() => { void load() }, [load])
-
-      // 账本按日聚合：把今天那一行的各 provider 汇总起来（本插件只会有一条渠道）。
-      const today = useMemo(() => {
-        const days = snapshot?.days ?? {}
-        const key = Object.keys(days).sort().at(-1)
-        if (key === undefined) return null
-        const rows = Object.values(days[key] ?? {})
-        return {
-          key,
-          requests: rows.reduce((a, r) => a + Number(r?.requests ?? 0), 0),
-          input: rows.reduce((a, r) => a + Number(r?.inputTokens ?? 0), 0),
-          output: rows.reduce((a, r) => a + Number(r?.outputTokens ?? 0), 0),
-          cache: rows.reduce((a, r) => a + Number(r?.cacheReadTokens ?? 0), 0),
-        }
-      }, [snapshot])
-
-      const num = value => Number.isFinite(value) ? value.toLocaleString() : '—'
-
-      return h('section', { className: 'ofm_sec' },
-        h('div', { className: 'ofm_sech' },
-          h('h3', null, t('usage.title')),
-          h('span', { className: 'ofm_sp' },
-            h('button', { type: 'button', className: 'ofm_btn', disabled: !available, onClick: () => void load() }, t('refreshPlain')))),
-        snapshot === undefined
-          ? h('div', { className: 'ofm_skeleton' })
-          : today === null
-            ? h('p', { className: 'ofm_note' }, t('usage.empty'))
-            : h(Fragment, null,
-              h('p', { className: 'ofm_secsub' }, `${t('usage.today')}：${today.key}`),
-              h('div', { className: 'ofm_grid' },
-                h('div', { className: 'ofm_stat' }, h('b', null, num(today.requests)), h('span', null, t('usage.requests'))),
-                h('div', { className: 'ofm_stat' }, h('b', null, num(today.input)), h('span', null, t('usage.input'))),
-                h('div', { className: 'ofm_stat' }, h('b', null, num(today.output)), h('span', null, t('usage.output'))),
-                h('div', { className: 'ofm_stat' }, h('b', null, num(today.cache)), h('span', null, t('usage.cache'))))))
-    }
-
     // ── settings page ─────────────────────────────────────────────────────────
     function SettingsPage(props) {
       const { ctx, locale } = props
@@ -907,8 +831,7 @@ window.__ModuleLoader__.load({
           : null,
         h(AutoClaimCard, { key: 'auto', rpc, available: available && !packDown, t, onError, onRan: () => setRefreshSignal(n => n + 1) }),
         h(AccountSection, { key: 'accounts', rpc, available: available && !packDown, t, onError, refreshSignal }),
-        h(ModelSection, { key: 'models', rpc, available: available && !packDown, t, onError }),
-        h(UsageSection, { key: 'usage', rpc, available: available && !packDown, t, onError }))
+        h(ModelSection, { key: 'models', rpc, available: available && !packDown, t, onError }))
     }
 
     // ── registration ──────────────────────────────────────────────────────────
@@ -943,7 +866,7 @@ window.__ModuleLoader__.load({
     exports.inject = inject
     exports.name = 'codearts'
     // Headless test seams (same stub React the shell uses).
-    exports.__test = { DICT, creditText, ago, expiryText, SettingsPage, AutoClaimCard, AccountSection, ModelSection, UsageSection, CSS, useChannelRpc, sameTransport }
+    exports.__test = { DICT, creditText, ago, expiryText, SettingsPage, AutoClaimCard, AccountSection, ModelSection, CSS, useChannelRpc, sameTransport }
     return module.exports
   },
 })
