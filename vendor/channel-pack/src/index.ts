@@ -103,15 +103,38 @@ export function apply(ctx: Context, config: { outlet?: SignedChannelOutlet } = {
   }, 'token-ledger-persistence')
 
   // ===== 华为云 CodeArts 服务 =====
+  /**
+   * 轮询游标：上一次选中的账号 id（空串 = 还没选过，从手动顺序的第一个开始）。
+   *
+   * 多账号默认行为是「固定用排第一的那个，直到它被限流」—— 其余账号全程闲置。
+   * 这里改成**每笔请求换一个账号**（round-robin）：把流量均匀铺开，代价是单个
+   * 账号的日额度会更快用完，换来的是多账号总吞吐更稳、不会一个账号撞满
+   * 而另一个还满血。
+   *
+   * ⚠️ 游标只存在本进程内：热重载/重启后从头开始，这是刻意的 —— 持久化一个
+   * 「上一笔用的是谁」既没意义（下次启动本来就要重新平衡），又会多一份要迁移的
+   * 磁盘状态。
+   *
+   * ⚠️ 只影响**新请求的起始账号**；请求内部的换号重试仍由适配器的
+   * `rateLimitTried` 接管，两条路径互不干扰（它们都基于同一套候选过滤）。
+   */
+  let rotationCursor = ''
   const codearts = registerCodeArtsLlm(ctx, {
     credentialRef: credentialRef(CODEARTS_CREDENTIAL_REF),
     resolveCredential: async () => {
-      const available = await pool.getAvailableAccount('codearts', '')
+      const available = await pool.getNextAvailableAccount('codearts', '', rotationCursor)
+      if (available) rotationCursor = available.entry.id
       return available?.credential as CodeArtsCredential | undefined
     },
     refresh: async () => {
-      const available = await pool.getAvailableAccount('codearts', '')
-      if (available) await service.refreshAccountCredential(available.entry.credentialRef, pool, available.entry.id)
+      // 续期走「轮转到的下一个账号」，与请求选号同一套游标：这样多账号时
+      // 不会每次都只续期排第一的那个（早先固定取第一个会让其余账号的
+      // refresh_token 一直没人管，最终过期）。
+      const available = await pool.getNextAvailableAccount('codearts', '', rotationCursor)
+      if (available) {
+        rotationCursor = available.entry.id
+        await service.refreshAccountCredential(available.entry.credentialRef, pool, available.entry.id)
+      }
     },
     fetchRemoteModels: () => service.refreshModels(pool),
     accountPool: pool,

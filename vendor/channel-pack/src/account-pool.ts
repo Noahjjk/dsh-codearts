@@ -983,6 +983,90 @@ export class AccountPool {
   }
 
   /**
+   * 按**轮询游标**取下一个可用账号（负载均衡用）。
+   *
+   * 与 {@link getAvailableAccount} 的差别只有一处：候选顺序不是「从数组第一个
+   * 开始」，而是**从 `afterAccountId` 的下一个开始绕环一周**。过滤条件
+   * （enabled / suspendedUntil / modelRateLimits 排除集）与凭据解析流程
+   * **完全复用同一套逻辑**，避免两条选号路径的语义漂移。
+   *
+   * ## 为什么需要它
+   *
+   * 默认的 `getAvailableAccount` 永远返回「第一个可用账号」，多账号场景下
+   * 只有排第一的账号在吃流量，其余账号形同闲置 —— 直到它被限流才轮到下一个。
+   * 轮询把请求均匀铺到全部账号上，代价是单账号的日额度会更快用完。
+   *
+   * ## 游标放在调用方
+   *
+   * 本方法**不持有状态**：`afterAccountId` 由调用方（`index.ts` 的
+   * `resolveCredential`）维护。理由是多实例/热重载场景下，池的实例可能重建，
+   * 而游标应该跟着「当前这一轮请求序列」走；把状态留在池里会让重载后从头开始。
+   *
+   * @param provider - provider id
+   * @param modelId - 目标模型；空串表示不按模型过滤
+   * @param afterAccountId - 上一次选中的账号 id（空串 = 从数组开头开始）
+   * @param excludeAccountIds - 需要跳过的账号 id（换号重试用）
+   * @returns 选中的账号与凭据；无可用账号时为 null
+   */
+  async getNextAvailableAccount(
+    provider: string,
+    modelId: string,
+    afterAccountId: string,
+    excludeAccountIds?: ReadonlySet<string>,
+  ): Promise<{ entry: ProviderAccountEntry; credential: StoredTokenCredential } | null> {
+    const all = this.readAccounts()
+      .filter(a => a.provider === provider && a.enabled)
+      .filter(a => (a.suspendedUntil ?? 0) <= Date.now())
+      .filter(a => excludeAccountIds === undefined || !excludeAccountIds.has(a.id))
+      .filter(a => {
+        if (modelId.length === 0) return true
+        if (!a.modelRateLimits) return true
+        const resetAt = a.modelRateLimits[modelId]
+        return resetAt === undefined || resetAt === 0 || Date.now() >= resetAt
+      })
+    if (all.length === 0) return null
+
+    // 从 afterAccountId 的下一位开始绕环。找不到该 id（已被删除/停用）时从头开始：
+    // 那正是「上一个账号消失了」的正常情况，不该让整轮请求失败。
+    const at = afterAccountId.length === 0 ? -1 : all.findIndex(a => a.id === afterAccountId)
+    const start = at < 0 ? 0 : (at + 1) % all.length
+    const candidates = at < 0 ? all : [...all.slice(start), ...all.slice(0, start)]
+
+    const failures: string[] = []
+    for (const entry of candidates) {
+      let resolved
+      try {
+        resolved = await this.ctx.credentials.resolve(credentialRef(entry.credentialRef))
+      } catch (error) {
+        failures.push(`${entry.id}: 读取凭据失败 (${String(error)})`)
+        continue
+      }
+      if (!resolved) {
+        failures.push(`${entry.id}: 凭据未配置`)
+        continue
+      }
+      try {
+        const credential = JSON.parse(resolved.value) as StoredTokenCredential
+        if (failures.length > 0) {
+          this.ctx.logger?.warn?.(
+            `[channel-pack] ${failures.length} 个 ${provider} 账号不可用，已跳过：${failures.join('; ')}`,
+          )
+        }
+        return { entry, credential }
+      } catch (error) {
+        failures.push(`${entry.id}: 凭据 JSON 损坏 (${String(error)})`)
+        continue
+      }
+    }
+    if (failures.length > 0) {
+      this.ctx.logger?.warn?.(
+        `[channel-pack] 没有可用的 ${provider} 账号：${failures.join('; ')}`,
+      )
+    }
+    return null
+  }
+
+  /**
    * 更新某账号某模型的重置时间。
    *
    * 关键：基于**读取到的最新账号列表**做局部合并，再把整个列表写回。
